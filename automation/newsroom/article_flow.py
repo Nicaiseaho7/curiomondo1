@@ -11,7 +11,7 @@ from lxml import html, etree
 CANONICAL_HOSTS = {'', 'curiomondo.it', 'www.curiomondo.it'}
 NEWS = re.compile(r'^/notizie/([a-zA-Z0-9][a-zA-Z0-9_-]+)(?:\.html|/index\.html|/)?$')
 IMAGE = re.compile(r'^/assets/images/[a-zA-Z0-9_./-]+\.(?:webp|avif|jpg|jpeg|png)$', re.I)
-CSS = '/assets/css/curiomondo-article-flow-v2.css?v=serif4'
+CSS = '/assets/css/curiomondo-article-flow-v2.css'
 BRAND_CSS = '/assets/css/curiomondo-brand-unified-v2.css'
 FONT = '/assets/fonts/cm-flow/P052-Bold-home-latin-v1.woff2'
 SCRIPT_VERSION = '1691'
