@@ -1,6 +1,7 @@
 /* CurioMondo: display consent-based, isolated, no popup format. */
 (function () {
   "use strict";
+  return;
   var selector = "aside[data-cm-editorial-banner]";
   var managed = new Map();
   var style = document.createElement("style");

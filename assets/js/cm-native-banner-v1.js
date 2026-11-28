@@ -1,6 +1,7 @@
 /* Mantiene un solo Native Banner e lo mette sotto l’ultima data. */
 (function () {
   "use strict";
+  return;
 
   if (!/^\/(scioperi|concerti|scadenze)(\/|$)/.test(location.pathname)) return;
 

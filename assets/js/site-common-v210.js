@@ -30,6 +30,7 @@
 /* The four same-origin ad shells stay inert until the site's CMP grants Marketing. */
 (() => {
   'use strict';
+  return;
   const root = document.documentElement;
   const slots = {
     '/ads/banner-320.html': [320, 50], '/ads/banner-468.html': [468, 60],

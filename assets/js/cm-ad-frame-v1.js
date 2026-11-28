@@ -1,6 +1,7 @@
 /* This same-origin shell contains no vendor request until Marketing is granted. */
 (() => {
   'use strict';
+  return;
   const provider = {
     'banner-320': {id: 'd1ee0ffe21c637886bfe8efc32572e6b', width: 320, height: 50},
     'banner-468': {id: '336aa28e4c164e4758ab957aebbb1524', width: 468, height: 60},

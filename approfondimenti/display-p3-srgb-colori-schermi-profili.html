@@ -62,7 +62,7 @@
 
 <p>Il nome simile non consente comunque di sostituirlo a DCI-P3 in un flusso per la proiezione: il riferimento per il bianco e la curva non coincidono.</p>
 
-<p>La curva serve perché i valori memorizzati non sono direttamente proporzionali alla luminanza. Raddoppiare un numero codificato non equivale a raddoppiare la luce emessa. È anche per questo che il risultato di una sfumatura dipende da come il programma calcola i passaggi intermedi, oltre che dai due colori iniziali.</p><aside class="cm-safe-ad" data-cm-ad="banner468" aria-label="Pubblicita" style="display:flex;justify-content:center;clear:both;margin:22px auto;max-width:100%;overflow:visible"><iframe class="cm-banner-frame" title="Pubblicità" src="/ads/banner-468.html" width="468" height="60" scrolling="no" frameborder="0" sandbox="allow-scripts allow-same-origin" style="display:block;border:0;margin:0 auto;width:min(468px,100%);height:60px;background:#fff"></iframe></aside>
+<p>La curva serve perché i valori memorizzati non sono direttamente proporzionali alla luminanza. Raddoppiare un numero codificato non equivale a raddoppiare la luce emessa. È anche per questo che il risultato di una sfumatura dipende da come il programma calcola i passaggi intermedi, oltre che dai due colori iniziali.</p>
 
 <p>Il bianco D65 è una convenzione dello spazio, non la promessa che qualsiasi monitor abbia lo stesso bianco percepito. Uno schermo regolato per un tono caldo alla sera e uno usato vicino a una finestra possono apparire differenti anche quando ricevono un file codificato correttamente.</p>
 
@@ -90,7 +90,7 @@
 
 <p>Per un sito che deve funzionare in contesti eterogenei puoi partire da un’esportazione sRGB con profilo incorporato. Per una galleria progettata intorno a fotografie con colori saturi puoi aggiungere una variante Display P3, se il resto della catena la conserva.</p>
 
-<p>In entrambi i casi apri la pagina effettiva, perché il file selezionato in fase di caricamento può non essere quello servito al visitatore.</p><aside class="cm-safe-ad" data-cm-ad="box300" aria-label="Pubblicita" style="display:flex;justify-content:center;clear:both;margin:22px auto;max-width:100%;overflow:visible"><iframe class="cm-banner-frame" title="Pubblicità" src="/ads/box-300.html" width="300" height="250" scrolling="no" frameborder="0" sandbox="allow-scripts allow-same-origin" style="display:block;border:0;margin:0 auto;width:min(300px,100%);height:250px;background:#fff"></iframe></aside>
+<p>In entrambi i casi apri la pagina effettiva, perché il file selezionato in fase di caricamento può non essere quello servito al visitatore.</p>
 
 <p>Anche il testo e la grafica dell’interfaccia vanno controllati. In CSS la funzione color() consente di specificare Display P3, mentre una tinta esadecimale tradizionale parte da sRGB. È possibile dichiarare prima un valore compatibile e poi una variante, senza lasciare il pulsante senza sfondo sui browser che non comprendono la seconda dichiarazione.</p>
 
@@ -116,7 +116,7 @@
 
 <p>Una tipografia può chiedere un profilo particolare oppure un file nello spazio concordato e occuparsi della conversione. È il servizio a poter indicare quali condizioni di stampa simula il profilo. Convertire in un CMYK qualsiasi perché la destinazione è la carta aggiunge una trasformazione anticipata che può essere inadatta al lavoro reale.</p>
 
-<p>La simulazione a schermo, spesso chiamata prova colore a monitor, permette di vedere come un profilo di stampa modifica il risultato previsto. Serve soprattutto per accorgersi di un gruppo di ombre che si chiude o di un colore che cambia aspetto. In un lavoro critico conviene confrontarla con una prova fisica vista sotto luce controllata.</p><aside class="cm-safe-ad" data-cm-ad="banner320" aria-label="Pubblicita" style="display:flex;justify-content:center;clear:both;margin:22px auto;max-width:100%;overflow:visible"><iframe class="cm-banner-frame" title="Pubblicità" src="/ads/banner-320.html" width="320" height="50" scrolling="no" frameborder="0" sandbox="allow-scripts allow-same-origin" style="display:block;border:0;margin:0 auto;width:min(320px,100%);height:50px;background:#fff"></iframe></aside>
+<p>La simulazione a schermo, spesso chiamata prova colore a monitor, permette di vedere come un profilo di stampa modifica il risultato previsto. Serve soprattutto per accorgersi di un gruppo di ombre che si chiude o di un colore che cambia aspetto. In un lavoro critico conviene confrontarla con una prova fisica vista sotto luce controllata.</p>
 
 <p>La sigla P3 non significa HDR. L’HDR riguarda anche la rappresentazione di luminosità, alte luci e intervallo dinamico. Si possono avere fotografie P3 destinate alla visualizzazione standard, così come un video HDR usa specifiche ulteriori per spiegare a uno schermo come trattare luminosità e colori.</p>
 
@@ -141,7 +141,7 @@
 <h3>Il mio schermo deve essere P3 per aprire un’immagine P3?</h3><p>Non necessariamente. Un programma con gestione colore può adattarla al monitor che usi, rinunciando a riprodurre fedelmente i colori fuori dalle capacità del pannello.</p>
 <h3>Un codice esadecimale CSS può contenere direttamente un colore Display P3?</h3><p>La notazione esadecimale CSS descrive colori sRGB. Per dichiarare coordinate Display P3 si usa la funzione color() con il nome display-p3.</p>
 </section>
-</article><aside class="cm-safe-ad" data-cm-ad="native" aria-label="Pubblicita" style="display:flex;justify-content:center;clear:both;margin:22px auto;max-width:100%;overflow:visible"><iframe class="cm-banner-frame" title="Pubblicità" src="/ads/native.html" width="336" height="280" scrolling="no" frameborder="0" sandbox="allow-scripts allow-same-origin" style="display:block;border:0;margin:0 auto;width:min(336px,100%);height:280px;background:#fff"></iframe></aside>
+</article>
 <section class="art-sources" aria-labelledby="fonti"><h2 id="fonti">Fonti consultate</h2><ul><li><a href="https://www.w3.org/TR/css-color-4/" rel="noopener noreferrer">W3C, CSS Color Module Level 4</a></li>
 <li><a href="https://registry.color.org/rgb-registry/displayp3" rel="noopener noreferrer">International Color Consortium, registro: Display P3</a></li>
 <li><a href="https://registry.color.org/rgb-registry/srgbprofiles" rel="noopener noreferrer">International Color Consortium, profili sRGB</a></li>
