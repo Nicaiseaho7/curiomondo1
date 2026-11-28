@@ -9,6 +9,8 @@ from __future__ import annotations
 from datetime import date, datetime, timedelta, timezone
 import argparse
 import hashlib
+import importlib.util
+from functools import lru_cache
 import re
 from html.parser import HTMLParser
 import json
@@ -168,22 +170,14 @@ def _xml_locs(path: Path) -> set[str]:
     }
 
 
-def _hrefs(path: Path) -> set[str]:
-    class Links(HTMLParser):
-        def __init__(self) -> None:
-            super().__init__()
-            self.values: set[str] = set()
-
-        def handle_starttag(self, tag: str, attrs) -> None:
-            if tag.casefold() != "a":
-                return
-            values = {str(key).casefold(): value or "" for key, value in attrs}
-            if values.get("href"):
-                self.values.add(values["href"])
-
-    parser = Links()
-    parser.feed(path.read_text(encoding="utf-8"))
-    return parser.values
+@lru_cache(maxsize=1)
+def news_archive():
+    spec = importlib.util.spec_from_file_location(
+        "cm_news_archive", Path(__file__).with_name("news_archive.py")
+    )
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
 
 
 def news_completeness_errors(repo: Path, now: datetime | None = None) -> list[str]:
@@ -202,13 +196,15 @@ def news_completeness_errors(repo: Path, now: datetime | None = None) -> list[st
         if absent:
             errors.append(f"{label}: mancano {len(absent)} notizie: " + ", ".join(absent[:10]))
 
+    sitemap_locs: set[str] = set()
     try:
-        missing("sitemap.xml", _xml_locs(repo / "sitemap.xml"), expected_locs)
+        sitemap_locs = _xml_locs(repo / "sitemap.xml")
+        missing("sitemap.xml", sitemap_locs, expected_locs)
     except (OSError, ET.ParseError) as exc:
         errors.append(f"sitemap.xml non verificabile: {exc}")
     try:
-        missing("notizie/index.html", _hrefs(repo / "notizie/index.html"), expected)
-    except OSError as exc:
+        errors.extend(news_archive().audit(repo, expected, sitemap_locs))
+    except (OSError, ValueError) as exc:
         errors.append(f"notizie/index.html non verificabile: {exc}")
     for relative, label in (
         ("assets/data/search-index-v210.json", "search-index-v210.json"),
@@ -354,7 +350,7 @@ def replace_news_urls(root: ET.Element, pages: dict[str, dict[str, str]], *, pre
     existing = set()
     for node in list(root):
         loc = (node.findtext(LOC) or "").strip()
-        if not preserve_prior and loc.startswith(f"{SITE}/notizie/"):
+        if not preserve_prior and re.fullmatch(rf"{re.escape(SITE)}/notizie/[^/]+\.html", loc):
             root.remove(node)
         else:
             existing.add(loc)

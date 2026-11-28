@@ -11,7 +11,9 @@ from lxml import html, etree
 CANONICAL_HOSTS = {'', 'curiomondo.it', 'www.curiomondo.it'}
 NEWS = re.compile(r'^/notizie/([a-zA-Z0-9][a-zA-Z0-9_-]+)(?:\.html|/index\.html|/)?$')
 IMAGE = re.compile(r'^/assets/images/[a-zA-Z0-9_./-]+\.(?:webp|avif|jpg|jpeg|png)$', re.I)
-CSS = '/assets/css/curiomondo-article-flow-v1.css'
+CSS = '/assets/css/curiomondo-article-flow-v2.css'
+BRAND_CSS = '/assets/css/curiomondo-brand-unified-v2.css'
+FONT = '/assets/fonts/cm-flow/P052-Bold-home-latin-v1.woff2'
 SCRIPT_VERSION = '1691'
 EXAMPLE = 'umbria-allerta-332-vento-frane-27-novembre-2026'
 EXAMPLE_BRIEF = [
@@ -189,6 +191,35 @@ def make_brief(rows):
     sec.append(dl)
     return sec
 
+def prerender_brand(doc):
+    headers = doc.xpath('//header[contains(concat(" ",normalize-space(@class)," ")," cm-global-header ")]')
+    head = doc.find('head')
+    if not headers or head is None:
+        return
+    if not head.xpath('.//link[@href=$href]', href=BRAND_CSS):
+        head.append(etree.Element('link', rel='stylesheet', href=BRAND_CSS))
+    for header in headers:
+        brands = header.xpath('.//a[contains(concat(" ",normalize-space(@class)," ")," cm-global-header__brand ")]')
+        if not brands or header.get('data-cm-brand-unified'):
+            continue
+        brand = brands[0]
+        brand.text = None
+        for child in list(brand):
+            brand.remove(child)
+        brand.set('aria-label', 'CurioMondo, torna alla home')
+        header.set('data-cm-brand-unified', 'v1')
+        brand.append(etree.Element('img', src='/assets/images/curiomondo-logo-circle-v715-96.webp?v=715',
+                                   alt='', width='47', height='47', decoding='async',
+                                   **{'class':'cm-global-unified-logo'}))
+        copy=elem('span','cm-global-unified-copy')
+        word=elem('span','cm-global-unified-word', **{'aria-hidden':'true'})
+        word.extend([elem('b',value='Curio'),elem('i',value='Mondo')])
+        tagline=elem('small','cm-global-unified-tagline',
+                     **{'aria-hidden':'true'})
+        copy.extend([word,tagline])
+        brand.append(copy)
+
+
 def transform(page, catalog, *, fallback_url='', bold=()):
     doc = html.document_fromstring(page, parser=html.HTMLParser(encoding='utf-8'))
     body = doc.find('body')
@@ -217,6 +248,8 @@ def transform(page, catalog, *, fallback_url='', bold=()):
     explicit=old.xpath('.//a/@href') if old is not None else []
     selected=catalog.choose(slug,title,category,explicit)
     # Conserva i riferimenti esistenti, il titolo dell'articolo, i parametri degli annunci e lo schema.
+    doc.find('head').append(etree.Element('link', rel='preload', href=FONT, type='font/woff2', crossorigin='anonymous', **{'as':'font'}))
+    prerender_brand(doc)
     stylesheet=etree.Element('link',rel='stylesheet',href=CSS)
     doc.find('head').append(stylesheet)
     classes=(body.get('class') or '').split()+['cm-news-flow-article']

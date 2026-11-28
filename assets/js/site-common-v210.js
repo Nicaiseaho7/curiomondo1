@@ -26,3 +26,97 @@
   if(consent){const saved=read(KEY,null);if(validConsent(saved))activate(saved);else openConsent();consent.querySelector('[data-cm-accept]')?.addEventListener('click',()=>saveConsent(Object.fromEntries(CATS.map(k=>[k,true]))));consent.querySelector('[data-cm-reject]')?.addEventListener('click',()=>saveConsent(Object.fromEntries(CATS.map(k=>[k,false]))));consent.querySelector('[data-cm-custom]')?.addEventListener('click',()=>{consent.querySelector('.cmc-details')?.classList.add('open');});consent.querySelector('[data-cm-save]')?.addEventListener('click',()=>saveConsent(Object.fromEntries(CATS.map(k=>[k,!!document.getElementById('cmc-'+k)?.checked]))));consent.querySelector('.cmc-close')?.addEventListener('click',()=>closeDialog(consent));}
   document.querySelectorAll('.cm-cookie-manage,[data-cookie-settings]').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();openConsent(true);}));window.CurioConsent={open:()=>openConsent(true),get:()=>read(KEY,null)};
 })();
+
+/* The four same-origin ad shells stay inert until the site's CMP grants Marketing. */
+(() => {
+  'use strict';
+  const root = document.documentElement;
+  const slots = {
+    '/ads/banner-320.html': [320, 50], '/ads/banner-468.html': [468, 60],
+    '/ads/box-300.html': [300, 250], '/ads/native.html': [336, 280]
+  };
+  const mounted = new Map();
+  const grant = 'curiomondo:marketing:granted:v1';
+  const loadConsent = () => {
+    try {
+      const v = JSON.parse(localStorage.getItem('cm_consent_v2'));
+      return Boolean(v && v.version === '2026-08-06' &&
+        ['preferences','analytics','marketing','external'].every(k => typeof v[k] === 'boolean') && v.marketing);
+    } catch { return false; }
+  };
+  const allowed = () => root.dataset.consentMarketing !== 'denied' && loadConsent();
+  const widthObserver = typeof ResizeObserver === 'function' ? new ResizeObserver(entries => {
+    entries.forEach(({target}) => {
+      const item = mounted.get(target);
+      if (item) sync(target, item);
+    });
+  }) : null;
+  const send = (frame, item) => {
+    if (allowed() && frame.isConnected && item.armed && frame.contentWindow) frame.contentWindow.postMessage(grant, '*');
+  };
+  function sync(frame, item) {
+    const ready = allowed() && (item.path === '/ads/native.html' || frame.clientWidth >= item.width);
+    if (!ready) {
+      if (item.armed || frame.hasAttribute('src')) {
+        item.armed = false;
+        frame.removeAttribute('src');
+      }
+      return;
+    }
+    if (!item.armed) {
+      item.armed = true;
+      // Always use the exact local wrapper from the allowlist.
+      frame.setAttribute('src', item.path);
+    }
+    send(frame, item);
+  }
+  function register(frame) {
+    if (mounted.has(frame)) { widthObserver?.observe(frame); sync(frame, mounted.get(frame)); return; }
+    let url;
+    try { url = new URL(frame.dataset.cmAdSrc || frame.getAttribute('src') || '', location.href); } catch { return; }
+    if (url.origin !== location.origin || !Object.hasOwn(slots, url.pathname)) return;
+    const [width, height] = slots[url.pathname];
+    const item = {path: url.pathname, width, armed: false};
+    mounted.set(frame, item);
+    frame.dataset.cmAdSrc = url.pathname;
+    // Remove an unsafe legacy same-origin + scripts combination before mounting.
+    frame.setAttribute('sandbox', 'allow-scripts');
+    frame.setAttribute('loading','lazy');
+    frame.setAttribute('width', String(width));
+    frame.setAttribute('height', String(height));
+    frame.style.maxWidth = '100%';
+    frame.style.width = 'min(' + width + 'px,100%)';
+    frame.style.height = height + 'px';
+    const slot = frame.closest('[data-cm-ad], [data-cm-native-slot]');
+    if (slot) slot.style.minHeight = height + 'px';
+    frame.addEventListener('load', () => send(frame, item));
+    widthObserver?.observe(frame);
+    sync(frame, item);
+  }
+  function scan(node) {
+    if (node.nodeType !== Node.ELEMENT_NODE) return;
+    if (node.tagName === 'IFRAME') register(node);
+    node.querySelectorAll('iframe').forEach(register);
+  }
+  scan(document.body);
+  new MutationObserver(records => {
+    for (const record of records) {
+      record.addedNodes.forEach(scan);
+      record.removedNodes.forEach(node => {
+        if (node.nodeType !== Node.ELEMENT_NODE) return;
+        const removed = node.tagName === 'IFRAME' ? [node] : node.querySelectorAll('iframe');
+        for (const frame of removed) if (!frame.isConnected) {
+          widthObserver?.unobserve(frame);
+          // The same DOM slot may be reinserted; retain its single load listener.
+        }
+      });
+    }
+  }).observe(document.body, {childList:true, subtree:true});
+  const syncAll = () => mounted.forEach((item, frame) => {
+    if (frame.isConnected) sync(frame, item);
+  });
+  new MutationObserver(syncAll).observe(root, {attributes:true,attributeFilter:['data-consent-marketing']});
+  window.addEventListener('storage', e => {
+    if (e.key === 'cm_consent_v2' || e.key === null) syncAll();
+  });
+})();

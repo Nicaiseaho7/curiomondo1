@@ -1,0 +1,10 @@
+/* Keep display/native geometry stable before consent, on no fill and on error. */
+iframe[data-cm-ad-src],iframe.cm-banner-frame{display:block;max-inline-size:100%;margin-inline:auto;border:0;overflow:hidden}
+[data-cm-ad="banner320"]{min-block-size:50px}
+[data-cm-ad="banner468"]{min-block-size:60px}
+[data-cm-ad="box300"]{min-block-size:250px}
+[data-cm-ad="native"],[data-cm-native-slot]{min-block-size:280px}
+aside[data-cm-editorial-banner]{clear:both;inline-size:100%;overflow:hidden}
+aside[data-cm-editorial-banner="banner320"]{min-block-size:50px!important}
+aside[data-cm-editorial-banner="banner468"]{min-block-size:60px!important}
+aside[data-cm-editorial-banner="box300"]{min-block-size:250px!important}

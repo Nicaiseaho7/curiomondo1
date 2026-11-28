@@ -660,11 +660,8 @@ def sync_surfaces(
     archive_only = {url for url, row in published_pages.items() if row.get("archive_only")}
     # An archival page is still a published URL. Its previously published rows
     # are kept verbatim in the durable surfaces, not assigned an invented hour.
-    archive_path = ROOT / "notizie/index.html"
-    archive = html.fromstring(archive_path.read_text(encoding="utf-8"))
-    main = archive.xpath('//main')[0]
-    ul = main.xpath('./ul')[0]
-    old_archive = {a.get("href"): a.getparent() for a in ul.xpath('./li/a[@href]')}
+    archive = sitemap_tools.news_archive()
+    old_archive = {row.xpath("./a/@href")[0]: row for row in archive.read_rows(ROOT)}
     rss_path = ROOT / "feed.xml"
     tree = ET.parse(rss_path)
     channel = tree.getroot().find("channel")
@@ -782,18 +779,15 @@ def sync_surfaces(
     home_path.write_text('<!doctype html>\n' + html.tostring(doc, encoding="unicode", method="html"), encoding="utf-8")
     subprocess.run(["node", str(ROOT / "tools/render_home_editorial.js")], cwd=ROOT, check=True)
 
-    lead = main.xpath('./p[1]')
-    for child in list(ul):
-        ul.remove(child)
+    archive_rows = []
     for item in feed_items:
-        li = etree.SubElement(ul, "li"); a = etree.SubElement(li, "a", href=item["url"])
-        etree.SubElement(a, "strong").text = item["title"]; etree.SubElement(a, "span").text = item["dateLabel"]
-    for url, child in old_archive.items():
-        if url not in parsed_urls:
-            ul.append(child)
-    if lead:
-        lead[0].text = f"{len(ul)} articoli verificati e promossi, ordinati per data."
-    archive_path.write_text('<!doctype html>\n' + html.tostring(archive, encoding="unicode", method="html"), encoding="utf-8")
+        li = etree.Element("li")
+        a = etree.SubElement(li, "a", href=item["url"])
+        etree.SubElement(a, "strong").text = item["title"]
+        etree.SubElement(a, "span").text = item["dateLabel"]
+        archive_rows.append(li)
+    archive_rows.extend(row for url, row in old_archive.items() if url not in parsed_urls)
+    archive_locs = archive.build(ROOT, archive_rows)
 
     # Il feed contiene anche Domanda del giorno, eBook e guide. Il deploy
     # AdSense rigenera le sole notizie: conservarne gli item non-news evita
@@ -835,6 +829,7 @@ def sync_surfaces(
         raise RuntimeError("sitemap non valida dopo la correzione: " + "; ".join(nesting))
     sitemap_tools.replace_news_urls(sm_root, published_pages, preserve_prior=True)
     ET.indent(sitemap, space="  "); sitemap.write(ROOT / "sitemap.xml", encoding="utf-8", xml_declaration=True)
+    archive.add_sitemap_urls(ROOT / "sitemap.xml", archive_locs)
     sitemap_tools.ensure_approfondimenti(ROOT)
 
     subprocess.run(["python3", "tools/generate_category_pages.py"], cwd=ROOT, check=True)

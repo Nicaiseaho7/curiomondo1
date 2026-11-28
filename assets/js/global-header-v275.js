@@ -6,7 +6,7 @@
       regs.forEach((reg) => { reg.unregister(); });
     }).catch(() => {});
   }
-  const brandSheet='/assets/css/curiomondo-brand-unified-v1.css';
+  const brandSheet='/assets/css/curiomondo-brand-unified-v2.css';
   const headers=[...document.querySelectorAll('header.cm-global-header')];
   if(headers.length&&!document.querySelector('link[href="'+brandSheet+'"]')){
     const css=document.createElement('link');

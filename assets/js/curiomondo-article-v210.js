@@ -64,7 +64,7 @@
   const readingImagePath=readingImage?new URL(readingImage,location.href).pathname:'';
   const ordinaryNews=/^\/notizie\/[^/]+$/.test(canonicalRoute)&&!document.querySelector('meta[name="robots"][content*="noindex"]');
   const newsMain=document.querySelector('main.wrap');
-  const flowCSS='/assets/css/curiomondo-article-flow-v1.css';
+  const flowCSS='/assets/css/curiomondo-article-flow-v2.css';
   const featuredBrief=[
     ['Venerdì','Rovesci soprattutto a est. Rischio idrogeologico nelle zone A, C e D.'],
     ['Da mezzanotte','L’allerta gialla riguarda il vento. Possibili raffiche forti sull’Appennino.']

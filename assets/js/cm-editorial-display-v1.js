@@ -5,8 +5,10 @@
   var managed = new Map();
   var style = document.createElement("style");
   style.textContent =
-    'aside[data-cm-editorial-banner]:not([data-cm-ad-filled="1"]){max-height:1px!important;height:1px!important;min-height:0!important;margin:0!important;padding:0!important;overflow:hidden!important;visibility:hidden!important;transition:none!important}' +
-    'aside[data-cm-editorial-banner][data-cm-ad-filled="1"]{transition:none!important}' +
+    'aside[data-cm-editorial-banner]{transition:none!important;overflow:hidden}' +
+    'aside[data-cm-editorial-banner="banner320"]{min-height:50px!important}' +
+    'aside[data-cm-editorial-banner="banner468"]{min-height:60px!important}' +
+    'aside[data-cm-editorial-banner="box300"]{min-height:250px!important}' +
     'aside[data-cm-editorial-banner] iframe{max-width:100%!important}.cm-editorial-banner{display:block;box-sizing:border-box;clear:both;width:100%;text-align:center;margin:20px auto}';
   document.head.appendChild(style);
 
@@ -49,7 +51,11 @@
 
   function permitted() {
     const status = document.documentElement.dataset.consentMarketing;
-    if (status !== undefined) return status === "granted";
+    if (status !== undefined) return status === "granted" && storedGrant();
+    return storedGrant();
+  }
+
+  function storedGrant() {
     // Some article templates do not contain the consent dialog. Read, never
     // create, the same site-wide choice already made on another CurioMondo page.
     try {
