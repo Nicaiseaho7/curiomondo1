@@ -237,8 +237,8 @@ const ranked = items.filter((entry) => {
   const right = api.firstPublished(a);
   return (left ? left.getTime() : 0) - (right ? right.getTime() : 0);
 });
-// In primo piano lo sceglie home-flow-choices: la notizia di oggi più utile
-// a chi vive in Italia, fra tutte le sezioni, non l'ultima pubblicata.
+// In primo piano lo sceglie home-flow-choices: fra le notizie dell'ultima ora,
+// quella più utile a chi vive in Italia.
 const initialEdition = choices.compose(api, ranked, new Date());
 const withHomeThumbnail = (entry) => {
   if (!entry?.srcset) return entry;

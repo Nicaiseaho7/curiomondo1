@@ -25,6 +25,8 @@
     if(/mattarella|consiglio dei ministri|\bgoverno\b/.test(text))score+=12;
     if(/terremot|alluvion|\bvittime\b/.test(text))score+=22;
     if(/\b(serie a|nazionale italiana|ferrari|sinner|motogp|champions league|juventus|inter|milan|napoli)\b/.test(text))score+=18;
+    if(/coppa davis|italia-spagna/.test(text))score+=34;
+    if(/violenza di genere|non una di meno|migliaia in corteo/.test(text))score+=30;
     if(/mostra|museo|teatro|festival|biblioteca|ceramica|bozzetti|retrospettiva/.test(title.toLocaleLowerCase('it')))score-=26;
     const local=/^[A-ZÀ-Ù][\w'’\-]+,/.test(title);
     const national=/inps|scioper|allerta|mattarella|manovra|autostrad|\ba1\b|\ba14\b|\ba4\b/.test(text);
@@ -47,11 +49,12 @@
     const today=stamp.format(now);
     const day=e=>stamp.format(A.firstPublished(e));
     const category=e=>A.categoryFor(e)?.id||'';
-    // In primo piano: fra tutte le notizie di oggi, quella più utile a chi vive in Italia.
+    // In primo piano: fra le notizie uscite nell'ultima ora, la più utile a chi vive in Italia.
     // L'orario decide solo a parità di interesse. preferred resta ignorato di proposito.
     void preferred;
+    const fresh=ordered.filter(e=>(now-A.firstPublished(e))<=60*60*1000);
     const poolToday=ordered.filter(e=>day(e)===today);
-    const pool=poolToday.length?poolToday:ordered;
+    const pool=(fresh.length?fresh:poolToday.length?poolToday:ordered);
     const illustrated=pool.filter(e=>e.image);
     const candidates=illustrated.length?illustrated:pool;
     const lead=candidates.reduce((best,e)=>{
