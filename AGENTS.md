@@ -1,5 +1,21 @@
 # Istruzioni obbligatorie per agenti IA
 
+## News Sitemap — 1.000 notizie al giorno (29 novembre 2026)
+
+Ordine del proprietario. Non scade. Vale a ogni pubblicazione di notizie, anche in una chat nuova. Non dipende dalla memoria della conversazione: si rilegge questo paragrafo.
+
+Il proprietario pubblica circa **1.000 notizie al giorno**. La sitemap generale le tiene tutte. La News Sitemap tiene solo le ultime **48 ore** e al massimo **1.000 URL per file**.
+
+A ogni lotto, prima del push:
+
+- togliere da `news-sitemap.xml` le notizie con `news:publication_date` più vecchia di 48 ore (fuso Europe/Rome);
+- non toglierle da `sitemap.xml`, dal sito o dall’indice: ci sono già;
+- se nelle 48 ore restano più di 1.000 notizie, il resto va in `news-sitemap-2.xml` (poi `-3`, e così via), dichiarato in `robots.txt`. A regime, 1.000 al giorno riempiono due file, non tre;
+- non superare 1.000 URL nello stesso file: Google ignora gli indirizzi oltre il millesimo. Non è una penalizzazione;
+- quando `sitemap.xml` si avvicina a 50.000 URL, spezzarla in un indice. Non aspettare di superarlo.
+
+Non riscrivere notizie già indicizzate per fare spazio. La pulizia riguarda solo l’elenco News.
+
 ## Autonomia autorizzata dal proprietario — 2 ottobre 2026
 
 Le richieste operative del proprietario autorizzano gli interventi necessari per portarle a termine nel progetto CurioMondo, inclusi aggiornamenti dei protocolli, correzioni e pubblicazione su `main`. Procedere senza riconferme per il lavoro già autorizzato e completare le verifiche necessarie.
