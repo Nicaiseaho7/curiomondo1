@@ -1,1 +1,83 @@
-PLACEHOLDER_INDEX
+<!doctype html>
+<html lang="it" data-page="scadenze">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Calendario del cittadino | CurioMondo</title>
+  <meta name="description" content="Calendario aggiornato delle scadenze in Italia: bonus, fisco, pensioni, concorsi, bandi e domande. Filtra per data, categoria e destinatari.">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://curiomondo.it/scadenze/">
+  <meta name="theme-color" content="#1877f2">
+  <meta property="og:type" content="website"><meta property="og:locale" content="it_IT">
+  <meta property="og:title" content="Calendario del cittadino | CurioMondo">
+  <meta property="og:url" content="https://curiomondo.it/scadenze/">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="stylesheet" href="/assets/css/editoriale-fonts-v1460.css">
+  <link rel="stylesheet" href="/assets/css/global-header-v275.css?v=736">
+  <link rel="stylesheet" href="/assets/css/scadenze-v1.css?v=10">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Calendario del cittadino","url":"https://curiomondo.it/scadenze/","description":"Date da ricordare: bonus, fisco, concorsi, bandi e domande in Italia.","isPartOf":{"@type":"WebSite","name":"CurioMondo","url":"https://curiomondo.it/"}}</script>
+  <script>try{if(localStorage.getItem('cm_theme')==='dark')document.documentElement.classList.add('cm-dark')}catch(e){}</script>
+<script src="/assets/js/cm-ad-guard-v1.js?v=25"></script></head>
+<body>
+  <a class="skip-link" href="#main-content">Vai al contenuto</a>
+  <header class="cm-global-header" data-cm-global-header="v275">
+    <nav class="cm-global-header__inner" aria-label="Navigazione della pagina">
+      <a class="cm-global-header__back" href="/" aria-label="Torna alla home di CurioMondo"><span class="cm-global-header__back-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M19 12H5"></path><path d="m11 18-6-6 6-6"></path></svg></span></a>
+      <a class="cm-global-header__brand" href="/" aria-label="CurioMondo, home"><span aria-hidden="true">Curio<span>Mondo</span></span></a>
+      <button class="cm-global-header__theme" data-cm-global-theme type="button" aria-label="Attiva modalità scura" aria-pressed="false"><span aria-hidden="true">☾</span></button>
+    </nav>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <section class="deadline-hero" aria-labelledby="page-title">
+      <div class="shell">
+        <p class="eyebrow">Servizio CurioMondo</p>
+        <h1 id="page-title">Calendario del cittadino</h1>
+        <p class="hero-lead">Bonus, fisco, pensioni, famiglia, imprese e concorsi.</p>
+        <div class="hero-meta"><span id="heroCount">Caricamento…</span><span id="lastVerified">Verifica in corso…</span></div>
+      </div>
+    </section>
+
+    <div class="shell">
+      <section class="next-up" aria-labelledby="next-title">
+        <header class="section-head"><div><p class="kicker">Da non perdere</p><h2 id="next-title">Le prossime scadenze</h2></div><p>Le date più vicine, ordinate in modo automatico.</p></header>
+        <div id="featuredDeadlines" class="featured-grid" aria-live="polite"></div>
+      </section>
+
+      <section id="calendario" class="calendar-section" aria-labelledby="calendar-title">
+        <header class="section-head section-head--calendar"><h2 id="calendar-title">Scadenze da ricordare</h2><span id="resultCount" class="count-pill" aria-live="polite">0 date</span></header>
+        <details class="search-fold">
+          <summary><span class="search-fold__label">Cerca scadenza</span><span class="search-fold__hint"><span class="when-closed">Apri la finestra</span><span class="when-open">Chiudi</span></span></summary>
+          <form id="deadlineFilters" class="filter-panel" role="search">
+          <label class="search-field"><span>Cerca una scadenza</span><input id="searchFilter" type="search" placeholder="Bonus, concorso, imposta…" autocomplete="off"></label>
+          <label><span>Periodo</span><select id="periodFilter"><option value="all">Tutte le date</option><option value="7days">Prossimi 7 giorni</option><option value="30days">Prossimi 30 giorni</option><option value="month">Questo mese</option><option value="custom">Date personalizzate</option></select></label>
+          <label><span>Categoria</span><select id="categoryFilter"><option value="all">Tutte le categorie</option></select></label>
+          <label><span>Destinatari</span><select id="audienceFilter"><option value="all">Tutti</option></select></label>
+          <label><span>Tipo di data</span><select id="typeFilter"><option value="all">Scadenze e aperture</option><option value="scadenza">Scadenze</option><option value="apertura">Aperture</option></select></label>
+          <div id="customDates" class="custom-dates" hidden><label><span>Dal</span><input id="dateFrom" type="date"></label><label><span>Al</span><input id="dateTo" type="date"></label></div>
+          <button id="resetFilters" class="reset-button" type="reset">Azzera filtri</button>
+        </form>
+        </details>
+        <div id="deadlineGroups" class="deadline-groups" aria-live="polite"></div>
+        <noscript><p class="empty-state">Per usare i filtri attiva JavaScript. I dati restano disponibili nel file <a href="/assets/data/scadenze.json">scadenze.json</a>.</p></noscript>
+      </section>
+
+      <section class="category-section" aria-labelledby="category-title"><header class="section-head"><div><p class="kicker">Vai dritto al punto</p><h2 id="category-title">Esplora per categoria</h2></div></header><div id="categoryDirectory" class="category-directory"></div></section>
+
+      <section id="deadlineNewsSection" class="news-section" aria-labelledby="news-title" hidden><header class="section-head"><div><p class="kicker">Approfondimenti</p><h2 id="news-title">Notizie collegate</h2></div></header><div id="deadlineNews" class="news-grid"></div></section>
+
+      <!-- DEADLINE_STATIC_DIRECTORY_START -->
+      <section class="static-directory" aria-labelledby="all-pages-title"><h2 id="all-pages-title">Tutte le schede</h2><div class="static-directory__links"><a href="/scadenze/bonus-colonnine-domestiche-31-gennaio-2027/">Bonus colonnine domestiche · 27 ottobre 2026</a><a href="/scadenze/brevetti-plus-domande-25-novembre-2026/">Brevetti+ · 25 novembre 2026</a><a href="/scadenze/fondo-contrasto-deindustrializzazione-28-novembre-2026/">Fondo deindustrializzazione · 28 novembre 2026</a><a href="/scadenze/credito-imposta-gasolio-autotrasporto-30-novembre-2026/">Credito d’imposta gasolio per l’autotrasporto · 30 novembre 2026</a><a href="/scadenze/ape-sociale-domanda-30-novembre-2026/">APE Sociale · 30 novembre 2026</a><a href="/scadenze/secondo-acconto-imposte-30-novembre-2026/">Secondo o unico acconto delle imposte · 30 novembre 2026</a><a href="/scadenze/umbria-carburante-agricolo-uma-termine-30-novembre-2026/">Carburante agricolo Umbria · 30 novembre 2026</a><a href="/scadenze/on-oltre-nuove-imprese-tasso-zero-chiusura-1-dicembre-2026/">ON - Oltre Nuove imprese a tasso zero · 1 dicembre 2026</a><a href="/scadenze/marchi-plus-domande-3-dicembre-2026/">Marchi+ · 3 dicembre 2026</a><a href="/scadenze/corpi-civili-di-pace-domanda-4-dicembre-2026/">Corpi civili di pace · 4 dicembre 2026</a><a href="/scadenze/rinuncia-somma-aggiuntiva-bonus-rpf-9-dicembre-2026/">Rinuncia Bonus RPF · 9 dicembre 2026</a><a href="/scadenze/carta-dedicata-a-te-attivazione-16-dicembre-2026/">Carta Dedicata a te · 16 dicembre 2026</a><a href="/scadenze/disegni-plus-domande-17-dicembre-2026/">Disegni+ · 17 dicembre 2026</a><a href="/scadenze/sviluppo-competenze-pmi-domanda-21-dicembre-2026/">Competenze specialistiche delle PMI · 21 dicembre 2026</a><a href="/scadenze/assegni-frequenza-contributi-formativi-30-dicembre-2026/">Assegni di frequenza INPS · 30 dicembre 2026</a><a href="/scadenze/contributi-disabilita-grave-malattia-31-dicembre-2026/">Contributi disabilità e grave malattia · 31 dicembre 2026</a><a href="/scadenze/bonus-mamme-domanda-31-dicembre-2026/">Nuovo Bonus mamme 2026 · 31 dicembre 2026</a><a href="/scadenze/bonus-patente-autotrasporto-31-dicembre-2026/">Bonus Patente per l’autotrasporto · 31 dicembre 2026</a><a href="/scadenze/contributi-adozioni-internazionali-31-dicembre-2026/">Contributi per le adozioni internazionali · 31 dicembre 2026</a><a href="/scadenze/voucher-cloud-cybersecurity-20-gennaio-2027/">Voucher cloud e cybersecurity · 20 gennaio 2027</a></div></section>
+      <!-- DEADLINE_STATIC_DIRECTORY_END -->
+
+      <section class="archive-banner" aria-labelledby="archive-title"><div><p class="kicker">Storico</p><h2 id="archive-title">Scadenze concluse</h2><p>Le date trascorse escono dal calendario principale e restano consultabili nell’archivio.</p></div><a href="/scadenze/archivio/">Consulta l’archivio</a></section>
+
+      <section id="metodo" class="method-fold" aria-labelledby="method-title"><details><summary id="method-title">Come verifichiamo le date</summary><div class="method-panel"><p>Usiamo esclusivamente fonti istituzionali, enti gestori e portali ufficiali. Ogni scheda indica la fonte e l’ora dell’ultima verifica.</p><p><strong>Importante:</strong> CurioMondo aiuta a orientarsi ma non sostituisce l’ente competente. Controlla sempre il bando prima di agire.</p></div></details></section>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="shell"><a class="footer-brand" href="/" aria-label="CurioMondo, home">Curio<span>Mondo</span></a><p>Notizie verificate, con le fonti in chiaro.</p><nav aria-label="Informazioni sul sito"><a href="/pagine/chi-siamo.html">Chi siamo</a><a href="/pagine/metodo-editoriale.html">Metodo editoriale</a><a href="/pagine/correzioni.html">Correzioni</a><a href="/pagine/privacy.html">Privacy</a></nav></div></footer>
+  <script defer src="/assets/js/global-header-v275.js"></script>
+  <script defer src="/assets/js/scadenze-v1.js?v=9"></script>
+<script defer src="/assets/js/cm-native-banner-v1.js?v=7"></script>
+<script defer src="/assets/js/cm-date-banners-v1.js?v=8"></script></body>
+</html>
