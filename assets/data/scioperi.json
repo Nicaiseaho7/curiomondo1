@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "meta": {
     "timezone": "Europe/Rome",
-    "lastVerified": "2026-11-30T00:15:00+01:00",
-    "verificationLabel": "30 novembre 2026 alle ore 00:15",
+    "lastVerified": "2026-11-30T20:30:49+01:00",
+    "verificationLabel": "Aggiornamento sciopero del 4 dicembre: 30/11/2026 alle 20:30 (ora italiana)",
     "dataPolicy": "Sono pubblicati soltanto dati riscontrati in calendari o comunicazioni ufficiali. I campi non disponibili sono indicati come Non comunicato.",
     "officialSources": [
       {
@@ -488,14 +488,14 @@
       "endDate": "2026-12-04",
       "startsAt": "2026-12-03T21:00:00+01:00",
       "endsAt": "2026-12-04T23:59:00+01:00",
-      "scheduleText": "Intera giornata del 4 dicembre; ferroviario dalle 21:00 del 3 alle 21:00 del 4; autostrade dalle 22:00 del 3 alle 22:00 del 4; modalità territoriali per il TPL; modalità del comparto aereo non comunicate",
+      "scheduleText": "Intera giornata del 4 dicembre; ferroviario dalle 21:00 del 3 alle 21:00 del 4; autostrade dalle 22:00 del 3 alle 22:00 del 4; modalità territoriali per il TPL; trasporto aereo dalle 00:00 alle 23:59 del 4 dicembre, vedi la scheda ENAC",
       "sector": "altri",
       "sectorLabel": "Sciopero generale",
       "territory": "Tutta Italia",
       "services": "Categorie pubbliche e private; comparti ferroviario, autostradale, aereo e trasporto pubblico locale secondo le modalità ufficiali",
       "organizations": "CUB / ADL Varese / SGB / SBM / SGC / SI-COBAS; adesione AL-COBAS e LMO",
       "status": "proclamato",
-      "guarantees": "Trenord il 4 dicembre: corse in elenco 06:00–09:00 e 18:00–21:00. Treni del 3 dicembre garantiti se in partenza entro le 21:00 e con arrivo al capolinea entro le 22:00. Se soppressi i servizi aeroportuali, bus diretti Cadorna (via Paleocapa 1)–Malpensa e Stabio–Malpensa. Per gli altri operatori valgono i rispettivi avvisi. Autolinee Toscane (bus): 04:15–08:14 e 12:30–14:29. Trentino Trasporti: 05:30–08:30 e 16:00–19:00.",
+      "guarantees": "Trenord il 4 dicembre: corse in elenco 06:00–09:00 e 18:00–21:00. Treni del 3 dicembre garantiti se in partenza entro le 21:00 e con arrivo al capolinea entro le 22:00. Se soppressi i servizi aeroportuali, bus diretti Cadorna (via Paleocapa 1)–Malpensa e Stabio–Malpensa. Per gli altri operatori valgono i rispettivi avvisi. Autolinee Toscane (bus): 04:15–08:14 e 12:30–14:29. Trentino Trasporti: 05:30–08:30 e 16:00–19:00. Per il trasporto aereo, partenze programmate 07:00–10:00 e 18:00–21:00 e altri voli indicati nella scheda ENAC.",
       "national": true,
       "regions": [
         "abruzzo",
@@ -519,7 +519,7 @@
         "valle-d-aosta",
         "veneto"
       ],
-      "verifiedAt": "2026-11-30T00:15:00+01:00",
+      "verifiedAt": "2026-11-30T20:30:49+01:00",
       "source": {
         "label": "Calendario ufficiale MIT",
         "url": "https://scioperi.mit.gov.it/mit2/public/scioperi"
@@ -2141,9 +2141,210 @@
         "url": "https://scioperi.mit.gov.it/mit2/public/scioperi"
       },
       "article": null
+    },
+    {
+      "id": "2026-12-04-enac-aerei",
+      "title": "Sciopero del trasporto aereo: voli garantiti",
+      "sector": "aerei",
+      "sectorLabel": "Trasporto aereo",
+      "territory": "Tutta Italia",
+      "regions": [
+        "abruzzo",
+        "basilicata",
+        "calabria",
+        "campania",
+        "emilia-romagna",
+        "friuli-venezia-giulia",
+        "lazio",
+        "liguria",
+        "lombardia",
+        "marche",
+        "molise",
+        "piemonte",
+        "puglia",
+        "sardegna",
+        "sicilia",
+        "toscana",
+        "trentino-alto-adige",
+        "umbria",
+        "valle-d-aosta",
+        "veneto"
+      ],
+      "services": "Trasporto aereo: voli da assistere secondo l’elenco ENAC",
+      "organizations": "CUB / ADL Varese / SGB / SBM / SGC / SI-COBAS; adesione AL-COBAS e LMO",
+      "scheduleText": "4 dicembre, 00:00–23:59",
+      "guarantees": "Partenze in orario 07:00–10:00 e 18:00–21:00. Per gli altri voli garantiti consultare l’elenco ENAC. Per l’operatività del proprio volo, verificare con la compagnia.",
+      "national": true,
+      "status": "proclamato",
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-04",
+      "startsAt": "2026-12-04T00:00:00+01:00",
+      "endsAt": "2026-12-04T23:59:00+01:00",
+      "verifiedAt": "2026-11-30T20:30:49+01:00",
+      "source": {
+        "label": "ENAC, elenco del 4 dicembre",
+        "url": "https://www.enac.gov.it/news/voli-garantiti-in-caso-di-sciopero-4-dicembre-2026/"
+      },
+      "article": null
+    },
+    {
+      "id": "2026-12-04-eav-campania",
+      "title": "Sciopero EAV del 4 dicembre",
+      "sector": "tpl",
+      "sectorLabel": "Trasporto pubblico locale",
+      "territory": "Campania",
+      "regions": [
+        "campania"
+      ],
+      "services": "Treni e autobus EAV",
+      "organizations": "Adesione OR.S.A. e USB",
+      "scheduleText": "Venerdì 4 dicembre, 24 ore",
+      "guarantees": "05:30–08:30 e 16:30–19:30. Verificare le singole partenze negli avvisi di linea.",
+      "national": false,
+      "status": "proclamato",
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-04",
+      "startsAt": "2026-12-04T00:00:00+01:00",
+      "endsAt": "2026-12-04T23:59:00+01:00",
+      "verifiedAt": "2026-11-30T20:30:49+01:00",
+      "source": {
+        "label": "EAV",
+        "url": "https://www.eavsrl.it/comunicato-stampa-sciopero-generale-nazionale-del-4-dicembre-2026/"
+      },
+      "article": {
+        "url": "/notizie/eav-sciopero-corse-garantite-4-dicembre-30-novembre-2026.html",
+        "title": "EAV, sciopero del 4 dicembre: le fasce garantite per treni e autobus",
+        "summary": "Il gestore campano ha pubblicato gli orari protetti del mattino e del pomeriggio. Fuori da quelle fasce sono possibili soppressioni.",
+        "image": "/assets/images/editorial-auto/eav-sciopero-corse-garantite-4-dicembre-30-novembre-2026-v1720-1200.webp",
+        "imageAlt": "Mezzi del trasporto regionale e viaggiatori in attesa",
+        "publishedAt": "2026-11-30T19:00:39+01:00"
+      }
+    },
+    {
+      "id": "2026-12-04-adriabus",
+      "title": "Sciopero Adriabus del 4 dicembre",
+      "sector": "tpl",
+      "sectorLabel": "Trasporto pubblico locale",
+      "territory": "Pesaro e Urbino",
+      "regions": [
+        "marche"
+      ],
+      "services": "Autobus Adriabus",
+      "organizations": "USB",
+      "scheduleText": "Venerdì 4 dicembre",
+      "guarantees": "Possibili disagi 08:30–16:59 e dalle 20:00 a fine servizio. Esclusi gli scuolabus e i servizi per le persone con disabilità.",
+      "national": false,
+      "status": "proclamato",
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-04",
+      "startsAt": "2026-12-04T00:00:00+01:00",
+      "endsAt": "2026-12-04T23:59:00+01:00",
+      "verifiedAt": "2026-11-30T20:30:49+01:00",
+      "source": {
+        "label": "Adriabus",
+        "url": "https://www.adriabus.eu/sciopero-04-dicembre-2026/"
+      },
+      "article": {
+        "url": "/notizie/adriabus-sciopero-fasce-scuolabus-30-novembre-2026.html",
+        "title": "Adriabus, venerdì 4 dicembre possibili disagi: scuolabus esclusi dallo sciopero",
+        "summary": "L’avviso distingue due periodi senza garanzia. Esclusi anche i servizi per le persone con disabilità.",
+        "image": "/assets/images/editorial-auto/adriabus-sciopero-fasce-scuolabus-30-novembre-2026-v1720-1200.webp",
+        "imageAlt": "Autobus urbano e scuolabus in una piazza",
+        "publishedAt": "2026-11-30T19:00:49+01:00"
+      }
+    },
+    {
+      "id": "2026-12-04-mom-treviso",
+      "title": "Sciopero Mobilità di Marca del 4 dicembre",
+      "sector": "tpl",
+      "sectorLabel": "Trasporto pubblico locale",
+      "territory": "Treviso e provincia",
+      "regions": [
+        "veneto"
+      ],
+      "services": "Corse MOM",
+      "organizations": "Adesione USB",
+      "scheduleText": "Venerdì 4 dicembre, 24 ore",
+      "guarantees": "Partenze garantite 05:00–08:29 e 12:30–14:59. Rete urbana di Treviso: 05:00–08:09 e 12:10–14:39. Le corse garantite proseguono fino al capolinea indicato.",
+      "national": false,
+      "status": "proclamato",
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-04",
+      "startsAt": "2026-12-04T00:00:00+01:00",
+      "endsAt": "2026-12-04T23:59:00+01:00",
+      "verifiedAt": "2026-11-30T20:30:49+01:00",
+      "source": {
+        "label": "Mobilità di Marca",
+        "url": "https://mobilitadimarca.it/news/489/avviso-di-sciopero-04-12-2026"
+      },
+      "article": {
+        "url": "/notizie/quinto-treviso-sciopero-mom-contarina-30-novembre-2026.html",
+        "title": "Quinto di Treviso, venerdì sciopero di bus e raccolta rifiuti: cosa resta garantito",
+        "summary": "Il Comune rimanda agli orari protetti di Mobilità di Marca e agli avvisi di Contarina per l’esposizione dei contenitori.",
+        "image": "/assets/images/editorial-auto/quinto-treviso-sciopero-mom-contarina-30-novembre-2026-v1720-1200.webp",
+        "imageAlt": "Autobus fermo presso una pensilina in una via del Trevigiano",
+        "publishedAt": "2026-11-30T19:02:04+01:00"
+      }
+    },
+    {
+      "id": "2026-12-04-contarina-treviso",
+      "title": "Sciopero Contarina del 4 dicembre",
+      "sector": "altri",
+      "sectorLabel": "Igiene urbana",
+      "territory": "Comuni serviti da Contarina",
+      "regions": [
+        "veneto"
+      ],
+      "services": "Raccolta rifiuti e altri servizi Contarina",
+      "organizations": "Sciopero generale",
+      "scheduleText": "Venerdì 4 dicembre, intera giornata",
+      "guarantees": "Raccolta garantita per le utenze protette, tra cui ospedali, case di riposo e scuole. Ritirare il contenitore in giornata anche se non svuotato.",
+      "national": false,
+      "status": "proclamato",
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-04",
+      "startsAt": "2026-12-04T00:00:00+01:00",
+      "endsAt": "2026-12-04T23:59:00+01:00",
+      "verifiedAt": "2026-11-30T20:30:49+01:00",
+      "source": {
+        "label": "Contarina",
+        "url": "https://contarina.it/news/389/sciopero-generale-venerdi-a-4-dicembre-2026"
+      },
+      "article": {
+        "url": "/notizie/quinto-treviso-sciopero-mom-contarina-30-novembre-2026.html",
+        "title": "Quinto di Treviso, venerdì sciopero di bus e raccolta rifiuti: cosa resta garantito",
+        "summary": "Il Comune rimanda agli orari protetti di Mobilità di Marca e agli avvisi di Contarina per l’esposizione dei contenitori.",
+        "image": "/assets/images/editorial-auto/quinto-treviso-sciopero-mom-contarina-30-novembre-2026-v1720-1200.webp",
+        "imageAlt": "Autobus fermo presso una pensilina in una via del Trevigiano",
+        "publishedAt": "2026-11-30T19:02:04+01:00"
+      }
     }
   ],
   "articles": [
+    {
+      "url": "/notizie/quinto-treviso-sciopero-mom-contarina-30-novembre-2026.html",
+      "title": "Quinto di Treviso, venerdì sciopero di bus e raccolta rifiuti: cosa resta garantito",
+      "summary": "Il Comune rimanda agli orari protetti di Mobilità di Marca e agli avvisi di Contarina per l’esposizione dei contenitori.",
+      "image": "/assets/images/editorial-auto/quinto-treviso-sciopero-mom-contarina-30-novembre-2026-v1720-1200.webp",
+      "imageAlt": "Autobus fermo presso una pensilina in una via del Trevigiano",
+      "publishedAt": "2026-11-30T19:02:04+01:00"
+    },
+    {
+      "url": "/notizie/adriabus-sciopero-fasce-scuolabus-30-novembre-2026.html",
+      "title": "Adriabus, venerdì 4 dicembre possibili disagi: scuolabus esclusi dallo sciopero",
+      "summary": "L’avviso distingue due periodi senza garanzia. Esclusi anche i servizi per le persone con disabilità.",
+      "image": "/assets/images/editorial-auto/adriabus-sciopero-fasce-scuolabus-30-novembre-2026-v1720-1200.webp",
+      "imageAlt": "Autobus urbano e scuolabus in una piazza",
+      "publishedAt": "2026-11-30T19:00:49+01:00"
+    },
+    {
+      "url": "/notizie/eav-sciopero-corse-garantite-4-dicembre-30-novembre-2026.html",
+      "title": "EAV, sciopero del 4 dicembre: le fasce garantite per treni e autobus",
+      "summary": "Il gestore campano ha pubblicato gli orari protetti del mattino e del pomeriggio. Fuori da quelle fasce sono possibili soppressioni.",
+      "image": "/assets/images/editorial-auto/eav-sciopero-corse-garantite-4-dicembre-30-novembre-2026-v1720-1200.webp",
+      "imageAlt": "Mezzi del trasporto regionale e viaggiatori in attesa",
+      "publishedAt": "2026-11-30T19:00:39+01:00"
+    },
     {
       "url": "/notizie/sciopero-4-dicembre-autolinee-toscane-trentino-trasporti-fasce-garantite-28-novembre-2026.html",
       "title": "Sciopero del 4 dicembre: gli orari garantiti dei bus in Toscana e dei mezzi in Trentino",
