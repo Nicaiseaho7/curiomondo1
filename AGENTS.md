@@ -16,6 +16,12 @@ A ogni lotto, prima del push:
 
 Non riscrivere notizie già indicizzate per fare spazio. La pulizia riguarda solo l’elenco News.
 
+## Riquadro dati — solo «In breve» (30 novembre 2026)
+
+Ordine del proprietario. Non scade. Vale per ogni notizia nuova. Gli articoli già online non si riscrivono.
+
+Il riquadro con tre dati si intitola solo **In breve** (`aside.cm-flow-brief`). Non si usa più «Il punto in tre dati», né il pannello `cm-insight` / `cm-data-cube`. Se un pacchetto nuovo lo porta, prima del push si cambia il titolo in «In breve» e si lascia il markup di `cm-flow-brief`. Non si toglie il riquadro.
+
 ## Autonomia autorizzata dal proprietario — 2 ottobre 2026
 
 Le richieste operative del proprietario autorizzano gli interventi necessari per portarle a termine nel progetto CurioMondo, inclusi aggiornamenti dei protocolli, correzioni e pubblicazione su `main`. Procedere senza riconferme per il lavoro già autorizzato e completare le verifiche necessarie.
