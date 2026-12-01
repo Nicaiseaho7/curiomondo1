@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "meta": {
     "timezone": "Europe/Rome",
-    "lastVerified": "2026-11-30T20:30:49+01:00",
-    "verificationLabel": "Aggiornamento sciopero del 4 dicembre: 30/11/2026 alle 20:30 (ora italiana)",
+    "lastVerified": "2026-12-02T00:20:00+01:00",
+    "verificationLabel": "Verifica calendario ufficiale MIT: 02/12/2026 alle 00:20 (ora italiana)",
     "dataPolicy": "Sono pubblicati soltanto dati riscontrati in calendari o comunicazioni ufficiali. I campi non disponibili sono indicati come Non comunicato.",
     "officialSources": [
       {
@@ -1084,23 +1084,23 @@
     {
       "id": "mit-2026-12-15-amc-casale-monferrato",
       "title": "Sciopero del personale AMC di Casale Monferrato",
-      "startDate": "2026-12-15",
-      "endDate": "2026-12-15",
-      "startsAt": "2026-12-15T09:00:00+01:00",
-      "endsAt": "2026-12-15T11:30:00+01:00",
-      "scheduleText": "2 ore e 30 minuti, dalle 9:00 alle 11:30",
+      "startDate": "2026-12-16",
+      "endDate": "2026-12-16",
+      "startsAt": "2026-12-16T00:00:00+01:00",
+      "endsAt": "2026-12-16T23:59:00+01:00",
+      "scheduleText": "Non comunicato",
       "sector": "tpl",
       "sectorLabel": "Trasporto pubblico locale",
       "territory": "Casale Monferrato (AL)",
       "services": "Personale soc. AMC di Casale Monferrato (AL)",
       "organizations": "OSP FILT-CGIL",
-      "status": "proclamato",
+      "status": "modificato",
       "guarantees": "Non comunicato",
       "national": false,
       "regions": [
         "piemonte"
       ],
-      "verifiedAt": "2026-11-30T00:15:00+01:00",
+      "verifiedAt": "2026-12-02T00:20:00+01:00",
       "source": {
         "label": "Calendario ufficiale MIT",
         "url": "https://scioperi.mit.gov.it/mit2/public/scioperi"
@@ -2351,6 +2351,123 @@
         "imageAlt": "Lavoratori davanti ai cancelli di una cantina veronese in una scena illustrativa",
         "publishedAt": "2026-12-01T05:26:19+01:00"
       }
+    },
+    {
+      "id": "mit-2027-01-10-rfi-manutenzione-infrastrutture-assemblea",
+      "title": "Sciopero del personale RFI Impianti Manutenzione Infrastrutture",
+      "startDate": "2027-01-10",
+      "endDate": "2027-01-10",
+      "startsAt": "2027-01-10T00:00:00+01:00",
+      "endsAt": "2027-01-10T23:59:00+01:00",
+      "scheduleText": "24 ore",
+      "sector": "treni",
+      "sectorLabel": "Trasporto ferroviario",
+      "territory": "Tutta Italia",
+      "services": "Personale RFI Impianti Manutenzione Infrastrutture",
+      "organizations": "ASSEMBLEA NAZIONALE LAVORATORI MANUTENZIONE INFRASTRUTTURA RFI",
+      "status": "proclamato",
+      "guarantees": "Non comunicato",
+      "national": true,
+      "regions": [
+        "abruzzo",
+        "basilicata",
+        "calabria",
+        "campania",
+        "emilia-romagna",
+        "friuli-venezia-giulia",
+        "lazio",
+        "liguria",
+        "lombardia",
+        "marche",
+        "molise",
+        "piemonte",
+        "puglia",
+        "sardegna",
+        "sicilia",
+        "toscana",
+        "trentino-alto-adige",
+        "umbria",
+        "valle-d-aosta",
+        "veneto"
+      ],
+      "verifiedAt": "2026-12-02T00:20:00+01:00",
+      "source": {
+        "label": "Calendario ufficiale MIT",
+        "url": "https://scioperi.mit.gov.it/mit2/public/scioperi"
+      },
+      "article": null
+    },
+    {
+      "id": "mit-2027-01-10-rfi-manutenzione-infrastrutture-cobas",
+      "title": "Sciopero del personale RFI Impianti Manutenzione Infrastrutture",
+      "startDate": "2027-01-10",
+      "endDate": "2027-01-10",
+      "startsAt": "2027-01-10T00:00:00+01:00",
+      "endsAt": "2027-01-10T23:59:00+01:00",
+      "scheduleText": "24 ore",
+      "sector": "treni",
+      "sectorLabel": "Trasporto ferroviario",
+      "territory": "Tutta Italia",
+      "services": "Personale RFI Impianti Manutenzione Infrastrutture",
+      "organizations": "COBAS LAVORO PRIVATO/COORDINAMENTO FERROVIERI",
+      "status": "proclamato",
+      "guarantees": "Non comunicato",
+      "national": true,
+      "regions": [
+        "abruzzo",
+        "basilicata",
+        "calabria",
+        "campania",
+        "emilia-romagna",
+        "friuli-venezia-giulia",
+        "lazio",
+        "liguria",
+        "lombardia",
+        "marche",
+        "molise",
+        "piemonte",
+        "puglia",
+        "sardegna",
+        "sicilia",
+        "toscana",
+        "trentino-alto-adige",
+        "umbria",
+        "valle-d-aosta",
+        "veneto"
+      ],
+      "verifiedAt": "2026-12-02T00:20:00+01:00",
+      "source": {
+        "label": "Calendario ufficiale MIT",
+        "url": "https://scioperi.mit.gov.it/mit2/public/scioperi"
+      },
+      "article": null
+    },
+    {
+      "id": "mit-2027-01-11-12-gsa-a1-sorveglianza-antincendio",
+      "title": "Sciopero del personale GSA addetto alla sorveglianza antincendio Autostrada A1 tratta Incisa-Sasso Marconi",
+      "startDate": "2027-01-11",
+      "endDate": "2027-01-12",
+      "startsAt": "2027-01-11T08:00:00+01:00",
+      "endsAt": "2027-01-12T08:00:00+01:00",
+      "scheduleText": "24 ore: primo turno dalle 8:00 alle 20:00 - secondo turno dalle 20:00 alle 8:00 del 12/01",
+      "sector": "altri",
+      "sectorLabel": "Circolazione e sicurezza stradale",
+      "territory": "Autostrada A1 tratta Incisa-Sasso Marconi",
+      "services": "Personale soc. GSA addetto alla sorveglianza antincendio Autostrada A1 tratta Incisa-Sasso Marconi",
+      "organizations": "OSP SGB",
+      "status": "proclamato",
+      "guarantees": "Non comunicato",
+      "national": false,
+      "regions": [
+        "toscana",
+        "emilia-romagna"
+      ],
+      "verifiedAt": "2026-12-02T00:20:00+01:00",
+      "source": {
+        "label": "Calendario ufficiale MIT",
+        "url": "https://scioperi.mit.gov.it/mit2/public/scioperi"
+      },
+      "article": null
     }
   ],
   "articles": [
