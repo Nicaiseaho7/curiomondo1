@@ -1,5 +1,5 @@
 {
-  "lastVerified": "2026-11-28T10:36:26+01:00",
+  "lastVerified": "2026-12-01T14:13:29+01:00",
   "items": [
     {
       "id": "ape-sociale-domanda-30-novembre-2026",
@@ -305,11 +305,11 @@
       "title": "Disegni+: apertura delle domande 2026",
       "shortTitle": "Disegni+",
       "summary": "Dal 17 dicembre parte la procedura per gli incentivi destinati alla valorizzazione di disegni e modelli delle PMI.",
-      "sourceUrl": "https://www.mimit.gov.it/it/incentivi/disegni-2026",
-      "sourceName": "Mimit",
+      "sourceUrl": "https://www.disegnipiu2026.it/faq",
+      "sourceName": "Portale ufficiale Disegni+",
       "audience": "PMI",
       "region": "Tutta Italia",
-      "how": "Domanda tramite la piattaforma ufficiale Disegni+ secondo le modalità del bando.",
+      "how": "Invia la domanda sulla piattaforma ufficiale Disegni+ il 17 dicembre dalle 12:00 alle 18:00 (ora italiana). Se restano fondi, lo sportello riapre nella stessa fascia nei successivi giorni lavorativi, dal lunedì al venerdì.",
       "requirements": [
         "Micro, piccola o media impresa con sede in Italia",
         "Disegno o modello ammissibile",
@@ -326,10 +326,10 @@
       "amount": "Contributo in conto capitale",
       "dateType": "apertura",
       "category": "Imprese",
-      "date": "2026-12-17T23:59:59+01:00",
-      "allDay": true,
+      "date": "2026-12-17T12:00:00+01:00",
+      "allDay": false,
       "status": "attiva",
-      "lastVerified": "2026-11-28T02:24:14+01:00"
+      "lastVerified": "2026-12-01T14:13:29+01:00"
     },
     {
       "id": "marchi-plus-domande-3-dicembre-2026",
@@ -337,11 +337,11 @@
       "title": "Marchi+: apertura delle domande 2026",
       "shortTitle": "Marchi+",
       "summary": "Dal 3 dicembre le PMI possono accedere alla procedura prevista per gli incentivi dedicati alla tutela dei marchi all’estero.",
-      "sourceUrl": "https://www.mimit.gov.it/it/incentivi/marchi-2026",
-      "sourceName": "Mimit",
+      "sourceUrl": "https://marchipiu2026.it/come-accedere-alle-agevolazioni",
+      "sourceName": "Portale ufficiale Marchi+",
       "audience": "PMI",
       "region": "Tutta Italia",
-      "how": "Domanda attraverso la procedura informatica ufficiale Marchi+.",
+      "how": "Invia la domanda sulla piattaforma ufficiale Marchi+ il 3 dicembre dalle 12:00 alle 18:00 (ora italiana). Se restano fondi, lo sportello riapre nella stessa fascia nei successivi giorni lavorativi, dal lunedì al venerdì.",
       "requirements": [
         "Micro, piccola o media impresa",
         "Requisiti previsti dal bando 2026",
@@ -358,10 +358,10 @@
       "amount": "Contributo a fondo perduto",
       "dateType": "apertura",
       "category": "Imprese",
-      "date": "2026-12-03T23:59:59+01:00",
-      "allDay": true,
+      "date": "2026-12-03T12:00:00+01:00",
+      "allDay": false,
       "status": "attiva",
-      "lastVerified": "2026-11-28T02:24:14+01:00"
+      "lastVerified": "2026-12-01T14:13:29+01:00"
     },
     {
       "id": "on-oltre-nuove-imprese-tasso-zero-chiusura-1-dicembre-2026",
@@ -632,6 +632,36 @@
       "allDay": true,
       "status": "attiva",
       "lastVerified": "2026-11-28T10:36:26+01:00"
+    },
+    {
+      "id": "imu-saldo-16-dicembre-2026",
+      "slug": "imu-saldo-16-dicembre-2026",
+      "title": "Saldo IMU 2026",
+      "shortTitle": "Saldo IMU",
+      "summary": "Il 16 dicembre è la scadenza ordinaria per il saldo IMU 2026, per chi deve versarlo.",
+      "sourceUrl": "https://def.finanze.it/DocTribFrontend/getAttoNormativoDetail.do?ACTION=getArticolo&codiceOrdinamento=0000000000000010000000000000000000000000007620000000000000000000000000000000000000000000000000000&id=%7B2A89E911-9717-4DF1-9152-8F67AC56C37F%7D",
+      "sourceName": "Dipartimento delle Finanze, legge 160/2019, art. 1, comma 762",
+      "audience": "Contribuenti",
+      "region": "Tutta Italia",
+      "how": "Consulta le aliquote 2026 e le istruzioni del Comune in cui si trova l’immobile. Per Roma, la notizia collegata rimanda al servizio del Comune.",
+      "requirements": [
+        "Essere tenuti al versamento dell’IMU per il 2026."
+      ],
+      "articles": [
+        {
+          "url": "/notizie/roma-saldo-imu-2026-scadenza-16-dicembre-calcolo-online.html",
+          "image": "/assets/images/editorial-auto/roma-saldo-imu-2026-scadenza-16-dicembre-calcolo-online-1200.webp",
+          "title": "Roma, saldo Imu 2026: scadenza il 16 dicembre e calcolo online",
+          "description": "Roma Capitale ha pubblicato la scheda operativa per verificare l’importo dovuto e preparare il versamento."
+        }
+      ],
+      "amount": null,
+      "dateType": "scadenza",
+      "category": "Fisco",
+      "date": "2026-12-16T23:59:59+01:00",
+      "allDay": true,
+      "status": "attiva",
+      "lastVerified": "2026-12-01T14:13:29+01:00"
     }
   ]
 }
