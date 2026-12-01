@@ -2318,9 +2318,50 @@
         "imageAlt": "Autobus fermo presso una pensilina in una via del Trevigiano",
         "publishedAt": "2026-11-30T19:02:04+01:00"
       }
+    },
+    {
+      "id": "2026-12-01-cantine-montresor-verona",
+      "title": "Sciopero alle Cantine Montresor di Verona",
+      "sector": "altri",
+      "sectorLabel": "Agroalimentare",
+      "territory": "Verona",
+      "regions": [
+        "veneto"
+      ],
+      "services": "Produzione e uffici delle Cantine Giacomo Montresor",
+      "organizations": "Flai Cgil, Fai Cisl",
+      "scheduleText": "Martedì 1° dicembre, intera giornata. Presidio dalle 7 alle 13 in via Cà di Cozzi 16.",
+      "guarantees": "Non comunicato",
+      "national": false,
+      "status": "proclamato",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-01",
+      "startsAt": "2026-12-01T00:00:00+01:00",
+      "endsAt": "2026-12-01T23:59:00+01:00",
+      "verifiedAt": "2026-12-01T06:25:00+01:00",
+      "source": {
+        "label": "Verona News",
+        "url": "https://www.veronanews.net/tagli-del-personale-alle-cantine-montresor-protesta-di-flai-cgil-e-fai-cisl/"
+      },
+      "article": {
+        "url": "/notizie/verona-cantine-montresor-sciopero-1-dicembre-2026.html",
+        "title": "Verona, sciopero alle Cantine Montresor contro i tagli annunciati",
+        "summary": "Flai Cgil e Fai Cisl convocano un presidio dalle 7 alle 13. Secondo i sindacati la procedura riguarda 12 posti; mercoledì il primo incontro.",
+        "image": "/assets/images/editorial-auto/verona-cantine-montresor-sciopero-1-dicembre-2026-v1723-1200.webp",
+        "imageAlt": "Lavoratori davanti ai cancelli di una cantina veronese in una scena illustrativa",
+        "publishedAt": "2026-12-01T05:26:19+01:00"
+      }
     }
   ],
   "articles": [
+    {
+      "url": "/notizie/verona-cantine-montresor-sciopero-1-dicembre-2026.html",
+      "title": "Verona, sciopero alle Cantine Montresor contro i tagli annunciati",
+      "summary": "Flai Cgil e Fai Cisl convocano un presidio dalle 7 alle 13. Secondo i sindacati la procedura riguarda 12 posti; mercoledì il primo incontro.",
+      "image": "/assets/images/editorial-auto/verona-cantine-montresor-sciopero-1-dicembre-2026-v1723-1200.webp",
+      "imageAlt": "Lavoratori davanti ai cancelli di una cantina veronese in una scena illustrativa",
+      "publishedAt": "2026-12-01T05:26:19+01:00"
+    },
     {
       "url": "/notizie/quinto-treviso-sciopero-mom-contarina-30-novembre-2026.html",
       "title": "Quinto di Treviso, venerdì sciopero di bus e raccolta rifiuti: cosa resta garantito",
