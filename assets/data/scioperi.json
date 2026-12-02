@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "meta": {
     "timezone": "Europe/Rome",
-    "lastVerified": "2026-12-02T13:53:33+01:00",
-    "verificationLabel": "Verifica calendario ufficiale MIT: 02/12/2026 alle 00:20 (ora italiana)",
+    "lastVerified": "2026-12-03T00:20:00+01:00",
+    "verificationLabel": "Verifica calendario ufficiale MIT: 03/12/2026 alle 00:20 (ora italiana)",
     "dataPolicy": "Sono pubblicati soltanto dati riscontrati in calendari o comunicazioni ufficiali. I campi non disponibili sono indicati come Non comunicato.",
     "officialSources": [
       {
@@ -634,6 +634,32 @@
         "lazio"
       ],
       "verifiedAt": "2026-11-30T00:15:00+01:00",
+      "source": {
+        "label": "Calendario ufficiale MIT",
+        "url": "https://scioperi.mit.gov.it/mit2/public/scioperi"
+      },
+      "article": null
+    },
+    {
+      "id": "mit-2026-12-14-15-mns-trasporti-gls-pratosardo",
+      "title": "Sciopero del personale MNS Trasporti presso GLS Italy di Pratosardo (NU)",
+      "startDate": "2026-12-14",
+      "endDate": "2026-12-15",
+      "startsAt": "2026-12-14T00:00:00+01:00",
+      "endsAt": "2026-12-15T23:59:00+01:00",
+      "scheduleText": "Non comunicato",
+      "sector": "altri",
+      "sectorLabel": "Trasporto merci",
+      "territory": "Sardegna, Nuoro",
+      "services": "Personale soc. MNS Trasporti operante presso la sede operativa GLS Italy di Pratosardo (NU)",
+      "organizations": "Non comunicato",
+      "status": "proclamato",
+      "guarantees": "Non comunicato",
+      "national": false,
+      "regions": [
+        "sardegna"
+      ],
+      "verifiedAt": "2026-12-03T00:15:00+01:00",
       "source": {
         "label": "Calendario ufficiale MIT",
         "url": "https://scioperi.mit.gov.it/mit2/public/scioperi"
