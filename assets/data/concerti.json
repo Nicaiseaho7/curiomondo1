@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Europe/Rome",
-  "lastVerified": "2026-12-02T17:31:15+01:00",
+  "lastVerified": "2026-12-02T18:30:14+01:00",
   "disclaimer": "Date, orari e disponibilità possono cambiare. Prima dell'acquisto verifica sempre la pagina ufficiale del promotore o della biglietteria autorizzata.",
   "events": [
     {
@@ -14631,6 +14631,144 @@
       "showTime": true,
       "sourceUrl": "https://cultura.gov.it/evento/margherita-100-quando-il-libro-diventa-gioiello",
       "end": "2027-02-26T19:00:00+01:00"
+    },
+    {
+      "kind": "evento",
+      "id": "milano-rovati-simeti-civetta-in-corteo-2026-12-02",
+      "featured": false,
+      "status": "annunciato",
+      "ticketStatus": "unknown",
+      "lastVerified": "2026-12-02T17:42:50+01:00",
+      "article": {
+        "url": "/notizie/milano-rovati-simeti-civetta-in-corteo-2-dicembre-2026.html",
+        "title": "Milano, alla Fondazione Rovati l’albero di Natale di Simeti nasce dalle ceramiche etrusche",
+        "description": "La Civetta in corteo è nell’atrio di corso Venezia dal 2 dicembre al 6 gennaio. Rame e porcellana riprendono figure della collezione.",
+        "image": "/assets/images/editorial-auto/milano-rovati-simeti-civetta-in-corteo-2-dicembre-2026-v1734-800.webp"
+      },
+      "artist": "La Civetta in corteo",
+      "city": "Milano",
+      "province": "MI",
+      "region": "Lombardia",
+      "venue": "Fondazione Luigi Rovati, atrio",
+      "start": "2026-12-02T00:00:00+01:00",
+      "showTime": false,
+      "sourceUrl": "https://www.fondazioneluigirovati.org/it/appuntamenti-e-mostre/mostre/francesco-simeti-la-civetta-in-corteo/",
+      "end": "2027-01-06T23:59:59+01:00"
+    },
+    {
+      "kind": "evento",
+      "id": "milano-hus-art-a-porter-sesta-edizione-2026-12-02",
+      "featured": false,
+      "status": "annunciato",
+      "ticketStatus": "unknown",
+      "lastVerified": "2026-12-02T17:42:50+01:00",
+      "article": {
+        "url": "/notizie/milano-hus-art-a-porter-sesta-edizione-2-dicembre-2026.html",
+        "title": "Art à porter torna a Milano con la sesta collettiva di Spazio HUS",
+        "description": "Da via San Fermo una mostra che mette insieme artisti già passati dalla galleria e nuove proposte, fra pittura, fotografia, design, collage e scultura.",
+        "image": "/assets/images/editorial-auto/milano-hus-art-a-porter-sesta-edizione-2-dicembre-2026-v1734-800.webp"
+      },
+      "artist": "Art à porter",
+      "city": "Milano",
+      "province": "MI",
+      "region": "Lombardia",
+      "venue": "Spazio HUS",
+      "start": "2026-12-02T17:00:00+01:00",
+      "showTime": true,
+      "sourceUrl": "https://www.husmilano.com/events/art-a-porter-mostra-collettiva-di-arte-accessibile",
+      "end": "2027-01-08T18:00:00+01:00"
+    },
+    {
+      "kind": "evento",
+      "id": "tivoli-villa-adriana-este-ercole-immacolata-2026-12-08",
+      "featured": false,
+      "status": "annunciato",
+      "ticketStatus": "unknown",
+      "lastVerified": "2026-12-02T17:42:50+01:00",
+      "article": {
+        "url": "/notizie/tivoli-villa-adriana-este-ercole-immacolata-2-dicembre-2026.html",
+        "title": "Tivoli, le tre VILLÆ aperte l’8 dicembre: Villa d’Este visitabile anche lunedì mattina",
+        "description": "Il calendario ufficiale distingue l’ingresso gratuito del 6 dalle tariffe ordinarie dell’Immacolata. Orari e ultimi ingressi cambiano secondo il sito.",
+        "image": "/assets/images/editorial-auto/tivoli-villa-adriana-este-ercole-immacolata-2-dicembre-2026-v1734-800.webp"
+      },
+      "artist": "Aperture delle VILLÆ per l’Immacolata",
+      "city": "Tivoli",
+      "province": "RM",
+      "region": "Lazio",
+      "venue": "Villa Adriana, Villa d’Este e Santuario di Ercole Vincitore",
+      "start": "2026-12-08T00:00:00+01:00",
+      "showTime": false,
+      "sourceUrl": "https://villae.cultura.gov.it/2026/12/02/limmacolata-nelle-villae-l8-dicembre-aperte-villa-adriana-villa-deste-e-santuario-di-ercole-vincitore/",
+      "end": "2026-12-08T17:00:00+01:00"
+    },
+    {
+      "kind": "evento",
+      "id": "torino-regio-roberto-bolle-gala-dicembre-2026-12-02",
+      "featured": false,
+      "status": "annunciato",
+      "ticketStatus": "unknown",
+      "lastVerified": "2026-12-02T17:42:50+01:00",
+      "article": {
+        "url": "/notizie/torino-regio-roberto-bolle-gala-dicembre-2-dicembre-2026.html",
+        "title": "Roberto Bolle torna al Teatro Regio di Torino per tre serate di gala",
+        "description": "Dal 2 al 4 dicembre il gala di Artedanza apre il mese dedicato al balletto. Nel cartellone seguono Tokyo Ballet e Schiaccianoci.",
+        "image": "/assets/images/editorial-auto/torino-regio-roberto-bolle-gala-dicembre-2-dicembre-2026-v1734-800.webp"
+      },
+      "artist": "Roberto Bolle and Friends",
+      "city": "Torino",
+      "province": "TO",
+      "region": "Piemonte",
+      "venue": "Teatro Regio di Torino",
+      "start": "2026-12-02T20:00:00+01:00",
+      "showTime": true,
+      "sourceUrl": "https://www.teatroregio.torino.it/opera-e-balletto-2026-2027/roberto-bolle-and-friends",
+      "end": "2026-12-04T23:59:59+01:00"
+    },
+    {
+      "kind": "evento",
+      "id": "milano-mudec-nidhal-chamekh-agora-2026-12-03",
+      "featured": false,
+      "status": "annunciato",
+      "ticketStatus": "unknown",
+      "lastVerified": "2026-12-02T17:42:50+01:00",
+      "article": {
+        "url": "/notizie/milano-mudec-nidhal-chamekh-agora-2-dicembre-2026.html",
+        "title": "Milano, Nidhal Chamekh trasforma le vetrate del Mudec in un archivio di immagini",
+        "description": "L’installazione dell’artista tunisino sarà visibile gratuitamente dal 3 dicembre al 26 settembre 2027. Espone fotografie, disegni e documenti sull’esilio e sulla memoria coloniale.",
+        "image": "/assets/images/editorial-auto/milano-mudec-nidhal-chamekh-agora-2-dicembre-2026-v1734-800.webp"
+      },
+      "artist": "D’altronde, siamo di qui",
+      "city": "Milano",
+      "province": "MI",
+      "region": "Lombardia",
+      "venue": "Agorà del MUDEC – Museo delle Culture",
+      "start": "2026-12-03T00:00:00+01:00",
+      "showTime": false,
+      "sourceUrl": "https://www.mudec.it/daltronde-siamo-di-qui-nidhal-chamekh/",
+      "end": "2027-09-26T23:59:59+02:00"
+    },
+    {
+      "kind": "evento",
+      "id": "firenze-natale-2026-programma-quartieri-2026-12-06",
+      "featured": false,
+      "status": "annunciato",
+      "ticketStatus": "unknown",
+      "lastVerified": "2026-12-02T17:42:50+01:00",
+      "article": {
+        "url": "/notizie/firenze-natale-2026-programma-quartieri-2-dicembre-2026.html",
+        "title": "Natale a Firenze, dal Comune il calendario di luci, artigianato e musei",
+        "description": "Programma pubblicato il 2 dicembre: proiezioni dal 6, mercati nelle piazze e visite con torcia tra Palazzo Medici Riccardi e Museo Bardini.",
+        "image": "/assets/images/editorial-auto/firenze-natale-2026-programma-quartieri-2-dicembre-2026-v1734-800.webp"
+      },
+      "artist": "Florence Lights Up – Onde di luce",
+      "city": "Firenze",
+      "province": "FI",
+      "region": "Toscana",
+      "venue": "Monumenti e piazze di Firenze",
+      "start": "2026-12-06T00:00:00+01:00",
+      "showTime": false,
+      "sourceUrl": "https://www.comune.firenze.it/novita/notizie/natale-2026-tutti-gli-appuntamenti",
+      "end": "2027-01-06T23:59:59+01:00"
     }
   ]
 }
