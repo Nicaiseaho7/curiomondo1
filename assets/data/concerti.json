@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Europe/Rome",
-  "lastVerified": "2026-12-02T18:30:14+01:00",
+  "lastVerified": "2026-12-02T21:53:18+01:00",
   "disclaimer": "Date, orari e disponibilità possono cambiare. Prima dell'acquisto verifica sempre la pagina ufficiale del promotore o della biglietteria autorizzata.",
   "events": [
     {
@@ -14769,6 +14769,78 @@
       "showTime": false,
       "sourceUrl": "https://www.comune.firenze.it/novita/notizie/natale-2026-tutti-gli-appuntamenti",
       "end": "2027-01-06T23:59:59+01:00"
+    },
+    {
+      "kind": "evento",
+      "id": "pistoia-primo-salone-italiano-riviste-2026-12-11",
+      "featured": false,
+      "status": "annunciato",
+      "ticketStatus": "unknown",
+      "genre": "Cultura",
+      "artist": "Salone italiano delle Riviste",
+      "city": "Pistoia",
+      "province": "PT",
+      "region": "Toscana",
+      "venue": "La Cattedrale ex Breda",
+      "start": "2026-12-11T00:00:00+01:00",
+      "showTime": false,
+      "sourceUrl": "https://cultura.gov.it/comunicato/29567",
+      "end": "2026-12-13T23:59:59+01:00",
+      "lastVerified": "2026-12-02T20:27:20+01:00",
+      "article": {
+        "url": "/notizie/pistoia-primo-salone-italiano-riviste-02-12-2026.html",
+        "title": "Pistoia, il primo Salone italiano delle Riviste avrà oltre 50 stand",
+        "description": "Il Ministero della Cultura presenta il programma. Dall’11 al 13 dicembre alla Cattedrale ex Breda anche una mostra sui periodici illustrati tra Liberty e Déco.",
+        "image": "/assets/images/editorial-auto/pistoia-primo-salone-italiano-riviste-02-12-2026-v1735-800.webp"
+      }
+    },
+    {
+      "kind": "evento",
+      "id": "bologna-modernissimo-fotografie-giacomo-puccini-2026-12-03",
+      "featured": false,
+      "status": "annunciato",
+      "ticketStatus": "unknown",
+      "genre": "Cultura",
+      "artist": "Uno sguardo inedito. Le fotografie di Giacomo Puccini",
+      "city": "Bologna",
+      "province": "BO",
+      "region": "Emilia-Romagna",
+      "venue": "Galleria Modernissimo",
+      "start": "2026-12-03T00:00:00+01:00",
+      "showTime": false,
+      "sourceUrl": "https://www.culturabologna.it/lang/it/events/giacomo-puccini-a-bologna-la-mostra-con-le-sue-fotografie",
+      "end": "2027-04-04T23:59:59+02:00",
+      "lastVerified": "2026-12-02T20:27:20+01:00",
+      "article": {
+        "url": "/notizie/bologna-modernissimo-fotografie-giacomo-puccini-02-12-2026.html",
+        "title": "Puccini fotografo, al Modernissimo di Bologna gli scatti ritrovati del compositore",
+        "description": "Dal 3 dicembre al 4 aprile l’archivio privato e le fotografie panoramiche raccontano viaggi, amicizie e vita familiare.",
+        "image": "/assets/images/editorial-auto/bologna-modernissimo-fotografie-giacomo-puccini-02-12-2026-v1735-800.webp"
+      }
+    },
+    {
+      "kind": "evento",
+      "id": "roma-auditorium-natale-gospel-2026-2026-12-05",
+      "featured": false,
+      "status": "annunciato",
+      "ticketStatus": "unknown",
+      "genre": "Cultura",
+      "artist": "Natale all’Auditorium",
+      "city": "Roma",
+      "province": "RM",
+      "region": "Lazio",
+      "venue": "Auditorium Parco della Musica Ennio Morricone",
+      "start": "2026-12-05T00:00:00+01:00",
+      "showTime": false,
+      "sourceUrl": "https://www.comune.roma.it/web/it/evento/auditorium-natale2026-ricco-di-eventi.page",
+      "end": "2027-01-06T23:59:59+01:00",
+      "lastVerified": "2026-12-02T20:27:20+01:00",
+      "article": {
+        "url": "/notizie/roma-auditorium-natale-gospel-2026-02-12-2026.html",
+        "title": "Roma, all’Auditorium un mese di musica, gospel, magia e circo per le feste",
+        "description": "Dal 5 dicembre al 6 gennaio concerti e teatro al Parco della Musica. In Cavea e nei Giardini Pensili anche iniziative gratuite.",
+        "image": "/assets/images/editorial-auto/roma-auditorium-natale-gospel-2026-02-12-2026-v1735-800.webp"
+      }
     }
   ]
 }
