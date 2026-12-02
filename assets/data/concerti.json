@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Europe/Rome",
-  "lastVerified": "2026-12-02T13:53:06+01:00",
+  "lastVerified": "2026-12-02T17:31:15+01:00",
   "disclaimer": "Date, orari e disponibilità possono cambiare. Prima dell'acquisto verifica sempre la pagina ufficiale del promotore o della biglietteria autorizzata.",
   "events": [
     {
@@ -14428,6 +14428,209 @@
         "description": "Il Ministero della Cultura conferma tre giorni consecutivi di apertura per il ponte. Chiusura settimanale spostata a mercoledì 9.",
         "image": "/assets/images/editorial-auto/santa-maria-capua-vetere-anfiteatro-immacolata-2-dicembre-2026-v1732-1200.webp"
       }
+    },
+    {
+      "kind": "evento",
+      "id": "bosa-incantata-cirko-vertigo-prima-edizione-2026-12-02",
+      "featured": false,
+      "status": "annunciato",
+      "ticketStatus": "unknown",
+      "lastVerified": "2026-12-02T16:21:50+01:00",
+      "article": {
+        "url": "/notizie/bosa-incantata-cirko-vertigo-prima-edizione-2-dicembre-2026.html",
+        "title": "Bosa Incantata, il circo contemporaneo debutta in Sardegna con 25 appuntamenti",
+        "description": "La prima edizione di Cirko Vertigo va dal 2 dicembre al 10 gennaio. Spettacoli sotto il tendone, laboratori al castello e una tappa a Tresnuraghes.",
+        "image": "/assets/images/editorial-auto/bosa-incantata-cirko-vertigo-prima-edizione-2-dicembre-2026-v1733-800.webp"
+      },
+      "artist": "Bosa Incantata – Il Castello delle Meraviglie",
+      "city": "Bosa",
+      "province": "OR",
+      "region": "Sardegna",
+      "venue": "Piazza Costituzione, piazza Nassiriya e Castello di Serravalle",
+      "start": "2026-12-02T00:00:00+01:00",
+      "showTime": false,
+      "sourceUrl": "https://www.cirkovertigo.com/progetti-speciali/bosa-incantata-il-castello-delle-meraviglie/",
+      "end": "2027-01-10T23:59:59+01:00"
+    },
+    {
+      "kind": "evento",
+      "id": "miramare-nuovo-percorso-visita-accessibilita-2026-12-02",
+      "featured": false,
+      "status": "annunciato",
+      "ticketStatus": "unknown",
+      "lastVerified": "2026-12-02T16:21:50+01:00",
+      "article": {
+        "url": "/notizie/miramare-nuovo-percorso-visita-accessibilita-2-dicembre-2026.html",
+        "title": "Miramare cambia il percorso del castello: arrivano mappe tattili e una nuova mostra",
+        "description": "Dal 2 dicembre la visita parte dalla Sala della Rosa dei Venti. Le Scuderie ospitano la biglietteria principale e il bookshop.",
+        "image": "/assets/images/editorial-auto/miramare-nuovo-percorso-visita-accessibilita-2-dicembre-2026-v1733-800.webp"
+      },
+      "artist": "Miramare. Architettura di un sogno",
+      "city": "Trieste",
+      "province": "TS",
+      "region": "Friuli-Venezia Giulia",
+      "venue": "Castello di Miramare",
+      "start": "2026-12-02T00:00:00+01:00",
+      "showTime": false,
+      "sourceUrl": "https://miramare.cultura.gov.it/miramare-si-rinnova-dal-2-dicembre-un-nuovo-percorso-di-visita-e-strumenti-per-un-museo-piu-accessibile/"
+    },
+    {
+      "kind": "evento",
+      "id": "caserta-olivetti-cortocircuito-teatro-2026-12-02",
+      "featured": false,
+      "status": "annunciato",
+      "ticketStatus": "unknown",
+      "lastVerified": "2026-12-02T16:21:50+01:00",
+      "article": {
+        "url": "/notizie/caserta-olivetti-cortocircuito-teatro-2-dicembre-2026.html",
+        "title": "Caserta racconta l’eredità di Olivetti tra teatro e fotografia",
+        "description": "La Soprintendenza apre il progetto sul paesaggio industriale di Terra di Lavoro. Il 18 dicembre presenta mostra fotografica e catalogo.",
+        "image": "/assets/images/editorial-auto/caserta-olivetti-cortocircuito-teatro-2-dicembre-2026-v1733-800.webp"
+      },
+      "artist": "Corto-circuito Olivetti",
+      "city": "Caserta",
+      "province": "CE",
+      "region": "Campania",
+      "venue": "Teatro Comunale di Caserta",
+      "start": "2026-12-02T19:00:00+01:00",
+      "showTime": true,
+      "sourceUrl": "https://sabapce-bn.cultura.gov.it/a-caserta-rovine-circolari-22-corto-circuito-olivetti/"
+    },
+    {
+      "kind": "evento",
+      "id": "caserta-olivetti-cortocircuito-teatro-seconda-tappa-2026-12-18",
+      "featured": false,
+      "status": "annunciato",
+      "ticketStatus": "unknown",
+      "lastVerified": "2026-12-02T16:21:50+01:00",
+      "article": {
+        "url": "/notizie/caserta-olivetti-cortocircuito-teatro-2-dicembre-2026.html",
+        "title": "Caserta racconta l’eredità di Olivetti tra teatro e fotografia",
+        "description": "La Soprintendenza apre il progetto sul paesaggio industriale di Terra di Lavoro. Il 18 dicembre presenta mostra fotografica e catalogo.",
+        "image": "/assets/images/editorial-auto/caserta-olivetti-cortocircuito-teatro-2-dicembre-2026-v1733-800.webp"
+      },
+      "artist": "Matrice Olivettiana: convegno e presentazione della mostra",
+      "city": "Caserta",
+      "province": "CE",
+      "region": "Campania",
+      "venue": "Soprintendenza ABAP di Caserta e Benevento",
+      "start": "2026-12-18T10:00:00+01:00",
+      "showTime": true,
+      "sourceUrl": "https://sabapce-bn.cultura.gov.it/a-caserta-rovine-circolari-22-corto-circuito-olivetti/"
+    },
+    {
+      "kind": "evento",
+      "id": "ancona-dorico-film-fest-fatih-akin-2026-12-02",
+      "featured": false,
+      "status": "annunciato",
+      "ticketStatus": "unknown",
+      "lastVerified": "2026-12-02T16:21:50+01:00",
+      "article": {
+        "url": "/notizie/ancona-dorico-film-fest-fatih-akin-2-dicembre-2026.html",
+        "title": "Ad Ancona parte il Dorico Film Fest con Fatih Akin, Cavani e oltre 50 appuntamenti",
+        "description": "Il festival si svolge dal 2 all’8 dicembre tra la Mole Vanvitelliana e due cinema. Premi, cortometraggi in gara e opere prime nel programma.",
+        "image": "/assets/images/editorial-auto/ancona-dorico-film-fest-fatih-akin-2-dicembre-2026-v1733-800.webp"
+      },
+      "artist": "Dorico International Film Fest",
+      "city": "Ancona",
+      "province": "AN",
+      "region": "Marche",
+      "venue": "Mole Vanvitelliana, Cinema Azzurro e Cinema Italia",
+      "start": "2026-12-02T00:00:00+01:00",
+      "showTime": false,
+      "sourceUrl": "https://www.comuneancona.it/ankonline/cultura/dorico-international-film-fest/",
+      "end": "2026-12-08T23:59:59+01:00"
+    },
+    {
+      "kind": "evento",
+      "id": "palermo-organo-motore-acusmonium-2026-12-04",
+      "featured": false,
+      "status": "annunciato",
+      "ticketStatus": "unknown",
+      "lastVerified": "2026-12-02T16:21:50+01:00",
+      "article": {
+        "url": "/notizie/palermo-organo-motore-acusmonium-2-dicembre-2026.html",
+        "title": "A Palermo Organo Motore apre alle scuole: come si suona un’orchestra di altoparlanti",
+        "description": "Il 2 e 3 dicembre le lezioni di Curva Minore alla Zisa, poi i concerti pubblici del 4 e dell’11 dicembre con l’acusmonium.",
+        "image": "/assets/images/editorial-auto/palermo-organo-motore-acusmonium-2-dicembre-2026-v1733-800.webp"
+      },
+      "artist": "Organo Motore: concerto di Giuseppe De Benedittis e Alex January",
+      "city": "Palermo",
+      "province": "PA",
+      "region": "Sicilia",
+      "venue": "Sala Perriera, Cantieri Culturali alla Zisa",
+      "start": "2026-12-04T21:00:00+01:00",
+      "showTime": true,
+      "sourceUrl": "https://www.curvaminore.org/rassegna/stagione-autunnale-2026/"
+    },
+    {
+      "kind": "evento",
+      "id": "roma-ylajali-jon-fosse-prima-nazionale-2026-12-02",
+      "featured": false,
+      "status": "annunciato",
+      "ticketStatus": "unknown",
+      "lastVerified": "2026-12-02T16:21:50+01:00",
+      "article": {
+        "url": "/notizie/roma-ylajali-jon-fosse-prima-nazionale-2-dicembre-2026.html",
+        "title": "A Roma la prima italiana di Ylajali, il teatro di Jon Fosse rilegge Fame",
+        "description": "La regia di Alessandro Machìa parte il 2 dicembre dalla Visitazione e si sposta poi al Teatro della Dodicesima. In scena Andrea Tidona e due giovani attori.",
+        "image": "/assets/images/editorial-auto/roma-ylajali-jon-fosse-prima-nazionale-2-dicembre-2026-v1733-800.webp"
+      },
+      "artist": "Ylajali (Fame) di Jon Fosse",
+      "city": "Roma",
+      "province": "RM",
+      "region": "Lazio",
+      "venue": "Teatro della Visitazione",
+      "start": "2026-12-02T21:00:00+01:00",
+      "showTime": true,
+      "sourceUrl": "https://turismoroma.it/it/eventi/ylajali-di-jon-fosse",
+      "end": "2026-12-04T23:59:59+01:00"
+    },
+    {
+      "kind": "evento",
+      "id": "milano-parenti-chi-come-me-2026-12-02",
+      "featured": false,
+      "status": "annunciato",
+      "ticketStatus": "unknown",
+      "lastVerified": "2026-12-02T16:21:50+01:00",
+      "article": {
+        "url": "/notizie/milano-parenti-chi-come-me-2-dicembre-2026.html",
+        "title": "Chi come me torna al Teatro Parenti: i ragazzi di Roy Chen in scena fino al 23 dicembre",
+        "description": "Prima serie di repliche nella Sala A2A e nuovo ciclo a maggio nella Sala Grande. Fa parte del cartellone milanese di Andrée Ruth Shammah.",
+        "image": "/assets/images/editorial-auto/milano-parenti-chi-come-me-2-dicembre-2026-v1733-800.webp"
+      },
+      "artist": "Chi come me",
+      "city": "Milano",
+      "province": "MI",
+      "region": "Lombardia",
+      "venue": "Teatro Franco Parenti – Sala A2A",
+      "start": "2026-12-02T20:30:00+01:00",
+      "showTime": true,
+      "sourceUrl": "https://teatrofrancoparenti.it/spettacolo/chi-come-me/",
+      "end": "2026-12-23T22:20:00+01:00"
+    },
+    {
+      "kind": "evento",
+      "id": "torino-margherita-cento-legature-biblioteca-2026-12-03",
+      "featured": false,
+      "status": "annunciato",
+      "ticketStatus": "unknown",
+      "lastVerified": "2026-12-02T16:21:50+01:00",
+      "article": {
+        "url": "/notizie/torino-margherita-cento-legature-biblioteca-2-dicembre-2026.html",
+        "title": "Torino, le legature di Margherita di Savoia in mostra accanto ai gioielli contemporanei",
+        "description": "Dal 3 dicembre alla Biblioteca Nazionale Universitaria volumi della regina, opere di 32 artisti e quattro riproduzioni tattili in 3D.",
+        "image": "/assets/images/editorial-auto/torino-margherita-cento-legature-biblioteca-2-dicembre-2026-v1733-800.webp"
+      },
+      "artist": "Margherita 100: quando il libro diventa gioiello",
+      "city": "Torino",
+      "province": "TO",
+      "region": "Piemonte",
+      "venue": "Sala Juvarra, Biblioteca Nazionale Universitaria",
+      "start": "2026-12-03T17:00:00+01:00",
+      "showTime": true,
+      "sourceUrl": "https://cultura.gov.it/evento/margherita-100-quando-il-libro-diventa-gioiello",
+      "end": "2027-02-26T19:00:00+01:00"
     }
   ]
 }
