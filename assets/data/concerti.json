@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Europe/Rome",
-  "lastVerified": "2026-12-03T07:02:40+01:00",
+  "lastVerified": "2026-12-03T13:56:37+01:00",
   "disclaimer": "Date, orari e disponibilità possono cambiare. Prima dell'acquisto verifica sempre la pagina ufficiale del promotore o della biglietteria autorizzata.",
   "events": [
     {
@@ -14959,6 +14959,124 @@
         "title": "A Napoli la fauna vista dagli zoologi, fra fotografia e pittura",
         "description": "Al Museo Zoologico della Federico II dal 3 dicembre le fotografie di Danilo Russo e i dipinti di Domenico Fulgione.",
         "image": "/assets/images/editorial-auto/napoli-museo-zoologico-fotografia-pittura-fauna-03-12-2026-v1736-800.webp"
+      }
+    },
+    {
+      "kind": "evento",
+      "id": "roma-golden-ultima-svolta-2026-12-03",
+      "featured": false,
+      "status": "annunciato",
+      "ticketStatus": "unknown",
+      "genre": "Cultura",
+      "artist": "L’ultima svolta",
+      "city": "Roma",
+      "province": "RM",
+      "region": "Lazio",
+      "venue": "Teatro Golden",
+      "start": "2026-12-03T21:00:00+01:00",
+      "showTime": true,
+      "sourceUrl": "https://www.teatrogolden.it/lultima-svolta/",
+      "end": "2026-12-13T17:00:00+01:00",
+      "lastVerified": "2026-12-03T07:48:51+01:00",
+      "article": {
+        "url": "/notizie/roma-golden-ultima-svolta-03-12-2026.html",
+        "title": "L’ultima svolta, al Golden una festa per i cinquant’anni da evitare",
+        "description": "Arriva al Teatro Golden di Roma L’ultima svolta, commedia scritta e diretta da Danilo De Santis.",
+        "image": "/assets/images/editorial-auto/roma-golden-ultima-svolta-03-12-2026-v1738-800.webp"
+      }
+    },
+    {
+      "kind": "evento",
+      "id": "firenze-tania-giannouli-sala-paradiso-2026-12-03",
+      "featured": false,
+      "status": "annunciato",
+      "ticketStatus": "unknown",
+      "genre": "Cultura",
+      "artist": "I Poeti del Piano Solo: Tania Giannouli",
+      "city": "Firenze",
+      "province": "FI",
+      "region": "Toscana",
+      "venue": "Museo dell’Opera del Duomo, Sala del Paradiso",
+      "start": "2026-12-03T21:15:00+01:00",
+      "showTime": true,
+      "sourceUrl": "https://duomo.firenze.it/it/eventi/12207/i-poeti-del-piano-solo-tania-giannouli-in-concerto-al-museo-dell-opera-del-duomo",
+      "lastVerified": "2026-12-03T07:48:51+01:00",
+      "article": {
+        "url": "/notizie/firenze-tania-giannouli-sala-paradiso-03-12-2026.html",
+        "title": "Tania Giannouli torna a Firenze per un recital di piano solo",
+        "description": "La pianista e compositrice greca Tania Giannouli torna a esibirsi a Firenze il 3 dicembre.",
+        "image": "/assets/images/editorial-auto/firenze-tania-giannouli-sala-paradiso-03-12-2026-v1738-800.webp"
+      }
+    },
+    {
+      "kind": "evento",
+      "id": "udine-gatti-decima-beethoven-2026-12-03",
+      "featured": false,
+      "status": "annunciato",
+      "ticketStatus": "unknown",
+      "genre": "Cultura",
+      "artist": "Daniele Gatti e Orchestra Mozart",
+      "city": "Udine",
+      "province": "UD",
+      "region": "Friuli-Venezia Giulia",
+      "venue": "Teatro Nuovo Giovanni da Udine",
+      "start": "2026-12-03T20:30:00+01:00",
+      "showTime": true,
+      "sourceUrl": "https://www.teatroudine.it/daniele-gatti-e-lorchestra-mozart-in-residenza-il-3-dicembre-concerto-in-prima-nazionale/",
+      "lastVerified": "2026-12-03T07:48:51+01:00",
+      "article": {
+        "url": "/notizie/udine-gatti-decima-beethoven-03-12-2026.html",
+        "title": "A Udine Gatti e l’Orchestra Mozart attraversano il Romanticismo tedesco",
+        "description": "Daniele Gatti dirige l’Orchestra Mozart il 3 dicembre al Teatro Nuovo Giovanni da Udine.",
+        "image": "/assets/images/editorial-auto/udine-gatti-decima-beethoven-03-12-2026-v1738-800.webp"
+      }
+    },
+    {
+      "kind": "evento",
+      "id": "napoli-mann-giornata-accessibilita-2026-12-05",
+      "featured": false,
+      "status": "annunciato",
+      "ticketStatus": "unknown",
+      "genre": "Cultura",
+      "artist": "Oltre lo sguardo: i capolavori di Ercolano tra storie e sensazioni",
+      "city": "Napoli",
+      "province": "NA",
+      "region": "Campania",
+      "venue": "Museo archeologico nazionale di Napoli",
+      "start": "2026-12-05T10:30:00+01:00",
+      "showTime": true,
+      "sourceUrl": "https://cultura.gov.it/evento/giornata-internazionale-della-disabilita-al-mann-3-dicembre-2026",
+      "end": "2026-12-05T12:00:00+01:00",
+      "lastVerified": "2026-12-03T07:48:51+01:00",
+      "article": {
+        "url": "/notizie/napoli-mann-giornata-accessibilita-03-12-2026.html",
+        "title": "Al MANN due visite accessibili fra i bronzi di Ercolano e le monete antiche",
+        "description": "Il Museo archeologico nazionale di Napoli propone due visite accessibili il 5 e il 12 dicembre per giovani e adulti con disabilità visive o cognitive.",
+        "image": "/assets/images/editorial-auto/napoli-mann-giornata-accessibilita-03-12-2026-v1738-800.webp"
+      }
+    },
+    {
+      "kind": "evento",
+      "id": "napoli-mann-giornata-accessibilita-2026-12-12",
+      "featured": false,
+      "status": "annunciato",
+      "ticketStatus": "unknown",
+      "genre": "Cultura",
+      "artist": "Storie tra le mani: monete, gioielli e memorie del passato",
+      "city": "Napoli",
+      "province": "NA",
+      "region": "Campania",
+      "venue": "Museo archeologico nazionale di Napoli",
+      "start": "2026-12-12T10:30:00+01:00",
+      "showTime": true,
+      "sourceUrl": "https://cultura.gov.it/evento/giornata-internazionale-della-disabilita-al-mann-3-dicembre-2026",
+      "end": "2026-12-12T12:00:00+01:00",
+      "lastVerified": "2026-12-03T07:48:51+01:00",
+      "article": {
+        "url": "/notizie/napoli-mann-giornata-accessibilita-03-12-2026.html",
+        "title": "Al MANN due visite accessibili fra i bronzi di Ercolano e le monete antiche",
+        "description": "Il Museo archeologico nazionale di Napoli propone due visite accessibili il 5 e il 12 dicembre per giovani e adulti con disabilità visive o cognitive.",
+        "image": "/assets/images/editorial-auto/napoli-mann-giornata-accessibilita-03-12-2026-v1738-800.webp"
       }
     }
   ]
