@@ -317,7 +317,7 @@ html.cm-dark .cm-wire__mark{background:#e11d2e;color:#fff}
 
 /* Marchio in testata: più grande e nitido, stessi colori. */
 .header .cm-wordmark{
-  font-family:Georgia,"Iowan Old Style","Palatino Linotype",Palatino,serif!important;
+  font-family:"Source Serif 4","Iowan Old Style","Palatino Linotype",Palatino,serif!important;
   font-weight:700!important;
   font-size:clamp(2.15rem,5.6vw,2.95rem)!important;
   line-height:.9!important;

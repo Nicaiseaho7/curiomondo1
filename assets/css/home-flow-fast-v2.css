@@ -4,7 +4,7 @@
 @font-face{font-family:CM P052;src:url('/assets/fonts/cm-flow/P052-Bold-home-latin-v1.woff2') format('woff2');font-weight:700;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BC,U+2000-206F,U+20AC,U+2122,U+2212}
 @font-face{font-family:CM P052;src:url('/assets/fonts/cm-flow/P052-Italic.otf') format('opentype');font-style:italic;font-display:swap}
 @font-face{font-family:CM P052;src:url('/assets/fonts/cm-flow/P052-Italic-home-latin-v1.woff2') format('woff2');font-style:italic;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BC,U+2000-206F,U+20AC,U+2122,U+2212}
-body.cm-home-flow{--flow-serif:"CM P052",Georgia,serif;--flow-blue:#155fba;--flow-ink:#172c48;--flow-paper:#fff;--flow-panel:#f7f7f6;--flow-rule:#e0e4e9;--flow-red:#b91c1c;--flow-pale:#faf7f0;background:#fff!important}
+body.cm-home-flow{--flow-serif:"CM P052","Source Serif 4",serif;--flow-blue:#155fba;--flow-ink:#172c48;--flow-paper:#fff;--flow-panel:#f7f7f6;--flow-rule:#e0e4e9;--flow-red:#b91c1c;--flow-pale:#faf7f0;background:#fff!important}
 html.cm-dark body.cm-home-flow{--flow-ink:#f5f7fa;--flow-blue:#9ec8ff;--flow-paper:#121d2a;--flow-panel:#192635;--flow-rule:#344356;--flow-red:#f87171;--flow-pale:#202a37;background:var(--flow-paper)!important}
 .cm-home-flow #main-content,.cm-home-flow .cm-flow-nav,.cm-home-flow .header>.nav{width:min(1280px,calc(100% - 64px));margin-inline:auto}
 .cm-home-flow .ticker{background:#f5f7f9;color:#183452;border-bottom:1px solid #e2e7ee}
