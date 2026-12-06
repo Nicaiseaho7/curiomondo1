@@ -412,3 +412,8 @@ Skill collegate (devono deferire a questo file):
 **Changelog v1.3 (6 ottobre 2026):** introdotti otto requisiti operativi per ogni guida: box «In sintesi» iniziale, tabella HTML, paragrafi brevi e H2/H3 orientati agli intenti, interruzioni editoriali compatibili con gli annunci, FAQ visibili con markup coerente, 2–3 link contestuali salvo eccezione motivata, tracciabilità editoriale ed E-E-A-T con disclaimer YMYL. Escluse promesse automatiche di ranking, rich result, CTR o rendimento pubblicitario.
 
 **Changelog v1.4 (6 ottobre 2026):** resa obbligatoria la qualità visiva professionale di box, tabelle e componenti: palette coerente, contrasto WCAG AA, supporto light/dark, spaziatura editoriale, responsive mobile/desktop, accessibilità e controllo visivo prima del push. Layout, design e scrittura sono ora un unico gate editoriale.
+
+
+### Tipografia delle pagine guida
+
+Nelle singole pagine in `/approfondimenti/`, usa `/assets/css/approfondimenti-come-notizie.css?v=2` dopo il CSS degli articoli. Titoli, sottotitoli e testo usano Source Sans 3, senza Georgia. Il foglio non va incluso nelle notizie. A ogni modifica del foglio incrementare la versione nei riferimenti per invalidare la cache.
