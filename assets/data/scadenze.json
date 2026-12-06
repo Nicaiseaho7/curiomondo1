@@ -1,5 +1,5 @@
 {
-  "lastVerified": "2026-12-02T02:23:43+01:00",
+  "lastVerified": "2026-12-06T02:00:00+01:00",
   "items": [
     {
       "id": "ape-sociale-domanda-30-novembre-2026",
@@ -178,8 +178,8 @@
       "title": "Carta Dedicata a te: termine per il primo acquisto",
       "shortTitle": "Carta Dedicata a te",
       "summary": "I beneficiari devono effettuare almeno un acquisto entro il 16 dicembre per attivare la carta e non perderne la validità.",
-      "sourceUrl": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/SU_/Carta_Dedicata_a_te_2026-info/GPI/8",
-      "sourceName": "Ministero dell’Agricoltura, della Sovranità alimentare e delle Foreste",
+      "sourceUrl": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.date-e-scadenze-per-adi-auu-e-carta-dedicata-a-te-a-dicembre-2026.html",
+      "sourceName": "INPS",
       "audience": "Famiglie",
       "region": "Tutta Italia",
       "how": "Non serve presentare domanda: i beneficiari sono individuati dall’INPS. Entro il termine va effettuato almeno un acquisto.",
@@ -202,13 +202,13 @@
           "description": ""
         }
       ],
-      "amount": "1.000 euro complessivi in due tranche",
+      "amount": "500 euro",
       "dateType": "scadenza",
       "category": "Altro",
       "date": "2026-12-16T23:59:59+01:00",
       "allDay": true,
       "status": "attiva",
-      "lastVerified": "2026-12-02T02:23:43+01:00"
+      "lastVerified": "2026-12-06T02:00:00+01:00"
     },
     {
       "id": "contributi-adozioni-internazionali-31-dicembre-2026",
@@ -685,6 +685,81 @@
       "allDay": true,
       "status": "attiva",
       "lastVerified": "2026-12-02T02:23:43+01:00"
+    },
+    {
+      "id": "visitinps-fellowship-domanda-9-dicembre-2026",
+      "slug": "visitinps-fellowship-domanda-9-dicembre-2026",
+      "title": "VisitINPS Fellowship: termine per la domanda",
+      "shortTitle": "VisitINPS Fellowship",
+      "summary": "I giovani ricercatori interessati alle borse VisitINPS Fellowship devono inviare la domanda entro il 9 dicembre 2026.",
+      "sourceUrl": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.10.pubblicato-il-bando-visitinps-fellowship.html",
+      "sourceName": "INPS",
+      "audience": "Ricercatori fino a 35 anni",
+      "region": "Tutta Italia",
+      "how": "Inviare il modulo previsto dal bando e il progetto di ricerca all’indirizzo domandevisitinps@inps.it, indicando nell’oggetto la procedura VisitINPS Fellowship.",
+      "requirements": [
+        "Avere al massimo 35 anni alla data della domanda",
+        "Appartenere a un’università o ente di ricerca riconosciuto",
+        "Usare il modello allegato al bando e rispettare le modalità indicate"
+      ],
+      "articles": [],
+      "amount": "Borsa di studio secondo il bando ufficiale",
+      "dateType": "scadenza",
+      "category": "Formazione",
+      "date": "2026-12-09T23:59:59+01:00",
+      "allDay": true,
+      "status": "attiva",
+      "lastVerified": "2026-12-06T02:00:00+01:00"
+    },
+    {
+      "id": "visitinps-scholars-program-b-domanda-9-dicembre-2026",
+      "slug": "visitinps-scholars-program-b-domanda-9-dicembre-2026",
+      "title": "VisitINPS Scholars Program di tipo B: termine per la domanda",
+      "shortTitle": "VisitINPS Scholars tipo B",
+      "summary": "Le domande per uno dei 25 programmi di ricerca VisitINPS Scholars di tipo B devono essere inviate entro il 9 dicembre 2026.",
+      "sourceUrl": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.10.pubblicato-il-bando-visitinps-scholars-program-di-tipo-b.html",
+      "sourceName": "INPS",
+      "audience": "Ricercatori e gruppi di ricerca",
+      "region": "Tutta Italia",
+      "how": "Preparare e trasmettere la domanda con la documentazione richiesta seguendo il bando e i modelli pubblicati nella pagina VisitINPS Scholars.",
+      "requirements": [
+        "Presentare un progetto coerente con le tematiche di ricerca INPS",
+        "Utilizzare i modelli ufficiali",
+        "Inviare la domanda entro il termine previsto dal bando"
+      ],
+      "articles": [],
+      "amount": "25 programmi di ricerca",
+      "dateType": "scadenza",
+      "category": "Formazione",
+      "date": "2026-12-09T23:59:59+01:00",
+      "allDay": true,
+      "status": "attiva",
+      "lastVerified": "2026-12-06T02:00:00+01:00"
+    },
+    {
+      "id": "accreditamento-screening-inps-30-aprile-2027",
+      "slug": "accreditamento-screening-inps-30-aprile-2027",
+      "title": "Screening INPS: termine per l’accreditamento delle strutture sanitarie",
+      "shortTitle": "Accreditamento screening INPS",
+      "summary": "Centri medici, ambulatori e laboratori possono presentare la domanda di accreditamento per gli screening INPS entro il 30 aprile 2027.",
+      "sourceUrl": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.11.screening-patologie-oncologiche-online-l-avviso-di-accreditamento.html",
+      "sourceName": "INPS",
+      "audience": "Strutture sanitarie",
+      "region": "Tutta Italia",
+      "how": "Presentare la domanda tramite il Portale Prestazioni Welfare, sezione Operatore screening - Accreditamento e Gestione voucher, accedendo con le credenziali previste.",
+      "requirements": [
+        "Essere una struttura sanitaria ammessa dall’avviso",
+        "Disporre di strumentazione e personale medico specializzato",
+        "Registrarsi ai servizi telematici secondo le modalità dell’avviso"
+      ],
+      "articles": [],
+      "amount": "Procedura di accreditamento",
+      "dateType": "scadenza",
+      "category": "Salute",
+      "date": "2027-04-30T12:00:00+02:00",
+      "allDay": false,
+      "status": "attiva",
+      "lastVerified": "2026-12-06T02:00:00+01:00"
     }
   ]
 }
