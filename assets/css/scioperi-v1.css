@@ -46,6 +46,7 @@ img{display:block;max-width:100%;height:auto}
 .event-date strong{font-size:1.55rem;line-height:1}
 .event-date .month{margin-top:2px;font-size:.68rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
 .status-badge{display:inline-flex;align-items:center;justify-content:center;min-height:28px;padding:4px 10px;border-radius:999px;background:#eef3ff;color:#2456a6;font-size:.68rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase;white-space:nowrap}
+.status-badge[data-status="proclamato"]{background:#e8f7ef;color:var(--green)}
 .status-badge[data-status="confermato"]{background:#edf7f3;color:var(--green)}
 .status-badge[data-status="modificato"],.status-badge[data-status="rinviato"]{background:#fff5df;color:var(--amber)}
 .status-badge[data-status="revocato"]{background:#fff0f0;color:var(--red)}
@@ -149,4 +150,6 @@ html.cm-dark .event-details dd,html.cm-dark .hero-copy,html.cm-dark .source-pane
 html.cm-dark .region-toggle,html.cm-dark .filters input,html.cm-dark .filters select,html.cm-dark .region-search input,html.cm-dark .site-footer nav a{background:#0d1c31;color:#edf4ff;border-color:#30445f}
 html.cm-dark .footer-brand{color:#fff}
 html.cm-dark .status-badge{background:#17325a;color:#dbeafe}
+html.cm-dark .status-badge[data-status="proclamato"]{background:#123d2e;color:#a7f3d0}
+html.cm-dark .status-badge[data-status="revocato"]{background:#4c1d25;color:#fecaca}
 @media print{.cm-global-header,.filters-section,.source-panel,.site-footer,.archive-callout{display:none!important}.event-fold{open:true}.content-layout,.archive-layout{display:block}}
