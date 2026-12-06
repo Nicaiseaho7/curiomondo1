@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Europe/Rome",
-  "lastVerified": "2026-12-06T20:20:04+01:00",
+  "lastVerified": "2026-12-06T20:25:30+01:00",
   "disclaimer": "Date, orari e disponibilità possono cambiare. Prima dell'acquisto verifica sempre la pagina ufficiale del promotore o della biglietteria autorizzata.",
   "events": [
     {
@@ -16617,6 +16617,131 @@
       },
       "ticketUrl": null,
       "sourceUrl": "https://www.olimpiamilano.com/calendario/"
+    },
+    {
+      "id": "serie-a-juventus-udinese-2026-12-06",
+      "artist": "Serie A: Juventus-Udinese",
+      "city": "Torino",
+      "province": "TO",
+      "region": "Piemonte",
+      "venue": "Allianz Stadium",
+      "genre": "Sport",
+      "start": "2026-12-06T18:00:00+01:00",
+      "end": null,
+      "sourceUrl": "https://www.juventus.com/it/news/articoli/serie-a-juventus-udinese-i-convocati",
+      "featured": false,
+      "status": "annunciato",
+      "ticketStatus": "unknown",
+      "kind": "evento",
+      "showTime": true,
+      "lastVerified": "2026-12-06T20:25:30+01:00",
+      "article": {
+        "url": "/notizie/serie-a-juventus-udinese-4-0-woltemade-06-12-2026.html",
+        "title": "Juventus, quattro gol all’Udinese: Woltemade raddoppia, Boga chiude",
+        "description": "L’autorete di Kabasele sblocca la gara, poi segnano Woltemade, Alajbegović e Boga.",
+        "image": "/assets/images/editorial-auto/serie-a-juventus-udinese-4-0-woltemade-06-12-2026-v1772-1200.webp"
+      },
+      "ticketUrl": null
+    },
+    {
+      "id": "serie-c-folgore-albinoleffe-2026-12-06",
+      "artist": "Serie C: Folgore Caratese-AlbinoLeffe",
+      "city": "Carate Brianza",
+      "province": "MB",
+      "region": "Lombardia",
+      "venue": "Sportitalia Village",
+      "genre": "Sport",
+      "start": "2026-12-06",
+      "end": "2026-12-06",
+      "featured": false,
+      "status": "annunciato",
+      "ticketStatus": "unknown",
+      "kind": "evento",
+      "showTime": false,
+      "lastVerified": "2026-12-06T20:25:30+01:00",
+      "article": {
+        "url": "/notizie/serie-c-folgore-caratese-albinoleffe-2-1-06-12-2026.html",
+        "title": "Folgore Caratese in rimonta sull’AlbinoLeffe: Di Dio decide il derby",
+        "description": "Due autoreti e poi la conclusione di Di Dio: il 2-1 della Folgore si forma tutto nel primo tempo.",
+        "image": "/assets/images/editorial-auto/serie-c-folgore-caratese-albinoleffe-2-1-06-12-2026-v1772-1200.webp"
+      },
+      "ticketUrl": null,
+      "sourceUrl": "https://www.alessandriaoggi.info/sito/2026/12/06/calcio-serie-c-la-folgore-caratese-vince-in-rimonta-sullalbinoleffe/"
+    },
+    {
+      "id": "serie-c-picerno-foggia-2026-12-06",
+      "artist": "Serie C: Picerno-Foggia",
+      "city": "Picerno",
+      "province": "PZ",
+      "region": "Basilicata",
+      "venue": "Stadio Donato Curcio",
+      "genre": "Sport",
+      "start": "2026-12-06",
+      "end": "2026-12-06",
+      "featured": false,
+      "status": "annunciato",
+      "ticketStatus": "unknown",
+      "kind": "evento",
+      "showTime": false,
+      "lastVerified": "2026-12-06T20:25:30+01:00",
+      "article": {
+        "url": "/notizie/serie-c-picerno-foggia-2-0-06-12-2026.html",
+        "title": "Picerno, Abreu e Virgilio firmano il 2-0: Foggia al quinto ko di fila",
+        "description": "Il rigore di Abreu al 30’ sblocca la gara. Nella ripresa decide il raddoppio di Virgilio, appena entrato.",
+        "image": "/assets/images/editorial-auto/serie-c-picerno-foggia-2-0-06-12-2026-v1772-1200.webp"
+      },
+      "ticketUrl": null,
+      "sourceUrl": "https://www.foggiagol.it/2026/12/06/az-picerno-foggia-il-tabellino-2/"
+    },
+    {
+      "id": "palermo-premio-nadia-toffa-2026-12-05",
+      "artist": "Premio Nadia Toffa: quinta edizione",
+      "city": "Palermo",
+      "province": "PA",
+      "region": "Sicilia",
+      "venue": "Ex Oratorio dei Santi Elena e Costantino",
+      "genre": "Premiazione",
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "featured": false,
+      "status": "annunciato",
+      "ticketStatus": "unknown",
+      "kind": "evento",
+      "showTime": false,
+      "lastVerified": "2026-12-06T20:25:30+01:00",
+      "article": {
+        "url": "/notizie/palermo-premio-nadia-toffa-vincitori-06-12-2026.html",
+        "title": "Premio Nadia Toffa, tre vincitori per giornalismo, narrativa e poesia",
+        "description": "La quinta edizione premia Le due vite di Linda, Voglio sentire la neve e L’ombra dell’infanzia.",
+        "image": "/assets/images/editorial-auto/palermo-premio-nadia-toffa-vincitori-06-12-2026-v1772-1200.webp"
+      },
+      "ticketUrl": null,
+      "sourceUrl": "https://www.comune.palermo.it/vivere-il-comune/eventi/1-di-112594-premio-letterario-giornalistico-nadia-toffa-2026/"
+    },
+    {
+      "id": "agrofutura-firenze-2026-12-04",
+      "artist": "Agrofutura: tappa conclusiva",
+      "city": "Firenze",
+      "province": "FI",
+      "region": "Toscana",
+      "venue": "Palazzo Guadagni Strozzi Sacrati",
+      "genre": "Festival",
+      "start": "2026-12-04T10:00:00+01:00",
+      "end": null,
+      "sourceUrl": "https://www.quotidiano.net/eventi/agrofutura/tappa-a-firenze-f8090r3u",
+      "featured": false,
+      "status": "annunciato",
+      "ticketStatus": "unknown",
+      "kind": "evento",
+      "showTime": true,
+      "lastVerified": "2026-12-06T20:25:30+01:00",
+      "article": {
+        "url": "/notizie/toscana-agrofutura-prospettive-fondi-agricoli-06-12-2026.html",
+        "title": "Toscana, Giani ad Agrofutura chiede di tutelare i fondi agricoli europei",
+        "description": "Il presidente indica una prospettiva di circa due miliardi e annuncia gruppi di lavoro per semplificare i bandi del prossimo ciclo UE.",
+        "image": "/assets/images/editorial-auto/toscana-agrofutura-prospettive-fondi-agricoli-06-12-2026-v1772-1200.webp"
+      },
+      "ticketUrl": null
     }
   ]
 }
