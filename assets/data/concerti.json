@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Europe/Rome",
-  "lastVerified": "2026-12-06T23:34:07+01:00",
+  "lastVerified": "2026-12-07T00:22:22+01:00",
   "disclaimer": "Date, orari e disponibilità possono cambiare. Prima dell'acquisto verifica sempre la pagina ufficiale del promotore o della biglietteria autorizzata.",
   "events": [
     {
@@ -18515,6 +18515,106 @@
         "title": "Basket A1 femminile, Roseto vince 79-70 a Battipaglia con 21 punti di Brejchova",
         "description": "Le Panthers riallungano nell’ultimo quarto dopo la rimonta delle campane prima dell’intervallo.",
         "image": "/assets/images/editorial-auto/basket-a1f-roseto-battipaglia-06-12-2026-v1780-1200.webp"
+      },
+      "ticketUrl": null
+    },
+    {
+      "id": "soncino-80-anni-della-repubblica-mostra-manifesto-2026-12-07",
+      "artist": "80 anni della Repubblica. Progetto per un manifesto",
+      "city": "Soncino",
+      "province": "CR",
+      "region": "Lombardia",
+      "venue": "Sala Mostre ex-Filanda Meroni",
+      "genre": "Mostra",
+      "start": "2026-12-07T16:00:00+01:00",
+      "end": "2026-12-27T18:00:00+01:00",
+      "sourceUrl": "https://comune.soncino.cr.it/it/eventi/80-anni-della-repubblica",
+      "featured": false,
+      "status": "annunciato",
+      "ticketStatus": "unknown",
+      "kind": "evento",
+      "showTime": true,
+      "lastVerified": "2026-12-07T00:22:22+01:00",
+      "article": {
+        "url": "/notizie/soncino-ottanta-anni-repubblica-mostra-07-12-2026.html",
+        "title": "A Soncino venti manifesti raccontano gli ottant’anni della Repubblica",
+        "description": "La mostra gratuita all’ex filanda Meroni apre oggi e accosta progetti grafici, documenti storici e francobolli.",
+        "image": "/assets/images/editorial-auto/soncino-ottanta-anni-repubblica-mostra-07-12-2026-v1781-1200.webp"
+      },
+      "ticketUrl": null
+    },
+    {
+      "id": "torino-super-citizen-ko-cinema-massimo-2026-12-07",
+      "artist": "Super Citizen Ko",
+      "city": "Torino",
+      "province": "TO",
+      "region": "Piemonte",
+      "venue": "Cinema Massimo, Sala Tre",
+      "genre": "Cinema",
+      "start": "2026-12-07T18:00:00+01:00",
+      "end": null,
+      "sourceUrl": "https://www.cinemamassimotorino.it/super-citizen-ko/",
+      "featured": false,
+      "status": "annunciato",
+      "ticketStatus": "unknown",
+      "kind": "evento",
+      "showTime": true,
+      "lastVerified": "2026-12-07T00:22:22+01:00",
+      "article": {
+        "url": "/notizie/torino-super-citizen-ko-chiude-rassegna-taiwan-07-12-2026.html",
+        "title": "Super Citizen Ko chiude al Massimo il ciclo sul cinema di Taiwan",
+        "description": "Lunedì 7 dicembre l’ultima giornata affianca il film di Wan Jen a Detention, entrambi con sottotitoli italiani.",
+        "image": "/assets/images/editorial-auto/torino-super-citizen-ko-chiude-rassegna-taiwan-07-12-2026-v1781-1200.webp"
+      },
+      "ticketUrl": null
+    },
+    {
+      "id": "firenze-san-marco-savonarola-incontro-2026-12-12",
+      "artist": "Savonarola a San Marco – incontro al Refettorio Grande",
+      "city": "Firenze",
+      "province": "FI",
+      "region": "Toscana",
+      "venue": "Museo di San Marco, Refettorio Grande",
+      "genre": "Musei",
+      "start": "2026-12-12T10:30:00+01:00",
+      "end": null,
+      "featured": false,
+      "status": "annunciato",
+      "ticketStatus": "unknown",
+      "kind": "evento",
+      "showTime": true,
+      "lastVerified": "2026-12-07T00:22:22+01:00",
+      "article": {
+        "url": "/notizie/firenze-san-marco-savonarola-due-dipinti-07-12-2026.html",
+        "title": "Al Museo di San Marco due dipinti ottocenteschi rileggono Savonarola",
+        "description": "Il museo è aperto straordinariamente il 7 dicembre. La mostra-dossier rimane visitabile fino al 28 febbraio.",
+        "image": "/assets/images/editorial-auto/firenze-san-marco-savonarola-due-dipinti-07-12-2026-v1781-1200.webp"
+      },
+      "ticketUrl": null,
+      "sourceUrl": "https://museitoscana.cultura.gov.it/news/i-musei-aperti-per-le-feste-domenica-6-dicembre-gratis-per-la-domenicalmuseo-e-martedi-8-dicembre-a-pagamento-con-conferenze-mostre-e-percorsi-tematici/"
+    },
+    {
+      "id": "firenze-san-marco-sguardi-savonarola-2026-12-04",
+      "artist": "Sguardi su Savonarola. Tra mito e storia",
+      "city": "Firenze",
+      "province": "FI",
+      "region": "Toscana",
+      "venue": "Museo di San Marco",
+      "genre": "Mostra",
+      "start": "2026-12-04",
+      "end": "2027-02-28T23:59:59+01:00",
+      "sourceUrl": "https://www.coopculture.it/it/eventi/evento/sguardi-su-savonarola-tra-mito-e-storia/",
+      "featured": false,
+      "status": "annunciato",
+      "ticketStatus": "unknown",
+      "kind": "evento",
+      "showTime": false,
+      "lastVerified": "2026-12-07T00:22:22+01:00",
+      "article": {
+        "url": "/notizie/firenze-san-marco-savonarola-due-dipinti-07-12-2026.html",
+        "title": "Al Museo di San Marco due dipinti ottocenteschi rileggono Savonarola",
+        "description": "Il museo è aperto straordinariamente il 7 dicembre. La mostra-dossier rimane visitabile fino al 28 febbraio.",
+        "image": "/assets/images/editorial-auto/firenze-san-marco-savonarola-due-dipinti-07-12-2026-v1781-1200.webp"
       },
       "ticketUrl": null
     }
