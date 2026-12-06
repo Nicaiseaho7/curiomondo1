@@ -39,7 +39,13 @@
     document.documentElement.dataset.cmPremiumLayout=area;
     const href='/assets/css/'+area+'-premium-v1.css';
     if(!document.querySelector('link[href="'+href+'"]')){
-      const edition=document.createElement('link');edition.rel='stylesheet';edition.href=href;document.head.append(edition);
+      const edition=document.createElement('link');edition.rel='stylesheet';edition.href=href;
+      // The guide page typography must cascade after the injected section layout.
+      const guideTypography=area==='approfondimenti'
+        ? document.querySelector('link[rel="stylesheet"][href^="/assets/css/approfondimenti-come-notizie.css"]')
+        : null;
+      if(guideTypography)guideTypography.before(edition);
+      else document.head.append(edition);
     }
   }
 
