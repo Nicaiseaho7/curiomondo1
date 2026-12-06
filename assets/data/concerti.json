@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Europe/Rome",
-  "lastVerified": "2026-12-06T02:00:00+01:00",
+  "lastVerified": "2026-12-06T14:34:56+01:00",
   "disclaimer": "Date, orari e disponibilità possono cambiare. Prima dell'acquisto verifica sempre la pagina ufficiale del promotore o della biglietteria autorizzata.",
   "events": [
     {
@@ -15470,7 +15470,7 @@
       "showTime": true,
       "kind": "concerto",
       "id": "a-blomqvist-milano-2027-04-23",
-    "artist": "A. Blomqvist",
+      "artist": "A. Blomqvist",
       "tour": "Tour 2027",
       "start": "2027-04-23T19:00:00+02:00",
       "city": "Milano",
@@ -15478,8 +15478,8 @@
       "region": "Lombardia",
       "venue": "Spazio Teatro 89",
       "genre": "Cantautorato",
-    "sourceUrl": "https://vivoconcerti.com/roster/a-blomqvist/a-blomqvist-live-2027",
-    "ticketUrl": "https://vivoconcerti.com/roster/a-blomqvist/a-blomqvist-live-2027"
+      "sourceUrl": "https://vivoconcerti.com/roster/a-blomqvist/a-blomqvist-live-2027",
+      "ticketUrl": "https://vivoconcerti.com/roster/a-blomqvist/a-blomqvist-live-2027"
     },
     {
       "end": null,
@@ -15491,7 +15491,7 @@
       "showTime": true,
       "kind": "concerto",
       "id": "a-blomqvist-roma-2027-04-24",
-    "artist": "A. Blomqvist",
+      "artist": "A. Blomqvist",
       "tour": "Tour 2027",
       "start": "2027-04-24T17:00:00+02:00",
       "city": "Roma",
@@ -15499,8 +15499,8 @@
       "region": "Lazio",
       "venue": "Monk",
       "genre": "Cantautorato",
-    "sourceUrl": "https://vivoconcerti.com/roster/a-blomqvist/a-blomqvist-live-2027",
-    "ticketUrl": "https://vivoconcerti.com/roster/a-blomqvist/a-blomqvist-live-2027"
+      "sourceUrl": "https://vivoconcerti.com/roster/a-blomqvist/a-blomqvist-live-2027",
+      "ticketUrl": "https://vivoconcerti.com/roster/a-blomqvist/a-blomqvist-live-2027"
     },
     {
       "end": null,
@@ -15751,8 +15751,8 @@
       "region": "Lazio",
       "venue": "Auditorium Parco della Musica - Sala Petrassi",
       "genre": "Indie",
-    "sourceUrl": "https://www.vivoconcerti.com/roster/syml/all-request-tour-solo-in-europe-2027",
-    "ticketUrl": "https://www.vivoconcerti.com/roster/syml/all-request-tour-solo-in-europe-2027"
+      "sourceUrl": "https://www.vivoconcerti.com/roster/syml/all-request-tour-solo-in-europe-2027",
+      "ticketUrl": "https://www.vivoconcerti.com/roster/syml/all-request-tour-solo-in-europe-2027"
     },
     {
       "end": null,
@@ -15858,6 +15858,110 @@
       "genre": "Pop",
       "sourceUrl": "https://www.ticketone.it/artist/mika/",
       "ticketUrl": "https://www.ticketone.it/artist/mika/"
+    },
+    {
+      "artist": "Chiara Anna Zizioli",
+      "tour": "Guarda in su, guarda in giù",
+      "start": "2026-12-04T00:00:00+01:00",
+      "end": "2027-01-10T23:59:00+01:00",
+      "city": "Brescia",
+      "province": "BS",
+      "region": "Lombardia",
+      "venue": "Sale Neoclassiche MO.CA, via Moretto 78",
+      "sourceUrl": "https://morettocavour.com/guarda-in-su-guarda-in-giu/",
+      "ticketUrl": "https://morettocavour.com/guarda-in-su-guarda-in-giu/",
+      "genre": "Mostra",
+      "ticketStatus": "free",
+      "id": "chiara-anna-zizioli-brescia-2026-12-04",
+      "featured": false,
+      "status": "annunciato",
+      "lastVerified": "2026-12-06T14:34:56+01:00",
+      "showTime": false,
+      "kind": "evento",
+      "article": {
+        "url": "/notizie/brescia-moca-chiara-zizioli-guarda-su-giu-06-12-2026.html",
+        "title": "Brescia, cinque interventi di Chiara Anna Zizioli cambiano lo sguardo sul Mo.Ca.",
+        "description": "Ingresso gratuito. Apertura da venerdì a domenica, dalle 10 alle 19, con chiusure festive.",
+        "image": "/assets/images/editorial-auto/brescia-moca-chiara-zizioli-guarda-su-giu-06-12-2026-v1765-800.webp"
+      }
+    },
+    {
+      "artist": "Giampiero Corelli",
+      "tour": "Il mare d’inverno. Un racconto della riviera emiliano-romagnola",
+      "start": "2026-12-05T00:00:00+01:00",
+      "end": "2026-12-20T23:59:00+01:00",
+      "city": "Ravenna",
+      "province": "RA",
+      "region": "Emilia-Romagna",
+      "venue": "Biblioteca Casa di Oriani, via Corrado Ricci 26",
+      "sourceUrl": "https://comune.ravenna.it/vivere-il-comune/eventi/mostra/il-mare-dinverno/",
+      "ticketUrl": null,
+      "genre": "Mostra",
+      "ticketStatus": "unknown",
+      "id": "giampiero-corelli-ravenna-2026-12-05",
+      "featured": false,
+      "status": "annunciato",
+      "lastVerified": "2026-12-06T14:34:56+01:00",
+      "showTime": false,
+      "kind": "evento",
+      "article": {
+        "url": "/notizie/ravenna-corelli-mare-inverno-06-12-2026.html",
+        "title": "Ravenna, Giampiero Corelli fotografa la Riviera oltre la stagione balneare",
+        "description": "Mostra fotografica dedicata alla costa emiliano-romagnola fuori stagione.",
+        "image": "/assets/images/editorial-auto/ravenna-corelli-mare-inverno-06-12-2026-v1765-800.webp"
+      }
+    },
+    {
+      "artist": "Open Studio 2026",
+      "tour": "Mostra delle opere finaliste",
+      "start": "2026-12-05T00:00:00+01:00",
+      "end": "2027-03-21T23:59:00+01:00",
+      "city": "Montelupo Fiorentino",
+      "province": "FI",
+      "region": "Toscana",
+      "venue": "Centro Ceramico Sperimentale, via Gramsci 8",
+      "sourceUrl": "https://www.comune.montelupo-fiorentino.fi.it/novita/in-occasione-di-ceramica-2026-torna-alla-seconda-edizione-il-premio-internazionale-di-ceramica-contemporanea-open-studio/",
+      "ticketUrl": null,
+      "genre": "Mostra",
+      "ticketStatus": "unknown",
+      "id": "open-studio-2026-montelupo-fiorentino-2026-12-05",
+      "featured": false,
+      "status": "annunciato",
+      "lastVerified": "2026-12-06T14:34:56+01:00",
+      "showTime": false,
+      "kind": "evento",
+      "article": {
+        "url": "/notizie/montelupo-open-studio-finalisti-ceramica-06-12-2026.html",
+        "title": "Montelupo, esposte le opere dei 95 finalisti di Open Studio",
+        "description": "Esposizione delle opere finaliste del premio internazionale di ceramica contemporanea.",
+        "image": "/assets/images/editorial-auto/montelupo-open-studio-finalisti-ceramica-06-12-2026-v1765-800.webp"
+      }
+    },
+    {
+      "artist": "Rosslynd Piggott",
+      "tour": "Garden fracture / mirror in vapour – suiseki",
+      "start": "2026-12-04T00:00:00+01:00",
+      "end": "2027-01-10T23:59:00+01:00",
+      "city": "Venezia",
+      "province": "VE",
+      "region": "Veneto",
+      "venue": "SPARC* Spazio Arte Contemporanea, Campo Santo Stefano",
+      "sourceUrl": "https://www.veniceartfactory.org/pagina-mostre/garden-fracture-mirror-in-vapour-suiseki-rosslynd-piggott",
+      "ticketUrl": "https://www.veniceartfactory.org/pagina-mostre/garden-fracture-mirror-in-vapour-suiseki-rosslynd-piggott",
+      "genre": "Mostra",
+      "ticketStatus": "free",
+      "id": "rosslynd-piggott-venezia-2026-12-04",
+      "featured": false,
+      "status": "annunciato",
+      "lastVerified": "2026-12-06T14:34:56+01:00",
+      "showTime": false,
+      "kind": "evento",
+      "article": {
+        "url": "/notizie/venezia-sparc-garden-fracture-suiseki-06-12-2026.html",
+        "title": "Venezia, undici sculture di vetro formano il giardino di Rosslynd Piggott",
+        "description": "Ingresso gratuito. Lun–ven 10–18; nel fine settimana su appuntamento.",
+        "image": "/assets/images/editorial-auto/venezia-sparc-garden-fracture-suiseki-06-12-2026-v1765-800.webp"
+      }
     }
   ]
 }
