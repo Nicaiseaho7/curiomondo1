@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Europe/Rome",
-  "lastVerified": "2026-12-06T19:48:23+01:00",
+  "lastVerified": "2026-12-06T19:55:10+01:00",
   "disclaimer": "Date, orari e disponibilità possono cambiare. Prima dell'acquisto verifica sempre la pagina ufficiale del promotore o della biglietteria autorizzata.",
   "events": [
     {
@@ -7832,7 +7832,7 @@
       "featured": false,
       "status": "annunciato",
       "kind": "evento",
-      "lastVerified": "2026-11-30T00:15:00+01:00",
+      "lastVerified": "2026-12-06T19:55:10+01:00",
       "id": "piu-libri-piu-liberi-roma-2026-12-04",
       "artist": "Più libri più liberi",
       "tour": "Venticinquesima edizione",
@@ -7842,9 +7842,23 @@
       "region": "Lazio",
       "venue": "La Nuvola",
       "genre": "Fiera",
-      "article": "/notizie/piu-libri-piu-liberi-presenta-ledizione-dei-venticinque-anni-17-novembre-2026.html",
+      "article": {
+        "url": "/notizie/roma-strega-ragazze-ragazzi-imai-frolander-carmona-06-12-2026.html",
+        "title": "Strega Ragazze e Ragazzi, i tre libri scelti nelle diverse fasce d’età",
+        "description": "Laura Imai Messina, Lena Frölander-Ulf e Antonio Carmona vincono l’undicesima edizione con tre titoli e modalità di voto distinte.",
+        "image": "/assets/images/editorial-auto/roma-strega-ragazze-ragazzi-imai-frolander-carmona-06-12-2026-v1770-1200.webp"
+      },
       "sourceUrl": "https://www.ansa.it/sito/notizie/cultura/libri/libro_in_piazza/2026/11/17/piu-libri-oltre-650-eventi-474-editori-nuovi-format-e-sale_2ec72aa5-ff37-4734-910a-45b05dc6d7af.html",
-      "ticketUrl": "https://www.ansa.it/sito/notizie/cultura/libri/libro_in_piazza/2026/11/17/piu-libri-oltre-650-eventi-474-editori-nuovi-format-e-sale_2ec72aa5-ff37-4734-910a-45b05dc6d7af.html"
+      "ticketUrl": "https://www.ansa.it/sito/notizie/cultura/libri/libro_in_piazza/2026/11/17/piu-libri-oltre-650-eventi-474-editori-nuovi-format-e-sale_2ec72aa5-ff37-4734-910a-45b05dc6d7af.html",
+      "articles": [
+        "/notizie/piu-libri-piu-liberi-presenta-ledizione-dei-venticinque-anni-17-novembre-2026.html",
+        {
+          "url": "/notizie/roma-strega-ragazze-ragazzi-imai-frolander-carmona-06-12-2026.html",
+          "title": "Strega Ragazze e Ragazzi, i tre libri scelti nelle diverse fasce d’età",
+          "description": "Laura Imai Messina, Lena Frölander-Ulf e Antonio Carmona vincono l’undicesima edizione con tre titoli e modalità di voto distinte.",
+          "image": "/assets/images/editorial-auto/roma-strega-ragazze-ragazzi-imai-frolander-carmona-06-12-2026-v1770-1200.webp"
+        }
+      ]
     },
     {
       "id": "mercato-nel-campo-siena-2026-12-04",
@@ -11499,16 +11513,30 @@
       "sourceUrl": "https://www.fanta-festival.it/programma-2026/",
       "end": "2026-12-05",
       "article": {
-        "url": "/notizie/roma-fantafestival-cinema-pupi-avati-28-novembre-2026.html",
-        "title": "Fantafestival a Roma, Pupi Avati apre cinque giorni di cinema fantastico",
-        "description": "Dal 1° al 5 dicembre alla Casa del Cinema. La prima serata comprende una premiazione e l’omaggio a La casa dalle finestre che ridono.",
-        "image": "/assets/images/editorial-auto/roma-fantafestival-cinema-pupi-avati-28-novembre-2026-ai-openai-v1705-1200.webp"
+        "url": "/notizie/roma-fantafestival-herzog-bucking-fastard-vincitori-06-12-2026.html",
+        "title": "Fantafestival, Pipistrelli d’Oro a Werner Herzog e Jan van Gorkum",
+        "description": "Il verdetto della 46ª edizione premia Bucking Fastard tra i lungometraggi e Vast tra i corti.",
+        "image": "/assets/images/editorial-auto/roma-fantafestival-herzog-bucking-fastard-vincitori-06-12-2026-v1770-1200.webp"
       },
-      "lastVerified": "2026-11-30T00:15:00+01:00",
+      "lastVerified": "2026-12-06T19:55:10+01:00",
       "kind": "evento",
       "status": "annunciato",
       "featured": false,
-      "showTime": false
+      "showTime": false,
+      "articles": [
+        {
+          "url": "/notizie/roma-fantafestival-cinema-pupi-avati-28-novembre-2026.html",
+          "title": "Fantafestival a Roma, Pupi Avati apre cinque giorni di cinema fantastico",
+          "description": "Dal 1° al 5 dicembre alla Casa del Cinema. La prima serata comprende una premiazione e l’omaggio a La casa dalle finestre che ridono.",
+          "image": "/assets/images/editorial-auto/roma-fantafestival-cinema-pupi-avati-28-novembre-2026-ai-openai-v1705-1200.webp"
+        },
+        {
+          "url": "/notizie/roma-fantafestival-herzog-bucking-fastard-vincitori-06-12-2026.html",
+          "title": "Fantafestival, Pipistrelli d’Oro a Werner Herzog e Jan van Gorkum",
+          "description": "Il verdetto della 46ª edizione premia Bucking Fastard tra i lungometraggi e Vast tra i corti.",
+          "image": "/assets/images/editorial-auto/roma-fantafestival-herzog-bucking-fastard-vincitori-06-12-2026-v1770-1200.webp"
+        }
+      ]
     },
     {
       "id": "roma-fantafestival-cinema-pupi-avati-28-novembre-2026-ev2",
@@ -15994,7 +16022,7 @@
       "artist": "Atreju 2026",
       "tour": "Festa di Fratelli d’Italia",
       "start": "2026-12-04",
-      "end": "2026-12-13",
+      "end": "2026-12-13T23:59:59+01:00",
       "city": "Roma",
       "province": "RM",
       "region": "Lazio",
@@ -16264,6 +16292,81 @@
       },
       "ticketUrl": null,
       "sourceUrl": "https://www.legaseriea.it/team/genoa/schedule"
+    },
+    {
+      "id": "grottaglie-castello-47-mostra-presepe-2026-12-05",
+      "artist": "47ª Mostra del Presepe: Presepe, luogo di pace",
+      "start": "2026-12-05T19:00:00+01:00",
+      "end": "2027-01-10T21:00:00+01:00",
+      "city": "Grottaglie",
+      "province": "TA",
+      "region": "Puglia",
+      "venue": "Castello Episcopio",
+      "genre": "Mostra",
+      "featured": false,
+      "status": "annunciato",
+      "ticketStatus": "unknown",
+      "kind": "evento",
+      "showTime": true,
+      "lastVerified": "2026-12-06T19:55:10+01:00",
+      "article": {
+        "url": "/notizie/grottaglie-mostra-presepe-segni-maestri-06-12-2026.html",
+        "title": "A Grottaglie 55 presepi in concorso e una sezione per tre ceramisti",
+        "description": "La mostra del Castello Episcopio resta aperta fino al 10 gennaio e affianca alle opere in gara l’omaggio «Segni Maestri».",
+        "image": "/assets/images/editorial-auto/grottaglie-mostra-presepe-segni-maestri-06-12-2026-v1770-1200.webp"
+      },
+      "ticketUrl": null,
+      "sourceUrl": "https://comune.grottaglie.ta.it/it/news/47a-mostra-del-presepe-55-opere-in-concorso-da-tutta-italia-svelata-la-giuria-e-presentata-la-sezione-storica-segni-maestri"
+    },
+    {
+      "id": "napoli-pluribus-multimedia-fest-premiazione-2026-12-03",
+      "artist": "Pluribus Multimedia Fest: premiazione",
+      "start": "2026-12-03T18:00:00+01:00",
+      "end": null,
+      "city": "Napoli",
+      "province": "NA",
+      "region": "Campania",
+      "venue": "JUS Museum, Palazzo Calabritto",
+      "genre": "Festival",
+      "sourceUrl": "https://www.unina.it/it/w/pluribus-multimedia-fest-il-festival-internazionale-dei-cortometraggi-immersivi-multi-screen",
+      "featured": false,
+      "status": "annunciato",
+      "ticketStatus": "unknown",
+      "kind": "evento",
+      "showTime": true,
+      "lastVerified": "2026-12-06T19:55:10+01:00",
+      "article": {
+        "url": "/notizie/napoli-pluribus-multimedia-fest-premi-corti-06-12-2026.html",
+        "title": "Pluribus, cinque premi per i corti pensati su quattro schermi",
+        "description": "I vincitori della quinta edizione entrano nella programmazione permanente del cubo immersivo dello JUS Museum di Napoli.",
+        "image": "/assets/images/editorial-auto/napoli-pluribus-multimedia-fest-premi-corti-06-12-2026-v1770-1200.webp"
+      },
+      "ticketUrl": null
+    },
+    {
+      "id": "union-brescia-juventus-next-gen-2026-12-06",
+      "artist": "Serie C: Union Brescia-Juventus Next Gen",
+      "start": "2026-12-06",
+      "end": "2026-12-06",
+      "city": "Brescia",
+      "province": "BS",
+      "region": "Lombardia",
+      "venue": "Stadio Mario Rigamonti",
+      "genre": "Sport",
+      "featured": false,
+      "status": "annunciato",
+      "ticketStatus": "unknown",
+      "kind": "evento",
+      "showTime": false,
+      "lastVerified": "2026-12-06T19:55:10+01:00",
+      "article": {
+        "url": "/notizie/serie-c-union-brescia-juventus-next-gen-2-0-06-12-2026.html",
+        "title": "Serie C, l’Union Brescia batte la Juventus Next Gen e sale a 38 punti",
+        "description": "Silvestri apre al Rigamonti, Spagnoli raddoppia appena entrato e Gori mantiene la porta inviolata.",
+        "image": "/assets/images/editorial-auto/serie-c-union-brescia-juventus-next-gen-2-0-06-12-2026-v1770-1200.webp"
+      },
+      "ticketUrl": null,
+      "sourceUrl": "https://www.juventus.com/it/news/articoli/serie-c-union-brescia-juventus-next-gen-la-partita"
     }
   ]
 }
