@@ -1,6 +1,14 @@
 /* CurioMondo v210: one small, deterministic home controller. */
 (() => {
   'use strict';
+  const responsiveSources = (entry) => {
+    if (typeof entry.srcset === 'string') return entry.srcset;
+    if (entry.deriveResponsiveSources !== true || typeof entry.image !== 'string' ||
+        !/^\/assets\/images\/editorial-auto\/[a-z0-9-]+-800\.webp$/.test(entry.image)) return '';
+    const stem = entry.image.slice(0, -9);
+    return [480, 800, 1200].map((w) => stem + '-' + w + '.webp ' + w + 'w').join(',');
+  };
+
   const $ = (selector, root = document) => root.querySelector(selector);
   const $$ = (selector, root = document) => Array.from(root.querySelectorAll(selector));
   const CM = window.CM;
@@ -262,8 +270,9 @@
     image.height = entry.imageHeight || 533;
     image.loading = 'lazy';
     image.decoding = 'async';
-    if (entry.srcset) {
-      image.srcset = entry.srcset;
+    const sources = responsiveSources(entry);
+    if (sources) {
+      image.srcset = sources;
       image.sizes = '(max-width: 600px) calc(100vw - 28px), (max-width: 850px) calc(50vw - 28px), 380px';
     }
     pictureNode.append(image);

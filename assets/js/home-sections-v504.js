@@ -1,6 +1,14 @@
 /* CurioMondo v536 — la home statica resta se è aggiornata; se il feed ha notizie nuove, si ricostruisce da sola. */
 (() => {
   'use strict';
+  const responsiveSources = (entry) => {
+    if (typeof entry.srcset === 'string') return entry.srcset;
+    if (entry.deriveResponsiveSources !== true || typeof entry.image !== 'string' ||
+        !/^\/assets\/images\/editorial-auto\/[a-z0-9-]+-800\.webp$/.test(entry.image)) return '';
+    const stem = entry.image.slice(0, -9);
+    return [480, 800, 1200].map((w) => stem + '-' + w + '.webp ' + w + 'w').join(',');
+  };
+
   const existing = document.getElementById('cm-home-editorial-v504');
   let preferStatic = false;
   if (existing && existing.dataset.static === 'ready') {
@@ -56,7 +64,8 @@
     const wrap = el('picture');
     const image = el('img');
     image.src = entry.image;
-    if (entry.srcset) image.srcset = entry.srcset;
+    const sources = responsiveSources(entry);
+    if (sources) image.srcset = sources;
     image.sizes = eager ? '(max-width: 760px) calc(100vw - 46px), (max-width: 1280px) 51vw, 625px' : '(max-width: 760px) 80vw, (max-width: 1280px) 24vw, 280px';
     image.alt = entry.imageAlt || '';
     image.width = entry.imageWidth || 800;
