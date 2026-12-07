@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Europe/Rome",
-  "lastVerified": "2026-12-07T02:00:00+01:00",
+  "lastVerified": "2026-12-07T05:13:17+01:00",
   "disclaimer": "Date, orari e disponibilità possono cambiare. Prima dell'acquisto verifica sempre la pagina ufficiale del promotore o della biglietteria autorizzata.",
   "events": [
     {
@@ -18743,6 +18743,81 @@
       "article": null,
       "kind": "concerto",
       "showTime": true
+    },
+    {
+      "id": "vico-equense-presepe-napoletano-ix-2026-12-07",
+      "artist": "Il Presepe Napoletano, IX edizione",
+      "city": "Vico Equense",
+      "province": "NA",
+      "region": "Campania",
+      "venue": "Chiesa della Santissima Annunziata",
+      "genre": "Mostra",
+      "start": "2026-12-07T10:00:00+01:00",
+      "end": "2027-01-10T20:00:00+01:00",
+      "sourceUrl": "https://www.vicotourism.it/events/il-presepe-napoletano-ix-edizione-lincanto-del-natale-2026-2027/",
+      "featured": false,
+      "status": "annunciato",
+      "ticketStatus": "unknown",
+      "kind": "evento",
+      "showTime": true,
+      "lastVerified": "2026-12-07T05:13:17+01:00",
+      "article": {
+        "url": "/notizie/vico-equense-presepe-napoletano-annunziata-07-12-2026.html",
+        "title": "Vico Equense, la mostra del presepe napoletano torna alla Santissima Annunziata",
+        "description": "La nona edizione è visitabile dal 7 dicembre al 10 gennaio nel centro storico, con due fasce giornaliere.",
+        "image": "/assets/images/editorial-auto/vico-equense-presepe-napoletano-annunziata-07-12-2026-v1783-1200.webp"
+      },
+      "ticketUrl": null
+    },
+    {
+      "id": "padova-presepe-racconto-tradizione-2026-12-08",
+      "artist": "Il presepe – Racconto di una tradizione",
+      "city": "Padova",
+      "province": "PD",
+      "region": "Veneto",
+      "venue": "Scuderie di Palazzo Moroni",
+      "genre": "Mostra",
+      "start": "2026-12-08T09:30:00+01:00",
+      "end": "2027-01-16T19:00:00+01:00",
+      "sourceUrl": "https://www.turismopadova.it/evento/natale-a-padova-il-presepe-racconto-di-una-tradizione/",
+      "featured": false,
+      "status": "annunciato",
+      "ticketStatus": "unknown",
+      "kind": "evento",
+      "showTime": true,
+      "lastVerified": "2026-12-07T05:13:17+01:00",
+      "article": {
+        "url": "/notizie/padova-presepi-scuderie-palazzo-moroni-07-12-2026.html",
+        "title": "A Padova quattro sezioni raccontano il presepe alle Scuderie di Palazzo Moroni",
+        "description": "La nona edizione apre alle visite l’8 dicembre. Il percorso arriva fino a una sezione ispirata al sito UNESCO di Padova.",
+        "image": "/assets/images/editorial-auto/padova-presepi-scuderie-palazzo-moroni-07-12-2026-v1783-1200.webp"
+      },
+      "ticketUrl": null
+    },
+    {
+      "id": "gubbio-spettacolo-accensione-albero-2026-12-07",
+      "artist": "Lo spettacolo dell’accensione dell’Albero di Natale",
+      "city": "Gubbio",
+      "province": "PG",
+      "region": "Umbria",
+      "venue": "Piazza Quaranta Martiri",
+      "genre": "Spettacolo",
+      "start": "2026-12-07T16:45:00+01:00",
+      "end": null,
+      "sourceUrl": "https://www.comune.gubbio.pg.it/it/news/gubbio-e-natale-tutto-pronto-per-lo-spettacolo-dellaccensione",
+      "featured": false,
+      "status": "annunciato",
+      "ticketStatus": "unknown",
+      "kind": "evento",
+      "showTime": true,
+      "lastVerified": "2026-12-07T05:13:17+01:00",
+      "article": {
+        "url": "/notizie/gubbio-bus-b-albero-deviazione-07-12-2026.html",
+        "title": "Gubbio, deviazioni per i bus e stop al servizio urbano dalle 13:30",
+        "description": "Il 7 dicembre cambiano gli itinerari extraurbani fino a mezzanotte. La navetta del centro storico viene sospesa nel pomeriggio.",
+        "image": "/assets/images/editorial-auto/gubbio-bus-b-albero-deviazione-07-12-2026-v1783-1200.webp"
+      },
+      "ticketUrl": null
     }
   ]
 }
