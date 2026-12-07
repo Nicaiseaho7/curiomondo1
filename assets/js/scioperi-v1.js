@@ -1,7 +1,7 @@
 (() => {
   'use strict';
 
-  const DATA_URL = '/assets/data/scioperi.json?v=20261206a';
+  const DATA_URL = '/assets/data/scioperi.json?v=20261207a';
   const page = document.documentElement.dataset.page || 'current';
   const state = { data: null, current: [], filtered: [], openRegions: new Set(), resettingForLink: false };
   const $ = (selector, root = document) => root.querySelector(selector);
