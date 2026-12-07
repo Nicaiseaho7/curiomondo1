@@ -286,7 +286,7 @@
     excerpt.textContent = entry.excerpt || '';
     const time = document.createElement('time');
     if (entry.dateISO) time.dateTime = entry.dateISO;
-    time.textContent = entry.dateLabel || '';
+    time.textContent = entry.dateLabel ?? (typeof entry.dateISO === 'string' ? entry.dateISO.slice(0, 10) : '');
     body.append(meta, title, excerpt, time);
     link.append(body);
     decorateCard(link);

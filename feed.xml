@@ -1,18 +1,361 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+<rss xmlns:ns0="http://www.w3.org/2005/Atom" version="2.0">
   <channel>
     <title>CurioMondo</title>
     <link>https://curiomondo.it/</link>
     <description>Notizie, curiosità e approfondimenti dal mondo.</description>
     <language>it-IT</language>
-    <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
-    <atom:link href="https://curiomondo.it/feed.xml" rel="self" type="application/rss+xml" />
+    <ns0:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+    <ns0:link href="https://curiomondo.it/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Cosa ti fa sentire davvero al sicuro?</title>
-      <link>https://curiomondo.it/domanda-del-giorno/cosa-ti-fa-sentire-davvero-al-sicuro/</link>
-      <guid>https://curiomondo.it/domanda-del-giorno/cosa-ti-fa-sentire-davvero-al-sicuro/</guid>
-      <pubDate>Mon, 07 Dec 2026 00:01:00 +0100</pubDate>
-      <description>La sicurezza non è soltanto assenza di pericolo: è poter respirare, dire la verità e non restare sempre in allerta.</description>
+      <title>Liceo Frattini, la Provincia fissa le prime date per bagni e giardino</title>
+      <link>https://curiomondo.it/notizie/varesotto-liceo-frattini-impegni-provincia-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/varesotto-liceo-frattini-impegni-provincia-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 06:13:22 +0100</pubDate>
+      <description>Il calendario illustrato da Villa Recalcati distingue i ripristini immediati dagli interventi strutturali ancora da definire, dopo la mobilitazione degli studenti.</description>
+    </item>
+    <item>
+      <title>Sopramonte, fino a mezzogiorno le offerte per il ristoro della Casa Patronale</title>
+      <link>https://curiomondo.it/notizie/trento-sopramonte-casa-patronale-concessione-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/trento-sopramonte-casa-patronale-concessione-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 06:13:22 +0100</pubDate>
+      <description>L’asta del Comune riguarda i locali di Sant’Anna e due spazi esterni per il servizio di somministrazione aperto al pubblico.</description>
+    </item>
+    <item>
+      <title>Tiney Ted pubblica The Final Dance, il terzo e ultimo album solista annunciato</title>
+      <link>https://curiomondo.it/notizie/tiney-ted-the-final-dance-album-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/tiney-ted-the-final-dance-album-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 06:13:22 +0100</pubDate>
+      <description>Il rapper di Melbourne mette insieme diciotto tracce. Wandering Soul Music propone anche una tiratura di cento CD.</description>
+    </item>
+    <item>
+      <title>Timor Est, a Dili presentato un carburante da paglia di riso</title>
+      <link>https://curiomondo.it/notizie/timor-est-dili-bobibos-lancio-biocarburante-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/timor-est-dili-bobibos-lancio-biocarburante-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 06:13:22 +0100</pubDate>
+      <description>Il prodotto sviluppato da un’impresa indonesiana è stato lanciato il 5 dicembre, ma non è ancora venduto in attesa di autorizzazione.</description>
+    </item>
+    <item>
+      <title>SuperLega, Tinet Prata–Allianz Milano completa il turno l’8 dicembre</title>
+      <link>https://curiomondo.it/notizie/superlega-prata-milano-posticipo-immacolata-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/superlega-prata-milano-posticipo-immacolata-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 06:13:22 +0100</pubDate>
+      <description>La sfida delle 18 chiude la nona giornata insieme a Monza–Cisterna. Il calendario distingue il posticipo dai risultati di domenica.</description>
+    </item>
+    <item>
+      <title>SuperLega, Monza–Cisterna alle 18 nel turno dell’Immacolata</title>
+      <link>https://curiomondo.it/notizie/superlega-monza-cisterna-immacolata-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/superlega-monza-cisterna-immacolata-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 06:13:22 +0100</pubDate>
+      <description>Si gioca l’8 dicembre alla Opiquad Arena. È uno dei due posticipi che completano la nona giornata del girone d’andata.</description>
+    </item>
+    <item>
+      <title>Sora, le incisioni del Grand Tour raccontano come i romantici vedevano l’Italia centrale</title>
+      <link>https://curiomondo.it/notizie/sora-grand-tour-incisioni-museo-liri-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/sora-grand-tour-incisioni-museo-liri-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 06:13:22 +0100</pubDate>
+      <description>La nuova mostra del Museo della Media Valle del Liri accosta rovine, paesaggi e scene quotidiane fino al 31 gennaio.</description>
+    </item>
+    <item>
+      <title>Sondrio, un milione di euro per rifare la pista di atletica della Castellina</title>
+      <link>https://curiomondo.it/notizie/sondrio-castellina-pista-atletica-opere-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/sondrio-castellina-pista-atletica-opere-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 06:13:22 +0100</pubDate>
+      <description>La giunta approva il progetto esecutivo del campo CONI. La Provincia finanzia sei corsie e le aree per salti e lanci.</description>
+    </item>
+    <item>
+      <title>SKind debutta da solista per Smuta con While Nobody Sees</title>
+      <link>https://curiomondo.it/notizie/skind-while-nobody-sees-ep-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/skind-while-nobody-sees-ep-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 06:13:22 +0100</pubDate>
+      <description>Il produttore raccoglie quattro brani registrati dal vivo nel nuovo EP, dopo la partecipazione alla compilation Collective 1.</description>
+    </item>
+    <item>
+      <title>Selinunte apre la biblioteca Tusa e Cutroni: oltre 6.500 volumi entrano nel patrimonio del Parco</title>
+      <link>https://curiomondo.it/notizie/selinunte-biblioteca-tusa-cutroni-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/selinunte-biblioteca-tusa-cutroni-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 06:13:22 +0100</pubDate>
+      <description>Il fondo donato dalla famiglia nel 2024 intitola la nuova biblioteca ai due studiosi dell’archeologia e della monetazione selinuntina.</description>
+    </item>
+    <item>
+      <title>Savona, lunedì 7 dicembre TPL Linea usa l’orario non scolastico</title>
+      <link>https://curiomondo.it/notizie/savona-tpl-linea-orari-non-scolastici-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/savona-tpl-linea-orari-non-scolastici-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 06:13:22 +0100</pubDate>
+      <description>Non circolano le corse riservate ai giorni di scuola. Le tabelle dell’azienda e il numero verde restano i riferimenti per il viaggio.</description>
+    </item>
+    <item>
+      <title>Sarakiniko pubblicano Pyrocène, dieci tracce tra rock francese e shoegaze</title>
+      <link>https://curiomondo.it/notizie/sarakiniko-pyrocene-album-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/sarakiniko-pyrocene-album-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 06:13:22 +0100</pubDate>
+      <description>L’album esce il 7 dicembre con Howlin Banana Records. La scaletta parte da La Lame e ne riprende il titolo nella chiusura.</description>
+    </item>
+    <item>
+      <title>Valle dei Casali, via libera all’acquisizione dei terreni per un nuovo accesso</title>
+      <link>https://curiomondo.it/notizie/roma-valle-casali-nuovo-accesso-ciclopedonale-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/roma-valle-casali-nuovo-accesso-ciclopedonale-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 06:13:22 +0100</pubDate>
+      <description>L’Assemblea Capitolina autorizza l’acquisizione dell’area demaniale fra Largo Daga e piazza Pace per un collegamento verso la riserva.</description>
+    </item>
+    <item>
+      <title>Refeeld e Sachiho pubblicano Along the Coast, un viaggio in quattro brani</title>
+      <link>https://curiomondo.it/notizie/refeeld-sachiho-along-the-coast-ep-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/refeeld-sachiho-along-the-coast-ep-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 06:13:22 +0100</pubDate>
+      <description>I due produttori giapponesi uniscono jazzhop e ritmi rilassati nel progetto in uscita per Stereofox Records.</description>
+    </item>
+    <item>
+      <title>Primavera, il Parma passa a Monza con il gol di Pajsar</title>
+      <link>https://curiomondo.it/notizie/primavera-parma-monza-1-0-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/primavera-parma-monza-1-0-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 06:13:22 +0100</pubDate>
+      <description>L’1–0 del 5 dicembre arriva al 41’ su palla inattiva. Per il Parma prossimo incontro contro il Lecce sabato 12 dicembre.</description>
+    </item>
+    <item>
+      <title>Primavera, il Milan rimonta il Genoa: Geroli e Samb firmano il 2–1</title>
+      <link>https://curiomondo.it/notizie/primavera-milan-genoa-2-1-geroli-samb-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/primavera-milan-genoa-2-1-geroli-samb-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 06:13:22 +0100</pubDate>
+      <description>Prima rete stagionale per entrambi i marcatori rossoneri. Il gruppo di Renna torna a vincere in campionato e sale a 22 punti.</description>
+    </item>
+    <item>
+      <title>Primavera, Cesena–Juventus chiude il turno il 7 dicembre a Martorano</title>
+      <link>https://curiomondo.it/notizie/primavera-cesena-juventus-posticipo-under20-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/primavera-cesena-juventus-posticipo-under20-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 06:13:22 +0100</pubDate>
+      <description>Il posticipo della tredicesima giornata si gioca alle 15 al centro sportivo Romagna Centro, non allo stadio Manuzzi.</description>
+    </item>
+    <item>
+      <title>Primavera, Bono decide Atalanta–Sassuolo: terzo successo di fila per i nerazzurri</title>
+      <link>https://curiomondo.it/notizie/primavera-atalanta-sassuolo-2-1-centro-bortolotti-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/primavera-atalanta-sassuolo-2-1-centro-bortolotti-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 06:13:22 +0100</pubDate>
+      <description>Al Centro Bortolotti finisce 2–1. Autorete di Ndiaye al 7’, pareggio di Kulla al 20’ e rete decisiva a inizio ripresa.</description>
+    </item>
+    <item>
+      <title>Ploaghe, un cortometraggio racconta il territorio con un laboratorio per ragazzi</title>
+      <link>https://curiomondo.it/notizie/ploaghe-travel-on-set-cinema-scuola-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/ploaghe-travel-on-set-cinema-scuola-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 06:13:22 +0100</pubDate>
+      <description>Il Comune ha presentato Travel On Set, con un percorso gratuito di scrittura, regia, recitazione e produzione per la fascia dai 9 ai 15 anni.</description>
+    </item>
+    <item>
+      <title>La BnF riunisce i ricercatori di fotografia per i vent’anni della borsa Roederer</title>
+      <link>https://curiomondo.it/notizie/parigi-bnf-roederer-venti-anni-fotografia-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/parigi-bnf-roederer-venti-anni-fotografia-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 06:13:22 +0100</pubDate>
+      <description>A Parigi l’istituzione ripercorre pubblicazioni, mostre e progetti resi possibili dal programma avviato nel 2006.</description>
+    </item>
+    <item>
+      <title>SP19, a Paderno Franciacorta corsia destra chiusa dal 14 dicembre</title>
+      <link>https://curiomondo.it/notizie/paderno-franciacorta-sp19-corsia-ospitaletto-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/paderno-franciacorta-sp19-corsia-ospitaletto-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 06:13:22 +0100</pubDate>
+      <description>La limitazione diurna verso Ospitaletto interessa 110 metri di provinciale e serve alle operazioni di cantiere per la rete fognaria.</description>
+    </item>
+    <item>
+      <title>Omegna, la Pinacoteca Boggiani mette a confronto diverse immagini della Natività</title>
+      <link>https://curiomondo.it/notizie/omegna-silenzio-meraviglia-pinacoteca-boggiani-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/omegna-silenzio-meraviglia-pinacoteca-boggiani-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 06:13:22 +0100</pubDate>
+      <description>Silenzio e Meraviglia. Adorazioni in dialogo inaugura il 7 dicembre e prosegue fino al 24 gennaio.</description>
+    </item>
+    <item>
+      <title>Auckland, pubblicata la mappa dei bus per l’estensione della Eastern Busway</title>
+      <link>https://curiomondo.it/notizie/nuova-zelanda-auckland-mappa-eastern-busway-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/nuova-zelanda-auckland-mappa-eastern-busway-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 06:13:22 +0100</pubDate>
+      <description>Cinque linee sono già più frequenti da dicembre; i cambiamenti sul nuovo corridoio verso Botany sono programmati per il 2027.</description>
+    </item>
+    <item>
+      <title>Napoli, quindici posti letto in più con il Piano Freddo</title>
+      <link>https://curiomondo.it/notizie/napoli-piano-freddo-quindici-posti-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/napoli-piano-freddo-quindici-posti-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 06:13:22 +0100</pubDate>
+      <description>Dal 7 dicembre il Comune amplia l’accoglienza per chi vive in strada. Il rafforzamento riguarda il centro di via De Blasiis e la rete diurna.</description>
+    </item>
+    <item>
+      <title>Mezza di San Miniato, pettorali dal 7 dicembre e corsa l’8</title>
+      <link>https://curiomondo.it/notizie/mezza-san-miniato-giuseppe-cerone-immacolata-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/mezza-san-miniato-giuseppe-cerone-immacolata-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 06:13:22 +0100</pubDate>
+      <description>La quindicesima edizione intitolata a Giuseppe Cerone è una prova nazionale FIDAL. Il regolamento indica il ritiro alla Casa Culturale.</description>
+    </item>
+    <item>
+      <title>Maratona di Macao, Kipchirchir si conferma e Ndambuki vince tra le donne</title>
+      <link>https://curiomondo.it/notizie/maratona-macao-podio-6-dicembre-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/maratona-macao-podio-6-dicembre-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 06:13:22 +0100</pubDate>
+      <description>Il Kenya occupa l’intero podio maschile e i primi due posti di quello femminile nella 45ª edizione, corsa il 6 dicembre.</description>
+    </item>
+    <item>
+      <title>Malaysia, a Langkawi il primo charter della stagione da Tashkent</title>
+      <link>https://curiomondo.it/notizie/malaysia-langkawi-primo-charter-tashkent-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/malaysia-langkawi-primo-charter-tashkent-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 06:13:22 +0100</pubDate>
+      <description>Il collegamento ha portato circa 170 passeggeri dall’Uzbekistan. È il primo di dieci voli charter previsti nel programma invernale.</description>
+    </item>
+    <item>
+      <title>Macerata, gru in piazza della Libertà: divieti di sosta dal 9 all’11 dicembre</title>
+      <link>https://curiomondo.it/notizie/macerata-piazza-liberta-gru-divieti-sosta-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/macerata-piazza-liberta-gru-divieti-sosta-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 06:13:22 +0100</pubDate>
+      <description>Stalli interdetti anche in via Zara e su tratti di via Leopardi e via Don Minzoni. Possibili variazioni per bus e navetta.</description>
+    </item>
+    <item>
+      <title>Clabo, il Tribunale di Ancona omologa l’accordo di ristrutturazione dei debiti</title>
+      <link>https://curiomondo.it/notizie/jesi-clabo-omologa-ristrutturazione-debiti-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/jesi-clabo-omologa-ristrutturazione-debiti-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 06:13:22 +0100</pubDate>
+      <description>Il provvedimento riguarda il gruppo di Jesi specializzato nelle vetrine professionali. Il conferimento a Clabo Tech resta subordinato alla definitività dell’omologa.</description>
+    </item>
+    <item>
+      <title>Indonesia, studio sui porti per individuare nuovi partenariati</title>
+      <link>https://curiomondo.it/notizie/indonesia-porti-partenariati-studio-trasporti-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/indonesia-porti-partenariati-studio-trasporti-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 06:13:22 +0100</pubDate>
+      <description>Il ministero dei Trasporti valuta domanda, collegamenti e investimenti prima di decidere quali scali proporre agli operatori privati.</description>
+    </item>
+    <item>
+      <title>Ice Hockey League, Val Pusteria rimonta i Pioneers e vince 4–2</title>
+      <link>https://curiomondo.it/notizie/hockey-val-pusteria-pioneers-rimonta-4-2-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/hockey-val-pusteria-pioneers-rimonta-4-2-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 06:13:22 +0100</pubDate>
+      <description>I gialloneri erano sotto dopo quaranta minuti. Fitzgerald pareggia, Lipon segna il sorpasso e Purdeller chiude con la doppietta.</description>
+    </item>
+    <item>
+      <title>Meurthe-et-Moselle, casco e gilet obbligatori sui monopattini elettrici</title>
+      <link>https://curiomondo.it/notizie/francia-meurthe-moselle-casco-gilet-monopattini-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/francia-meurthe-moselle-casco-gilet-monopattini-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 06:13:22 +0100</pubDate>
+      <description>Dal 7 dicembre l’ordinanza vale in tutto il dipartimento francese, comprese le piste ciclabili aperte alla circolazione pubblica.</description>
+    </item>
+    <item>
+      <title>Filippine, inaugurato ad Antipolo l’impianto idrico di Kaysakat</title>
+      <link>https://curiomondo.it/notizie/filippine-antipolo-impianto-kaysakat-acqua-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/filippine-antipolo-impianto-kaysakat-acqua-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 06:13:22 +0100</pubDate>
+      <description>La struttura, operativa dal 27 novembre, può trattare a regime 220 milioni di litri al giorno e attinge alla diga di Wawa.</description>
+    </item>
+    <item>
+      <title>Figline e Incisa Valdarno, oltre 1.300 persone assistite dalle due sedi Auser</title>
+      <link>https://curiomondo.it/notizie/figline-incisa-auser-bilancio-volontariato-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/figline-incisa-auser-bilancio-volontariato-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 06:13:22 +0100</pubDate>
+      <description>Il rendiconto diffuso dal Comune racconta i servizi di trasporto, accompagnamento e consegna dei pasti forniti sul territorio.</description>
+    </item>
+    <item>
+      <title>Figino Serenza, contributi per affitto, mutuo e bollette: domande entro il 27 dicembre</title>
+      <link>https://curiomondo.it/notizie/figino-serenza-contributi-affitto-bollette-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/figino-serenza-contributi-affitto-bollette-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 06:13:22 +0100</pubDate>
+      <description>La misura è riservata a nuclei residenti con tutti i componenti fino a 40 anni o almeno 65 anni. ISEE fino a 10.140 euro.</description>
+    </item>
+    <item>
+      <title>Europeo Under 17, il sorteggio del 10 dicembre apre il percorso verso la Lituania</title>
+      <link>https://curiomondo.it/notizie/europeo-under17-sorteggio-primo-turno-2027-28-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/europeo-under17-sorteggio-primo-turno-2027-28-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 06:13:22 +0100</pubDate>
+      <description>La UEFA fissa la cerimonia alle 10.15 italiane. Il primo turno si giocherà nell’autunno 2027, il secondo nella primavera 2028.</description>
+    </item>
+    <item>
+      <title>ENAC, il 7 dicembre niente telefono e ricevimento all’URP</title>
+      <link>https://curiomondo.it/notizie/enac-urp-chiusura-telefono-ricevimento-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/enac-urp-chiusura-telefono-ricevimento-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 06:13:22 +0100</pubDate>
+      <description>L’ente indica la posta elettronica per chiedere informazioni durante la sospensione. L’avviso riguarda l’ufficio relazioni con il pubblico.</description>
+    </item>
+    <item>
+      <title>Corsico, a Natale e Capodanno Amsa anticipa la raccolta: gli sfalci fanno eccezione a gennaio</title>
+      <link>https://curiomondo.it/notizie/corsico-raccolta-festiva-anticipi-amsa-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/corsico-raccolta-festiva-anticipi-amsa-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 06:13:22 +0100</pubDate>
+      <description>I ritiri del 25 dicembre passano al 24. Per venerdì 1° gennaio, organico, carta, plastica e metallo anticipati al 31, sfalci recuperati il 2.</description>
+    </item>
+    <item>
+      <title>A Clermont-Ferrand trenta edifici raccontano un secolo di architettura francese</title>
+      <link>https://curiomondo.it/notizie/clermont-ferrand-secolo-architettura-fotografia-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/clermont-ferrand-secolo-architettura-fotografia-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 06:13:22 +0100</pubDate>
+      <description>Una sessantina di fotografie arriva alla Maison de l’Architecture Auvergne con la mostra itinerante sul patrimonio contemporaneo.</description>
+    </item>
+    <item>
+      <title>Castelnuovo, via libera tecnico al progetto per la scuola primaria Gozzer</title>
+      <link>https://curiomondo.it/notizie/castelnuovo-primaria-gozzer-progetto-esecutivo-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/castelnuovo-primaria-gozzer-progetto-esecutivo-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 06:13:22 +0100</pubDate>
+      <description>La delibera istruisce un intervento integrato di riqualificazione energetica e miglioramento sismico sull’edificio scolastico della Valsugana.</description>
+    </item>
+    <item>
+      <title>Castelgerundo, rimborso delle rette dei nidi: domande entro il 22 dicembre</title>
+      <link>https://curiomondo.it/notizie/castelgerundo-contributi-asili-nido-frequenza-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/castelgerundo-contributi-asili-nido-frequenza-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 06:13:22 +0100</pubDate>
+      <description>Per i bambini residenti da 3 a 36 mesi valgono anche i servizi frequentati fuori comune. Il tetto varia per fascia ISEE.</description>
+    </item>
+    <item>
+      <title>Treppo Grande e Cassacco, acqua sospesa il 7 dicembre in due fasce</title>
+      <link>https://curiomondo.it/notizie/cassacco-treppo-grande-sospensione-idrica-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/cassacco-treppo-grande-sospensione-idrica-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 06:13:22 +0100</pubDate>
+      <description>CAFC annuncia la sospensione dalle 10 a Treppo Grande e dalle 13 a Cassacco: fine prevista alle 17 in entrambi i comuni.</description>
+    </item>
+    <item>
+      <title>Edmonton, scelti i costruttori per circa 355 case in affitto a Griesbach</title>
+      <link>https://curiomondo.it/notizie/canada-edmonton-griesbach-costruzioni-case-pubbliche-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/canada-edmonton-griesbach-costruzioni-case-pubbliche-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 06:13:22 +0100</pubDate>
+      <description>Due lotti di proprietà federale ospiteranno appartamenti e case a schiera. Il 40% degli alloggi è previsto a canoni inferiori al mercato.</description>
+    </item>
+    <item>
+      <title>C4AT pubblica Sun Archives, secondo album con una cassetta in 50 copie</title>
+      <link>https://curiomondo.it/notizie/c4at-sun-archives-album-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/c4at-sun-archives-album-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 06:13:22 +0100</pubDate>
+      <description>L’etichetta praghese Wrong annuncia dieci tracce, dal singolo Belt Production alla chiusura False Parade.</description>
+    </item>
+    <item>
+      <title>Bolzano Sud, lavori da 2,2 milioni tra Ponte Palermo e via Volta</title>
+      <link>https://curiomondo.it/notizie/bolzano-ponte-palermo-via-volta-cantiere-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/bolzano-ponte-palermo-via-volta-cantiere-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 06:13:22 +0100</pubDate>
+      <description>Il Comune programma dal 7 dicembre gli interventi sulla viabilità industriale. La prima fase resta fuori dalla carreggiata.</description>
+    </item>
+    <item>
+      <title>Nuovo Galles del Sud, apre il bando per sostenere l’imprenditoria femminile</title>
+      <link>https://curiomondo.it/notizie/australia-nsw-bando-donne-piccole-imprese-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/australia-nsw-bando-donne-piccole-imprese-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 06:13:22 +0100</pubDate>
+      <description>Il programma stanzia due milioni di dollari australiani per cinque progetti pluriennali di formazione e accompagnamento alle piccole imprese.</description>
+    </item>
+    <item>
+      <title>Canberra, conclusa la seconda fase del rinnovo del Gorman Arts Centre</title>
+      <link>https://curiomondo.it/notizie/australia-canberra-gorman-fine-seconda-fase-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/australia-canberra-gorman-fine-seconda-fase-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 06:13:22 +0100</pubDate>
+      <description>Il centro avrà sale prova e riunioni più accessibili. Restano da ultimare i lavori prima della riapertura prevista a metà 2027.</description>
+    </item>
+    <item>
+      <title>Australia, a Broulee il club di surf diventa rifugio contro caldo e fumo</title>
+      <link>https://curiomondo.it/notizie/australia-broulee-rifugio-caldo-fumo-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/australia-broulee-rifugio-caldo-fumo-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 06:13:22 +0100</pubDate>
+      <description>La struttura della costa del Nuovo Galles del Sud entra in una rete di dieci spazi comunitari per l’estate australe.</description>
+    </item>
+    <item>
+      <title>Assago, rifiuti: lunedì raccolte diverse tra abitazioni e aziende, martedì stop</title>
+      <link>https://curiomondo.it/notizie/assago-raccolta-rifiuti-immacolata-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/assago-raccolta-rifiuti-immacolata-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 06:13:22 +0100</pubDate>
+      <description>Il 7 dicembre plastica e umido in entrambe le zone. Sfalci solo per le villette e indifferenziato nella zona industriale.</description>
+    </item>
+    <item>
+      <title>Ancona, bando per cinque alloggi agevolati: domande online entro il 31 dicembre</title>
+      <link>https://curiomondo.it/notizie/ancona-cinque-alloggi-edilizia-agevolata-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/ancona-cinque-alloggi-edilizia-agevolata-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 06:13:22 +0100</pubDate>
+      <description>La procedura per la graduatoria chiude alle 11. Il Comune indica i CAF accreditati e gli orari dell’Ufficio Politiche per la casa.</description>
     </item>
     <item>
       <title>A Vercelli il CONI consegna le benemerenze e il Premio Talento dello Sport</title>
@@ -2113,6 +2456,13 @@
       <guid>https://curiomondo.it/notizie/aprica-centro-invernale-iscrizioni-riaperte-07-12-2026.html</guid>
       <pubDate>Mon, 07 Dec 2026 00:22:22 +0100</pubDate>
       <description>Otto giornate alla scuola dell’infanzia per i nati dal 2021 al 2023; rette diverse e precedenza ai residenti di Aprica e Corteno Golgi.</description>
+    </item>
+    <item>
+      <title>Cosa ti fa sentire davvero al sicuro?</title>
+      <link>https://curiomondo.it/domanda-del-giorno/cosa-ti-fa-sentire-davvero-al-sicuro/</link>
+      <guid>https://curiomondo.it/domanda-del-giorno/cosa-ti-fa-sentire-davvero-al-sicuro/</guid>
+      <pubDate>Mon, 07 Dec 2026 00:01:00 +0100</pubDate>
+      <description>La sicurezza non è soltanto assenza di pericolo: è poter respirare, dire la verità e non restare sempre in allerta.</description>
     </item>
     <item>
       <title>Volley A3, Sorrento espugna Castellana Grotte in tre set</title>
