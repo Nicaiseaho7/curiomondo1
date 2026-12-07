@@ -243,7 +243,7 @@
     const promotedNewsPaths = new Set(
       $$('.featured[href], .auto-rail a[href]').map((link) => new URL(link.href, location.href).pathname)
     );
-    feedItems = (Array.isArray(payload.items) ? payload.items : []).filter((entry) => {
+    feedItems = (Array.isArray(payload.items) ? payload.items : []).map((entry) => ({ imageHeight: payload.defaultImageHeight || 533, ...entry })).filter((entry) => {
       try {
         return !promotedNewsPaths.has(new URL(entry.url, location.href).pathname);
       } catch {

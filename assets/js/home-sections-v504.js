@@ -266,7 +266,7 @@
     if (!response.ok || !configResponse.ok) throw new Error('Feed homepage non disponibile');
     const [payload, editorialConfig] = await Promise.all([response.json(), configResponse.json()]);
     const overrides = editorialConfig && editorialConfig.articles || {};
-    const items = (Array.isArray(payload.items) ? payload.items : []).map((entry) => ({ ...entry, ...(overrides[entry.url] || {}) }));
+    const items = (Array.isArray(payload.items) ? payload.items : []).map((entry) => ({ imageHeight: payload.defaultImageHeight || 533, ...entry, ...(overrides[entry.url] || {}) }));
     if (current !== generation) return;
     const fragment = document.createDocumentFragment();
     const previousWire = document.getElementById('cm-ultima-ora');
