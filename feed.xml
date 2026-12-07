@@ -1,12 +1,362 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:ns0="http://www.w3.org/2005/Atom" version="2.0">
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
   <channel>
     <title>CurioMondo</title>
     <link>https://curiomondo.it/</link>
     <description>Notizie, curiosità e approfondimenti dal mondo.</description>
     <language>it-IT</language>
-    <ns0:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
-    <ns0:link href="https://curiomondo.it/feed.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+    <atom:link href="https://curiomondo.it/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Cattolica, due pause festive per lo sportello assistenti familiari</title>
+      <link>https://curiomondo.it/notizie/cattolica-sportello-assistenti-familiari-natale-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/cattolica-sportello-assistenti-familiari-natale-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 09:11:14 +0100</pubDate>
+      <description>Prima riapertura giovedì 10 dicembre, poi nuova sospensione dal 21 dicembre al 6 gennaio. Il servizio si rivolge a famiglie e assistenti familiari.</description>
+    </item>
+    <item>
+      <title>Chuck Ragan all’Auditorium di Roma con chitarra acustica e voce</title>
+      <link>https://curiomondo.it/notizie/roma-chuck-ragan-teatro-studio-borgna-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/roma-chuck-ragan-teatro-studio-borgna-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 09:11:13 +0100</pubDate>
+      <description>Il cantautore degli Hot Water Music suona il 12 dicembre nel Teatro Studio Borgna. Il tour presenta la sua musica solista in una formazione essenziale.</description>
+    </item>
+    <item>
+      <title>Calcio femminile, il Canada batte la Giamaica e torna campione Concacaf</title>
+      <link>https://curiomondo.it/notizie/concacaf-canada-giamaica-finale-femminile-houston-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/concacaf-canada-giamaica-finale-femminile-houston-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 09:11:12 +0100</pubDate>
+      <description>A Houston finisce 3–1: segnano Pridham, Smith e Viens, poi Shaw accorcia. Le giamaicane ottengono il loro miglior piazzamento nel torneo.</description>
+    </item>
+    <item>
+      <title>Il treno Johor Bahru–Singapore è atteso a febbraio 2027</title>
+      <link>https://curiomondo.it/notizie/malaysia-singapore-rts-link-febbraio-2027-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/malaysia-singapore-rts-link-febbraio-2027-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 09:11:11 +0100</pubDate>
+      <description>I primi ministri hanno indicato la previsione del gestore al vertice di Tambun. La quota per i taxi transfrontalieri è già salita a 500 per Paese.</description>
+    </item>
+    <item>
+      <title>Toscana, 21 milioni per l’innovazione delle piccole imprese: 13,9 per digitale e IA</title>
+      <link>https://curiomondo.it/notizie/toscana-servizi-innovativi-strategici-pmi-21-milioni-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/toscana-servizi-innovativi-strategici-pmi-21-milioni-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 09:11:10 +0100</pubDate>
+      <description>La Giunta ha definito le linee del nuovo bando. I progetti valgono tra 10 e 150 mila euro; il calendario delle domande arriverà con l’avviso.</description>
+    </item>
+    <item>
+      <title>Valmorea, sabato un turno in più ad Albiolo per ritirare sacchi e calendario</title>
+      <link>https://curiomondo.it/notizie/valmorea-albiolo-sacco-giallo-calendario-2027-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/valmorea-albiolo-sacco-giallo-calendario-2027-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 09:11:09 +0100</pubDate>
+      <description>La consegna dei sacchi per gli imballaggi in plastica e del calendario 2027 sarà al centro di raccolta in via per Caversaccio, dalle 10 alle 15.</description>
+    </item>
+    <item>
+      <title>«L’ultimo Tiziano», la voce di Servillo accompagna il film sulla pittura tarda</title>
+      <link>https://curiomondo.it/notizie/ultimo-tiziano-documentario-valeria-parisi-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/ultimo-tiziano-documentario-valeria-parisi-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 09:11:08 +0100</pubDate>
+      <description>Il documentario di Valeria Parisi arriva al cinema il 15 e 16 dicembre. Dalla «Pietà» al «San Sebastiano», mette a confronto i quadri degli ultimi anni.</description>
+    </item>
+    <item>
+      <title>Rugby, al Quaggia il Tolosa Espoirs tiene il 22–17 sull’Accademia FIR</title>
+      <link>https://curiomondo.it/notizie/rugby-mogliano-accademia-fir-toulouse-espoirs-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/rugby-mogliano-accademia-fir-toulouse-espoirs-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 09:11:07 +0100</pubDate>
+      <description>L’Accademia risale da 5–22 con le mete di Wilson e Degli Antoni, ma i francesi portano a casa il test senza subire il sorpasso.</description>
+    </item>
+    <item>
+      <title>Revisione auto in un altro Paese UE, l’intesa prevede sei mesi di validità</title>
+      <link>https://curiomondo.it/notizie/ue-revisione-all-estero-certificato-temporaneo-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/ue-revisione-all-estero-certificato-temporaneo-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 09:11:06 +0100</pubDate>
+      <description>L'accordo riguarda auto e furgoni leggeri. Il certificato temporaneo e l'accesso allo storico del contachilometri dipendono ancora dall'approvazione formale.</description>
+    </item>
+    <item>
+      <title>Affitti turistici, Bolzano approva lo scambio di segnalazioni con la Guardia di finanza</title>
+      <link>https://curiomondo.it/notizie/bolzano-affitti-turistici-protocollo-scambio-segnalazioni-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/bolzano-affitti-turistici-protocollo-scambio-segnalazioni-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 09:11:05 +0100</pubDate>
+      <description>L’accordo riguarda camere e appartamenti ammobiliati per le vacanze. La Finanza conserva la scelta su accertamenti e controlli.</description>
+    </item>
+    <item>
+      <title>A14, tre cantieri in Abruzzo dopo il ponte: da Pescara Nord a Vasto Sud</title>
+      <link>https://curiomondo.it/notizie/a14-abruzzo-pescara-lanciano-vasto-tre-cantieri-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/a14-abruzzo-pescara-lanciano-vasto-tre-cantieri-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 09:11:04 +0100</pubDate>
+      <description>Autostrade prevede di installare le deviazioni nella notte fra il 9 e il 10 dicembre. Le carreggiate coinvolte cambiano da un tratto all’altro.</description>
+    </item>
+    <item>
+      <title>Stefano Graziani espone a Trieste le fotografie della «Deriva dei continenti»</title>
+      <link>https://curiomondo.it/notizie/trieste-stefano-graziani-deriva-continenti-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/trieste-stefano-graziani-deriva-continenti-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 09:11:03 +0100</pubDate>
+      <description>Dal 12 dicembre al 31 marzo, il Magazzino delle Idee accosta lavori d’archivio e nuove immagini del fotografo, tra cui una serie dedicata al negozio Mirella.</description>
+    </item>
+    <item>
+      <title>Bob a quattro, Friedrich vince a Innsbruck: nono l’equipaggio di Baumgartner</title>
+      <link>https://curiomondo.it/notizie/bob-innsbruck-friedrich-quattro-baumgartner-nono-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/bob-innsbruck-friedrich-quattro-baumgartner-nono-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 09:11:02 +0100</pubDate>
+      <description>Ventuno centesimi dividono i primi due equipaggi tedeschi. L’austriaco Treichl chiude terzo davanti al tedesco Illmann.</description>
+    </item>
+    <item>
+      <title>Una ciclabile lungo il Lake Milo completerà un anello a Yarmouth</title>
+      <link>https://curiomondo.it/notizie/canada-yarmouth-lake-milo-percorso-bici-pedoni-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/canada-yarmouth-lake-milo-percorso-bici-pedoni-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 09:11:01 +0100</pubDate>
+      <description>I tre livelli di governo partecipano al progetto in Nuova Scozia. Il nuovo percorso multiuso collegherà Maple Hill Lane e Prospect Street.</description>
+    </item>
+    <item>
+      <title>Veneto, dal 7 dicembre il bando per sostituire auto e moto inquinanti</title>
+      <link>https://curiomondo.it/notizie/veneto-auto-moto-2026-quattro-finestre-incentivi-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/veneto-auto-moto-2026-quattro-finestre-incentivi-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 09:11:00 +0100</pubDate>
+      <description>La Regione ha stanziato 8 milioni. Il contributo può arrivare a 15.450 euro, ma cambia con ISEE, residenza e caratteristiche dei veicoli.</description>
+    </item>
+    <item>
+      <title>Figino Serenza, da gennaio plastica e metalli vanno nello stesso sacco</title>
+      <link>https://curiomondo.it/notizie/figino-serenza-rifiuti-multileggero-vetro-gennaio-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/figino-serenza-rifiuti-multileggero-vetro-gennaio-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 09:10:59 +0100</pubDate>
+      <description>Arriva il multileggero, il vetro si raccoglie da solo e spariscono le zone di raccolta. Cambiano anche gli orari del centro di via Trento.</description>
+    </item>
+    <item>
+      <title>Piazza Mincio ospita il «Terzo Paradiso» ideato con gli studenti</title>
+      <link>https://curiomondo.it/notizie/roma-terzo-paradiso-coppede-piazza-mincio-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/roma-terzo-paradiso-coppede-piazza-mincio-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 09:10:58 +0100</pubDate>
+      <description>L’installazione ispirata a Michelangelo Pistoletto inaugura l’11 dicembre nell’area pedonale del quartiere Coppedè. Resta fino al 7 gennaio.</description>
+    </item>
+    <item>
+      <title>Combinata nordica, Stefan Rettenegger stacca Schmid nell’ultimo chilometro</title>
+      <link>https://curiomondo.it/notizie/combinata-nordica-rettenegger-trondheim-gundersen-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/combinata-nordica-rettenegger-trondheim-gundersen-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 09:10:57 +0100</pubDate>
+      <description>Stefan e Thomas Rettenegger partono insieme dopo il salto. Il vincitore precede Schmid di 13,2 secondi; Thomas è terzo.</description>
+    </item>
+    <item>
+      <title>Grunwald, ricostruito il volto di un cavaliere rimasto senza nome</title>
+      <link>https://curiomondo.it/notizie/polonia-grunwald-ricostruzione-volto-cavaliere-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/polonia-grunwald-ricostruzione-volto-cavaliere-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 09:10:56 +0100</pubDate>
+      <description>Il museo di Stębark ha presentato il lavoro dei ricercatori di Stettino. La ricostruzione unisce la scansione del cranio e le informazioni ottenute dal DNA.</description>
+    </item>
+    <item>
+      <title>Lazio, 720 mila euro per progetti di quartiere nei complessi ATER</title>
+      <link>https://curiomondo.it/notizie/lazio-graduatoria-ater-cortili-socializzazione-720mila-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/lazio-graduatoria-ater-cortili-socializzazione-720mila-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 09:10:55 +0100</pubDate>
+      <description>La graduatoria distingue le proposte finanziate da quelle idonee in attesa di scorrimento. Tra le prime ci sono iniziative nei cortili del Frusinate.</description>
+    </item>
+    <item>
+      <title>Scarlino e Gavorrano, pubblicata la graduatoria provvisoria delle case popolari</title>
+      <link>https://curiomondo.it/notizie/scarlino-gavorrano-alloggi-erp-graduatoria-provvisoria-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/scarlino-gavorrano-alloggi-erp-graduatoria-provvisoria-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 09:10:54 +0100</pubDate>
+      <description>A Scarlino si cerca la propria domanda con il numero di protocollo. Le opposizioni possono essere presentate entro il 4 gennaio.</description>
+    </item>
+    <item>
+      <title>Chieti, ottanta opere del Novecento entrano a Palazzo de’ Mayo</title>
+      <link>https://curiomondo.it/notizie/chieti-collezione-paglione-olivares-palazzo-mayo-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/chieti-collezione-paglione-olivares-palazzo-mayo-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 09:10:53 +0100</pubDate>
+      <description>La raccolta Paglione-Olivares avrà un allestimento permanente. L’anteprima del 10 dicembre è riservata, l’Università comunicherà l’apertura al pubblico.</description>
+    </item>
+    <item>
+      <title>Pallamano, Danti salva il 27–26 del Salerno a Cassano Magnago</title>
+      <link>https://curiomondo.it/notizie/pallamano-jomi-salerno-cassano-danti-parata-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/pallamano-jomi-salerno-cassano-danti-parata-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 09:10:52 +0100</pubDate>
+      <description>La Jomi rimonta dal 24–26 e resta prima a pari punti con Erice. Il sette metri decisivo arriva a sette secondi dalla fine.</description>
+    </item>
+    <item>
+      <title>Langley, apre il primo svincolo a diamante divergente della Columbia Britannica</title>
+      <link>https://curiomondo.it/notizie/canada-langley-svincolo-diamante-divergente-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/canada-langley-svincolo-diamante-divergente-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 09:10:51 +0100</pubDate>
+      <description>Sulla Highway 1 si circola da venerdì con una corsia per senso di marcia. Lo svincolo ne avrà tre per direzione quando sarà completo.</description>
+    </item>
+    <item>
+      <title>Piemonte, riaperto il fondo per gli investimenti delle imprese artigiane</title>
+      <link>https://curiomondo.it/notizie/piemonte-imprese-artigiane-fondo-competitivita-sportello-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/piemonte-imprese-artigiane-fondo-competitivita-sportello-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 09:10:50 +0100</pubDate>
+      <description>Lo sportello sostiene l’acquisto di attrezzature e altri progetti di sviluppo. Per l’invio serve anche la delibera di una banca o di un confidi.</description>
+    </item>
+    <item>
+      <title>Monselice, fino all’11 dicembre le domande per il contributo affitto</title>
+      <link>https://curiomondo.it/notizie/monselice-contributo-affitto-spese-condominiali-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/monselice-contributo-affitto-spese-condominiali-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 09:10:49 +0100</pubDate>
+      <description>Il bando copre canoni o spese condominiali arretrate e prevede un massimo di 2.000 euro per nucleo. Termine alle 12.30.</description>
+    </item>
+    <item>
+      <title>«Bad Day», Cameron Diaz torna alla commedia d’azione su Netflix</title>
+      <link>https://curiomondo.it/notizie/bad-day-netflix-cameron-diaz-uscita-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/bad-day-netflix-cameron-diaz-uscita-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 09:10:48 +0100</pubDate>
+      <description>L’11 dicembre esce il film di Jake Szymanski: Diaz interpreta una madre che vuole mantenere una promessa alla figlia nel giorno meno adatto per farlo.</description>
+    </item>
+    <item>
+      <title>Pavia Rally Circuit, Butti e Zanini vincono cinque speciali su sei</title>
+      <link>https://curiomondo.it/notizie/pavia-rally-circuit-butti-zanini-vittoria-castelletto-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/pavia-rally-circuit-butti-zanini-vittoria-castelletto-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 09:10:47 +0100</pubDate>
+      <description>Il podio di Castelletto premia anche Bernini-Franzi e Tettamanti-Pulici. Il terzo posto vale a questi ultimi il trofeo stagionale.</description>
+    </item>
+    <item>
+      <title>Parigi, fiocchi di luce sul municipio e giostra gratuita fino a gennaio</title>
+      <link>https://curiomondo.it/notizie/parigi-hotel-de-ville-villaggio-natale-flocchi-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/parigi-hotel-de-ville-villaggio-natale-flocchi-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 09:10:46 +0100</pubDate>
+      <description>Il villaggio davanti all'Hôtel de Ville è aperto fino al 3 gennaio. Il 24 e il 31 dicembre chiude due ore prima del consueto.</description>
+    </item>
+    <item>
+      <title>Parco degli Iblei, la Sicilia dà l’intesa a condizione di rivedere i confini</title>
+      <link>https://curiomondo.it/notizie/sicilia-parco-iblei-intesa-revisione-confini-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/sicilia-parco-iblei-intesa-revisione-confini-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 09:10:45 +0100</pubDate>
+      <description>La Giunta affida al Dipartimento Ambiente il lavoro sulle mappe, con il ministero e Ispra. L’atto non istituisce ancora il parco nazionale.</description>
+    </item>
+    <item>
+      <title>Casole d’Elsa, i sacchi della differenziata 2026 si ritirano fino a fine anno</title>
+      <link>https://curiomondo.it/notizie/casole-elsa-sacchi-differenziata-fine-distribuzione-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/casole-elsa-sacchi-differenziata-fine-distribuzione-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 09:10:44 +0100</pubDate>
+      <description>Da gennaio il Comune manterrà la consegna per le nuove utenze senza kit e per le sostituzioni. La distribuzione ordinaria 2027 avrà un calendario distinto.</description>
+    </item>
+    <item>
+      <title>«Il Grande Giaffa» torna nei luoghi delle riprese con Marco Santi</title>
+      <link>https://curiomondo.it/notizie/il-grande-giaffa-film-uscita-savigliano-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/il-grande-giaffa-film-uscita-savigliano-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 09:10:43 +0100</pubDate>
+      <description>Dal 10 dicembre in sala il primo lungometraggio del regista. L’11 a Savigliano la proiezione con il regista e l’attrice Carlotta Gamba.</description>
+    </item>
+    <item>
+      <title>Tennis, a Tirrenia lo scudetto Under 16: 28 ammessi di diritto e quattro qualificati</title>
+      <link>https://curiomondo.it/notizie/tennis-tirrenia-italiani-under16-tabellone-finale-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/tennis-tirrenia-italiani-under16-tabellone-finale-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 09:10:42 +0100</pubDate>
+      <description>Il tabellone principale maschile parte mercoledì 9 dicembre al centro federale. Accanto al singolare è previsto anche il torneo di doppio.</description>
+    </item>
+    <item>
+      <title>Brasile, più tempo ai comuni per proporre reti di illuminazione intelligenti</title>
+      <link>https://curiomondo.it/notizie/brasile-proroga-progetti-lampioni-servizi-digitali-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/brasile-proroga-progetti-lampioni-servizi-digitali-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 09:10:41 +0100</pubDate>
+      <description>Il termine slitta al 25 gennaio 2027. Il fondo federale può coprire studi e progettazione, non l'installazione immediata dei lampioni.</description>
+    </item>
+    <item>
+      <title>Liguria, 811 mila euro per interventi ambientali in cinque comuni</title>
+      <link>https://curiomondo.it/notizie/liguria-811mila-cinque-siti-contaminati-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/liguria-811mila-cinque-siti-contaminati-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 09:10:40 +0100</pubDate>
+      <description>A Sanremo va la quota maggiore per la messa in sicurezza a Valle Armea. Gli altri stanziamenti riguardano il controllo delle falde e la caratterizzazione di aree dismesse.</description>
+    </item>
+    <item>
+      <title>Caronno Pertusella, da gennaio gli abiti usati si ritirano di lunedì</title>
+      <link>https://curiomondo.it/notizie/caronno-pertusella-abiti-usati-lunedi-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/caronno-pertusella-abiti-usati-lunedi-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 09:10:39 +0100</pubDate>
+      <description>Il Comune passa dal mercoledì al lunedì per la raccolta a domicilio: primo lunedì nella zona Nord e secondo lunedì nella zona Sud.</description>
+    </item>
+    <item>
+      <title>Il Tokyo Ballet debutta al Regio con l’800ª recita all’estero</title>
+      <link>https://curiomondo.it/notizie/torino-tokyo-ballet-debutto-teatro-regio-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/torino-tokyo-ballet-debutto-teatro-regio-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 09:10:38 +0100</pubDate>
+      <description>Dal 10 al 13 dicembre a Torino sei recite con la prima italiana di «Kaguyahime», il «Regno delle ombre» da «La Bayadère» e il Sacre di Béjart.</description>
+    </item>
+    <item>
+      <title>Scherma giovanile, a Pavia si tira di spada: fioretto e sciabola a Casale</title>
+      <link>https://curiomondo.it/notizie/scherma-pavia-casale-giovanissimi-iscrizioni-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/scherma-pavia-casale-giovanissimi-iscrizioni-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 09:10:37 +0100</pubDate>
+      <description>Il 12 e 13 dicembre due sedi ospitano le prove del Gran Premio Giovanissimi. Le società possono iscrivere gli atleti fino a lunedì sera.</description>
+    </item>
+    <item>
+      <title>Guanajuato premiato per i congressi che coinvolgono fornitori locali</title>
+      <link>https://curiomondo.it/notizie/messico-guanajuato-premio-turismo-riunioni-sostenibile-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/messico-guanajuato-premio-turismo-riunioni-sostenibile-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 09:10:36 +0100</pubDate>
+      <description>Il riconoscimento Ángel del Turismo riguarda il modello avviato in tre comuni messicani. Il programma punta ad almeno 15 destinazioni entro il 2030.</description>
+    </item>
+    <item>
+      <title>Veneto, novembre piovoso ma gli invasi del Brenta restano al 53% sotto media</title>
+      <link>https://curiomondo.it/notizie/veneto-risorsa-idrica-novembre-piogge-53-brenta-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/veneto-risorsa-idrica-novembre-piogge-53-brenta-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 09:10:35 +0100</pubDate>
+      <description>I 139 millimetri di pioggia superano la media mensile. Da inizio anno resta un deficit regionale del 16% e le portate dei fiumi sono ancora basse.</description>
+    </item>
+    <item>
+      <title>Messina, 80 tirocini di inclusione: domande online entro il 20 dicembre</title>
+      <link>https://curiomondo.it/notizie/messina-tirocini-inclusione-80-voucher-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/messina-tirocini-inclusione-80-voucher-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 09:10:34 +0100</pubDate>
+      <description>Il Comune mette a disposizione percorsi di sei mesi con un’indennità di 600 euro mensili. L’avviso indica quali famiglie possono candidarsi.</description>
+    </item>
+    <item>
+      <title>Al MANN cento bronzi raccontano duemila anni di storia cinese</title>
+      <link>https://curiomondo.it/notizie/napoli-mann-bronzi-cinesi-il-fuoco-e-la-luce-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/napoli-mann-bronzi-cinesi-il-fuoco-e-la-luce-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 09:10:33 +0100</pubDate>
+      <description>Dal 9 dicembre a Napoli la mostra «Il fuoco e la luce» riunisce reperti prestati dal Museo Nazionale della Cina. È inclusa nel biglietto del MANN.</description>
+    </item>
+    <item>
+      <title>Atletica, cinque ori per Castelgandolfo-Albano nella tappa di Lanuvio</title>
+      <link>https://curiomondo.it/notizie/lanuvio-decathlon-cup-staffette-castelgandolfo-albano-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/lanuvio-decathlon-cup-staffette-castelgandolfo-albano-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 09:10:32 +0100</pubDate>
+      <description>Le staffette giovanili hanno animato il quarto turno del trofeo autunnale. Sui due chilometri assoluti hanno vinto Marco Belli e Sofia Meli.</description>
+    </item>
+    <item>
+      <title>Oaxaca, la Sierra Norte investe nei sentieri del turismo comunitario</title>
+      <link>https://curiomondo.it/notizie/messico-oaxaca-pueblos-mancomunados-turismo-comunitario-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/messico-oaxaca-pueblos-mancomunados-turismo-comunitario-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 09:10:31 +0100</pubDate>
+      <description>Fonatur sostiene i villaggi dei Pueblos Mancomunados. A Santa Martha Latuvi è stata inaugurata una strada di 12,4 chilometri.</description>
+    </item>
+    <item>
+      <title>Caro carburante agricolo, nel Lazio domande sul SIAN fino al 14 dicembre</title>
+      <link>https://curiomondo.it/notizie/lazio-carburante-agricolo-domande-sian-dicembre-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/lazio-carburante-agricolo-domande-sian-dicembre-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 09:10:30 +0100</pubDate>
+      <description>La Regione ha stanziato dieci milioni per le imprese attive nella produzione primaria. Per verificare i prelievi si usano i dati UMA.</description>
+    </item>
+    <item>
+      <title>Marcellise, domande entro il 18 dicembre per gli orti comunali del 2027</title>
+      <link>https://curiomondo.it/notizie/san-martino-buon-albergo-orti-marcellise-bando-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/san-martino-buon-albergo-orti-marcellise-bando-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 09:10:29 +0100</pubDate>
+      <description>A San Martino Buon Albergo lo stesso modulo serve per la prima assegnazione, il rinnovo o il cambio di appezzamento. Consegna al Protocollo.</description>
+    </item>
+    <item>
+      <title>Enrico Cattaneo, oltre 200 fotografie al Castello Sforzesco</title>
+      <link>https://curiomondo.it/notizie/milano-enrico-cattaneo-castello-sforzesco-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/milano-enrico-cattaneo-castello-sforzesco-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 09:10:28 +0100</pubDate>
+      <description>Dall’11 dicembre la mostra nelle Sale Viscontee ripercorre cinquant’anni di ricerca: le periferie milanesi, la documentazione d’arte e gli esperimenti sulla stampa.</description>
+    </item>
+    <item>
+      <title>Ghiotto è terzo nei 10.000 di Heerenveen, Jílek gli toglie il record del mondo</title>
+      <link>https://curiomondo.it/notizie/pattinaggio-heerenveen-jilek-record-ghiotto-bronzo-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/pattinaggio-heerenveen-jilek-record-ghiotto-bronzo-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 09:10:27 +0100</pubDate>
+      <description>Il ceco abbassa di 2,22 secondi il primato stabilito dall’azzurro a Calgary. Quello di Ghiotto è il secondo podio individuale della stagione.</description>
+    </item>
+    <item>
+      <title>Trasporto autonomo urbano, Bruxelles ha ricevuto 39 proposte</title>
+      <link>https://curiomondo.it/notizie/ue-adacities-39-proposte-navette-autonome-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/ue-adacities-39-proposte-navette-autonome-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 09:10:26 +0100</pubDate>
+      <description>I progetti europei puntano a integrare navette e servizi a guida autonoma nelle reti esistenti. A febbraio chiude il bando Horizon collegato.</description>
+    </item>
+    <item>
+      <title>Protezione civile, la Campania apre le iscrizioni online ai primi due corsi per volontari</title>
+      <link>https://curiomondo.it/notizie/campania-protezione-civile-primi-corsi-portale-07-12-2026.html</link>
+      <guid>https://curiomondo.it/notizie/campania-protezione-civile-primi-corsi-portale-07-12-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 09:10:25 +0100</pubDate>
+      <description>Dal 7 dicembre il portale accetta le candidature degli iscritti alle organizzazioni e ai gruppi comunali riconosciuti. Il primo percorso dura dodici ore.</description>
+    </item>
     <item>
       <title>Zkellies esordiscono con Minimal Techno Music, elettronica suonata con due batterie</title>
       <link>https://curiomondo.it/notizie/zkellies-minimal-techno-music-apartment-records-07-12-2026.html</link>
