@@ -1,5 +1,5 @@
 {
-  "lastVerified": "2026-12-07T02:00:00+01:00",
+  "lastVerified": "2026-12-09T01:09:33+01:00",
   "items": [
     {
       "id": "ape-sociale-domanda-30-novembre-2026",
@@ -177,7 +177,7 @@
       "slug": "carta-dedicata-a-te-attivazione-16-dicembre-2026",
       "title": "Carta Dedicata a te: termine per il primo acquisto",
       "shortTitle": "Carta Dedicata a te",
-      "summary": "I beneficiari devono effettuare almeno il primo acquisto entro il 16 dicembre 2026; in caso contrario decadono dal beneficio e perdono l’intera somma caricata.",
+      "summary": "Il primo acquisto va effettuato entro il 16 dicembre 2026 per non perdere il contributo di 500 euro relativo all’annualità 2026. La scadenza riguarda soltanto quella quota.",
       "sourceUrl": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.date-e-scadenze-per-adi-auu-e-carta-dedicata-a-te-a-dicembre-2026.html",
       "sourceName": "INPS",
       "audience": "Famiglie",
@@ -202,13 +202,13 @@
           "description": ""
         }
       ],
-      "amount": "500 euro",
+      "amount": "500 euro per l’annualità 2026",
       "dateType": "scadenza",
       "category": "Altro",
       "date": "2026-12-16T23:59:59+01:00",
       "allDay": true,
       "status": "attiva",
-      "lastVerified": "2026-12-07T02:00:00+01:00"
+      "lastVerified": "2026-12-09T01:09:33+01:00"
     },
     {
       "id": "contributi-adozioni-internazionali-31-dicembre-2026",
@@ -334,14 +334,14 @@
     {
       "id": "marchi-plus-domande-3-dicembre-2026",
       "slug": "marchi-plus-domande-3-dicembre-2026",
-      "title": "Marchi+: apertura delle domande 2026",
+      "title": "Marchi+ 2026: sportello chiuso per esaurimento dei fondi",
       "shortTitle": "Marchi+",
-      "summary": "Dal 3 dicembre le PMI possono accedere alla procedura prevista per gli incentivi dedicati alla tutela dei marchi all’estero.",
-      "sourceUrl": "https://marchipiu2026.it/come-accedere-alle-agevolazioni",
-      "sourceName": "Portale ufficiale Marchi+",
+      "summary": "Il Ministero delle Imprese e del Made in Italy ha disposto la chiusura dello sportello a partire dal 4 dicembre 2026: le risorse erano esaurite.",
+      "sourceUrl": "https://www.mimit.gov.it/it/normativa/decreti-direttoriali/decreto-direttoriale-3-dicembre-2026-bando-marchi-2026-chiusura",
+      "sourceName": "Ministero delle Imprese e del Made in Italy",
       "audience": "PMI",
       "region": "Tutta Italia",
-      "how": "Invia la domanda sulla piattaforma ufficiale Marchi+ il 3 dicembre dalle 12:00 alle 18:00 (ora italiana). Se restano fondi, lo sportello riapre nella stessa fascia nei successivi giorni lavorativi, dal lunedì al venerdì.",
+      "how": "Non è più possibile presentare una domanda per questa edizione. Il 3 dicembre lo sportello aveva aperto dalle 12:00 alle 18:00; dal 4 dicembre è chiuso.",
       "requirements": [
         "Micro, piccola o media impresa",
         "Requisiti previsti dal bando 2026",
@@ -361,7 +361,7 @@
       "date": "2026-12-03T12:00:00+01:00",
       "allDay": false,
       "status": "chiusa",
-      "lastVerified": "2026-12-07T02:00:00+01:00"
+      "lastVerified": "2026-12-09T01:09:33+01:00"
     },
     {
       "id": "on-oltre-nuove-imprese-tasso-zero-chiusura-1-dicembre-2026",
@@ -760,6 +760,38 @@
       "allDay": false,
       "status": "attiva",
       "lastVerified": "2026-12-06T02:00:00+01:00"
+    },
+    {
+      "id": "vigevano-concorso-assistenti-9-dicembre-2026",
+      "slug": "vigevano-concorso-assistenti-9-dicembre-2026",
+      "title": "Vigevano: ultimo giorno per il concorso da tre assistenti amministrativi",
+      "shortTitle": "Concorso Comune di Vigevano",
+      "summary": "Le domande per tre posti a tempo pieno e indeterminato al Comune di Vigevano chiudono il 9 dicembre 2026 alle 23:59. Un posto è riservato ai volontari delle Forze armate aventi diritto.",
+      "sourceUrl": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=b8215af75261428fb1923c74eb88302b",
+      "sourceName": "inPA · Comune di Vigevano",
+      "audience": "Candidati al concorso",
+      "region": "Lombardia",
+      "how": "Presenta la domanda sul portale inPA. Dalla scheda ufficiale accedi anche al servizio PagoPA del Comune per il contributo di partecipazione di 10 euro. Il codice del concorso è ISTRAMM2026.",
+      "requirements": [
+        "Diploma di scuola secondaria di secondo grado",
+        "Requisiti generali e specifici indicati nel bando",
+        "Contributo di partecipazione di 10 euro"
+      ],
+      "articles": [
+        {
+          "url": "/notizie/vigevano-concorso-tre-assistenti-amministrativi-08-12-2026.html",
+          "image": "/assets/images/editorial-auto/vigevano-concorso-tre-assistenti-amministrativi-08-12-2026-v1811-480.webp",
+          "title": "Vigevano, concorso per tre assistenti amministrativi: posti a tempo indeterminato",
+          "description": ""
+        }
+      ],
+      "amount": null,
+      "dateType": "scadenza",
+      "category": "Concorsi",
+      "date": "2026-12-09T23:59:00+01:00",
+      "allDay": false,
+      "status": "attiva",
+      "lastVerified": "2026-12-09T01:09:33+01:00"
     }
   ]
 }
