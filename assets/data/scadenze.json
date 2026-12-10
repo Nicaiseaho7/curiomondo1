@@ -1,5 +1,5 @@
 {
-  "lastVerified": "2026-12-09T01:09:33+01:00",
+  "lastVerified": "2026-12-10T01:05:21+01:00",
   "items": [
     {
       "id": "ape-sociale-domanda-30-novembre-2026",
@@ -42,18 +42,18 @@
     {
       "id": "bonus-colonnine-domestiche-31-gennaio-2027",
       "slug": "bonus-colonnine-domestiche-31-gennaio-2027",
-      "title": "Bonus colonnine domestiche: sportello chiuso",
+      "title": "Bonus colonnine domestiche: domande dall’11 dicembre al 31 gennaio",
       "shortTitle": "Bonus colonnine domestiche",
-      "summary": "Invitalia ha chiuso lo sportello in anticipo alle 12:00 del 27 ottobre 2026. Le domande non sono più accettate.",
-      "sourceUrl": "https://www.invitalia.it/incentivi-e-strumenti/bonus-colonnine-domestiche",
-      "sourceName": "Invitalia",
+      "summary": "Il MIMIT ha disposto la riapertura dello sportello dopo la chiusura anticipata di ottobre: domande dall’11 dicembre 2026 alle 10:00 al 31 gennaio 2027 alle 12:00, per installazioni completate dal 26 giugno al 31 dicembre 2026.",
+      "sourceUrl": "https://www.mimit.gov.it/it/normativa/decreti-direttoriali/decreto-direttoriale-7-dicembre-2026-bonus-colonnine-domestiche-riapertura-termini-2026",
+      "sourceName": "Ministero delle Imprese e del Made in Italy",
       "audience": "Cittadini e condomìni",
       "region": "Tutta Italia",
-      "how": "Lo sportello è chiuso. Non è più possibile inviare la domanda.",
+      "how": "Domanda esclusivamente online sulla piattaforma Invitalia con SPID, CIE o CNS. Lo sportello non accetta nuove domande prima delle 10:00 dell’11 dicembre; termine alle 12:00 del 31 gennaio 2027.",
       "requirements": [
         "Persona fisica residente in Italia o condominio",
-        "Installazione effettuata nel periodo ammesso",
-        "Spese documentate e conformi alla misura"
+        "Installazione completata dal 26 giugno al 31 dicembre 2026",
+        "Spese documentate e conformi ai requisiti della misura"
       ],
       "articles": [
         {
@@ -66,10 +66,10 @@
       "amount": "80% delle spese, fino a 1.500 euro per persona e 8.000 euro per condominio",
       "dateType": "scadenza",
       "category": "Bonus",
-      "date": "2026-10-27T12:00:00+01:00",
+      "date": "2027-01-31T12:00:00+01:00",
       "allDay": false,
-      "status": "chiusa",
-      "lastVerified": "2026-12-02T02:23:43+01:00"
+      "status": "attiva",
+      "lastVerified": "2026-12-10T01:05:21+01:00"
     },
     {
       "id": "bonus-mamme-domanda-31-dicembre-2026",
@@ -792,6 +792,96 @@
       "allDay": false,
       "status": "attiva",
       "lastVerified": "2026-12-09T01:09:33+01:00"
+    },
+    {
+      "id": "lombardia-buono-scuola-10-dicembre-2026",
+      "slug": "lombardia-buono-scuola-10-dicembre-2026",
+      "title": "Lombardia, Buono Scuola 2026/27: domande entro il 10 dicembre alle 12",
+      "shortTitle": "Buono Scuola Lombardia",
+      "summary": "Il contributo Dote Scuola per le rette di frequenza dell’anno scolastico 2026/27 si richiede entro le 12:00 del 10 dicembre 2026. È destinato agli studenti residenti in Lombardia, con ISEE non superiore a 40.000 euro.",
+      "sourceUrl": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/dettaglio/istruzione-formazione-lavoro/dote-scuola/dote-scuola-componente-buono-scuola-anno-scolastico-2026-2027-RLW12025050894",
+      "sourceName": "Regione Lombardia · Bandi e Servizi",
+      "audience": "Famiglie",
+      "region": "Lombardia",
+      "how": "Invia la domanda online sul portale Bandi e Servizi con SPID, CIE o CNS/CRS. La procedura è in autocertificazione e il bando ufficiale indica le condizioni complete.",
+      "requirements": [
+        "Residenza dello studente in Lombardia e ISEE in corso di validità non superiore a 40.000 euro",
+        "Scuola statale o paritaria del primo o secondo ciclo che prevede una retta di frequenza",
+        "Scuola in Lombardia o in una regione confinante, con rientro quotidiano alla residenza"
+      ],
+      "articles": [
+        {
+          "url": "/notizie/lombardia-buono-scuola-2026-2027-domande-10-dicembre.html",
+          "image": "/assets/images/editorial-auto/lombardia-buono-scuola-2026-2027-domande-10-dicembre-v1360-800.webp",
+          "title": "Buono Scuola Lombardia, domande aperte: ISEE fino a 40.000 euro",
+          "description": ""
+        }
+      ],
+      "amount": null,
+      "dateType": "scadenza",
+      "category": "Formazione",
+      "date": "2026-12-10T12:00:00+01:00",
+      "allDay": false,
+      "status": "attiva",
+      "lastVerified": "2026-12-10T01:05:21+01:00"
+    },
+    {
+      "id": "lombardia-nidi-gratis-plus-17-dicembre-2026",
+      "slug": "lombardia-nidi-gratis-plus-17-dicembre-2026",
+      "title": "Nidi Gratis Plus Lombardia: domande dal 14 al 17 dicembre",
+      "shortTitle": "Nidi Gratis Plus Lombardia",
+      "summary": "La finestra per le famiglie riapre il 14 dicembre 2026 alle 08:00 e termina il 17 dicembre alle 17:00, nei limiti delle risorse disponibili. Il decreto del 3 dicembre sostituisce le date iniziali del 10–15 dicembre.",
+      "sourceUrl": "https://www.concorsi.regione.lombardia.it/servizi/servizio/bandi/dettaglio/politiche-sociali/famiglia/nidi-gratis-plus-2026-27-adesione-famiglie-RLD12026053903",
+      "sourceName": "Regione Lombardia · Bando famiglie, decreto 16935 del 3 dicembre 2026",
+      "audience": "Famiglie",
+      "region": "Lombardia",
+      "how": "Dalle 08:00 del 14 dicembre uno dei genitori, anche adottivo o affidatario, presenta domanda sul portale Bandi e Servizi con SPID, CIE o CRS/CNS. La finestra chiude alle 17:00 del 17 dicembre, salvo esaurimento delle risorse.",
+      "requirements": [
+        "Figlio iscritto a un nido o micronido ammesso",
+        "ISEE previsto dal Comune, valido e non superiore a 25.000 euro",
+        "Retta superiore al rimborso INPS applicabile",
+        "Almeno un genitore occupato oppure disoccupato con DID e Patto di servizio personalizzato"
+      ],
+      "articles": [
+        {
+          "url": "/notizie/lombardia-nidi-gratis-plus-finestra-posticipata-06-12-2026.html",
+          "image": "/assets/images/editorial-auto/lombardia-nidi-gratis-plus-finestra-posticipata-06-12-2026-v1761-800.webp",
+          "title": "Lombardia, Nidi Gratis Plus: domande rinviate al 14 dicembre",
+          "description": ""
+        }
+      ],
+      "amount": "Quota di retta oltre il rimborso INPS, entro i limiti previsti dal bando",
+      "dateType": "scadenza",
+      "category": "Famiglia",
+      "date": "2026-12-17T17:00:00+01:00",
+      "allDay": false,
+      "status": "attiva",
+      "lastVerified": "2026-12-10T01:05:21+01:00"
+    },
+    {
+      "id": "lombardia-nuova-impresa-29-gennaio-2027",
+      "slug": "lombardia-nuova-impresa-29-gennaio-2027",
+      "title": "Nuova Impresa Lombardia: domande entro il 29 gennaio",
+      "shortTitle": "Nuova Impresa Lombardia",
+      "summary": "La misura lombarda sostiene i costi per l’avvio di nuove imprese o attività con partita IVA. Domande entro le 12:00 del 29 gennaio 2027, salvo esaurimento anticipato delle risorse.",
+      "sourceUrl": "https://www.bandi.regione.lombardia.it/servizi/servizio/catalogo/dettaglio/attivita-produttive-imprese/start-up-impresa/nuova-impresa-2026-UC2025051184",
+      "sourceName": "Regione Lombardia · Unioncamere Lombardia",
+      "audience": "Imprese e lavoratori autonomi",
+      "region": "Lombardia",
+      "how": "Presenta domanda sullo sportello ReStart di InfoCamere, accessibile con SPID, CIE o CNS, e allega la rendicontazione prevista. È richiesta la firma digitale del titolare o legale rappresentante.",
+      "requirements": [
+        "Nuova micro, piccola o media impresa con sede legale e operativa in Lombardia, oppure autonomo o professionista ammesso con domicilio fiscale in Lombardia",
+        "Investimento ammissibile di almeno 3.000 euro",
+        "Condizioni, date di avvio e codici ATECO ammessi previsti dal bando"
+      ],
+      "articles": [],
+      "amount": "Fino al 50% delle spese ammissibili, massimo 10.000 euro",
+      "dateType": "scadenza",
+      "category": "Imprese",
+      "date": "2027-01-29T12:00:00+01:00",
+      "allDay": false,
+      "status": "attiva",
+      "lastVerified": "2026-12-10T01:05:21+01:00"
     }
   ]
 }

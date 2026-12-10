@@ -1267,14 +1267,14 @@
       "endDate": "2026-12-18",
       "startsAt": "2026-12-18T00:00:00+01:00",
       "endsAt": "2026-12-18T23:59:00+01:00",
-      "scheduleText": "24 ore, dalle 00:00 alle 24:00; blocco prestazioni di lavoro straordinario dal 15 al 19 dicembre 2026",
+      "scheduleText": "24 ore, dalle 00:00 alle 24:00; astensione dagli straordinari dal 15 al 19 dicembre per le attività soggette alla legge 146/1990.",
       "sector": "altri",
       "sectorLabel": "Trasporto merci",
       "territory": "Tutta Italia",
-      "services": "Personale dipendente imprese autotrasporto merci",
+      "services": "Personale delle imprese di autotrasporto merci addetto alle attività soggette alla legge 146/1990 sui servizi pubblici essenziali",
       "organizations": "USB Lavoro Privato",
       "status": "proclamato",
-      "guarantees": "Non comunicato",
+      "guarantees": "Restano garantiti i servizi minimi e le prestazioni indispensabili previsti dagli accordi e dalle regole di settore.",
       "national": true,
       "regions": [
         "abruzzo",
@@ -1298,10 +1298,10 @@
         "valle-d-aosta",
         "veneto"
       ],
-      "verifiedAt": "2026-11-30T00:15:00+01:00",
+      "verifiedAt": "2026-12-10T01:05:21+01:00",
       "source": {
-        "label": "Calendario ufficiale MIT",
-        "url": "https://scioperi.mit.gov.it/mit2/public/scioperi"
+        "label": "USB · Avviso nazionale trasporto merci e logistica",
+        "url": "https://www.usb.it/leggi-notizia/trasporto-merci-e-logistica-dal-2-al-31-dicembre-al-via-la-mobilitazione-nazionale-di-usb-autisti-riuniti-online-il-vademecum-e-i-moduli-scaricabili-per-agire-in-totale-tutela-legale-e-sindacale-1207.html"
       },
       "article": null
     },
@@ -2638,6 +2638,51 @@
       "source": {
         "label": "Commissione di garanzia sugli scioperi",
         "url": "https://www.cgsse.it/calendario-scioperi/dettaglio-sciopero/382350"
+      },
+      "article": null
+    },
+    {
+      "id": "conapo-2026-12-19-vigili-del-fuoco-nazionale",
+      "title": "Sciopero nazionale dei Vigili del fuoco",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "startsAt": "2026-12-19T00:00:00+01:00",
+      "endsAt": "2026-12-19T23:59:00+01:00",
+      "scheduleText": "Personale operativo turnista: 10:00–14:00; restante personale: intera giornata lavorativa.",
+      "sector": "altri",
+      "sectorLabel": "Vigili del fuoco",
+      "territory": "Tutta Italia",
+      "services": "Personale del Corpo nazionale dei Vigili del fuoco",
+      "organizations": "CONAPO / FNS CISL / CONFSAL VVF",
+      "status": "proclamato",
+      "guarantees": "È garantito il soccorso tecnico urgente.",
+      "national": true,
+      "regions": [
+        "abruzzo",
+        "basilicata",
+        "calabria",
+        "campania",
+        "emilia-romagna",
+        "friuli-venezia-giulia",
+        "lazio",
+        "liguria",
+        "lombardia",
+        "marche",
+        "molise",
+        "piemonte",
+        "puglia",
+        "sardegna",
+        "sicilia",
+        "toscana",
+        "trentino-alto-adige",
+        "umbria",
+        "valle-d-aosta",
+        "veneto"
+      ],
+      "verifiedAt": "2026-12-10T01:05:21+01:00",
+      "source": {
+        "label": "CONAPO · Proclamazione nazionale",
+        "url": "https://www.conapo.it/proclamazione-dello-sciopero-nazionale-dei-vigili-del-fuoco-dalle-10-00-alle-14-00-del-19-dicembre-2026"
       },
       "article": null
     }
