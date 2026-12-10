@@ -1,7 +1,7 @@
 (() => {
   'use strict';
 
-  const DATA_URL = '/assets/data/scioperi.json?v=20261207a';
+  const DATA_URL = '/assets/data/scioperi.json';
   const page = document.documentElement.dataset.page || 'current';
   const state = { data: null, current: [], filtered: [], openRegions: new Set(), resettingForLink: false };
   const $ = (selector, root = document) => root.querySelector(selector);
@@ -358,13 +358,19 @@
 
   async function init() {
     try {
-      const response = await fetch(DATA_URL, {headers:{'Accept':'application/json'}});
+      const response = await fetch(DATA_URL, {cache:'no-store', headers:{'Accept':'application/json'}});
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       state.data = await response.json();
       if (!Array.isArray(state.data.regions) || !Array.isArray(state.data.events)) throw new Error('Formato dati non valido');
       if (page === 'archive') { renderArchive(); return; }
       const verified = $('#lastVerified');
-      if (verified) verified.textContent = state.data.meta?.verificationLabel || verifiedDate(state.data.meta?.lastVerified);
+      if (verified) {
+        const timestamps = [state.data.meta?.lastVerified, ...state.data.events.map(event => event.verifiedAt)];
+        const latest = timestamps.map(value => Date.parse(value)).filter(Number.isFinite)
+          .reduce((max, value) => Math.max(max, value), -Infinity);
+        verified.textContent = Number.isFinite(latest) ? verifiedDate(latest) :
+          (state.data.meta?.verificationLabel || 'Non comunicato');
+      }
       state.current = sorted(state.data.events.filter(event => !isFinished(event)));
       state.filtered = [...state.current];
       renderSpotlight();
