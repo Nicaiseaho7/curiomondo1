@@ -48,6 +48,8 @@
 
   let timer = 0;
   let generation = 0;
+  let minimumVersion = 0;
+  let stampCheck = null;
   const el = (tag, className, text) => {
     const node = document.createElement(tag);
     if (className) node.className = className;
@@ -269,11 +271,12 @@
     const current = ++generation;
     clearTimeout(timer);
     const [response, configResponse] = await Promise.all([
-      fetch('/assets/data/home-feed-v210.json', { credentials: 'same-origin' }),
+      fetch('/assets/data/home-feed-v210.json', { credentials: 'same-origin', cache: 'no-store' }),
       fetch('/assets/data/homepage-config-v504.json', { credentials: 'same-origin' })
     ]);
     if (!response.ok || !configResponse.ok) throw new Error('Feed homepage non disponibile');
     const [payload, editorialConfig] = await Promise.all([response.json(), configResponse.json()]);
+    if (Number(payload.version || 0) < minimumVersion) return;
     const overrides = editorialConfig && editorialConfig.articles || {};
     const items = (Array.isArray(payload.items) ? payload.items : []).map((entry) => ({ imageHeight: payload.defaultImageHeight || 533, ...entry, ...(overrides[entry.url] || {}) }));
     if (current !== generation) return;
@@ -340,9 +343,9 @@
   const start = () => {
     if (zone.dataset.started) return;
     zone.dataset.started = '1';
-    refresh();
+    return refresh();
   };
-  const syncIfStale = async () => {
+  const checkStamp = async () => {
     try {
       const response = await fetch('/assets/data/home-feed-stamp.json', { cache: 'no-store', credentials: 'same-origin' });
       if (!response.ok) return;
@@ -350,14 +353,20 @@
       const bare = (value) => String(value || '').split('?')[0].split('#')[0].replace(/\.html$/, '').replace(/\/$/, '');
       const wanted = bare(stamp && stamp.newest);
       if (!wanted.startsWith('/notizie/')) return;
-      const links = document.querySelectorAll('a[href]');
+      minimumVersion = Math.max(minimumVersion, Number(stamp.version) || 0);
+      const links = zone.querySelectorAll('a[href]');
       for (const link of links) {
         if (bare(link.getAttribute('href')) === wanted) return;
       }
-      start();
+      await (zone.dataset.started ? refresh() : start());
     } catch (error) {
       console.error('CurioMondo homepage sync:', error);
     }
+  };
+  const syncIfStale = () => {
+    if (document.visibilityState === 'hidden') return;
+    if (!stampCheck) stampCheck = checkStamp().finally(() => { stampCheck = null; });
+    return stampCheck;
   };
   const scheduleSync = () => {
     const run = () => { syncIfStale(); };
@@ -367,7 +376,11 @@
   // La home pubblicata resta com'è. Si controlla solo un file piccolo:
   // il feed intero si scarica soltanto se manca la notizia più recente.
   if (preferStatic) scheduleSync();
-  else {
+  // Una scheda già aperta o ripristinata non riesegue gli script iniziali.
+  window.addEventListener('pageshow', event => { if (event.persisted) syncIfStale(); });
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) syncIfStale(); });
+  window.setInterval(syncIfStale, 60000);
+  if (!preferStatic) {
     window.addEventListener('pointerdown', start, { once: true, passive: true });
     window.addEventListener('keydown', start, { once: true });
     window.addEventListener('scroll', start, { once: true, passive: true });
