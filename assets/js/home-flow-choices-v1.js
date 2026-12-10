@@ -49,12 +49,15 @@
     const today=stamp.format(now);
     const day=e=>stamp.format(A.firstPublished(e));
     const category=e=>A.categoryFor(e)?.id||'';
-    // In primo piano: fra le notizie uscite nell'ultima ora, la più utile a chi vive in Italia.
-    // L'orario decide solo a parità di interesse. preferred resta ignorato di proposito.
+    // Prima l'ultima finestra di tre ore. Se non ci sono nuove uscite,
+    // resta l'ultima edizione: la mezzanotte non riapre tutto l'archivio.
     void preferred;
-    const fresh=ordered.filter(e=>(now-A.firstPublished(e))<=60*60*1000);
-    const poolToday=ordered.filter(e=>day(e)===today);
-    const pool=(fresh.length?fresh:poolToday.length?poolToday:ordered);
+    const windowMs=A.CONFIG.promotionHours*3600000;
+    const latest=ordered[0];
+    const latestDay=latest?day(latest):today;
+    const editionPool=ordered.filter(e=>day(e)===latestDay);
+    const fresh=editionPool.filter(e=>now-A.firstPublished(e)<windowMs);
+    const pool=fresh.length?fresh:editionPool.filter(e=>A.firstPublished(latest)-A.firstPublished(e)<windowMs);
     const illustrated=pool.filter(e=>e.image);
     const candidates=illustrated.length?illustrated:pool;
     const lead=candidates.reduce((best,e)=>{
@@ -81,23 +84,26 @@
       const nationalSport=c==='sport'&&/\b(serie a|champions|juventus|inter|milan|napoli|nazionale|mondiali|ferrari|sinner|motogp)\b/i.test(t)?14:0;
       const limited=/\b(nhl.*(richiama|rockford|assegn)|variazione da [\d.]+ euro|riqualificare la strada)\b/i.test(t)?19:0;
       const action=/\b(ritir\w* dal mercato|richiamo alimentare|taglio dei tassi|bollette|scadenza|fasce garantite)\b/i.test(t)?13:0;
-      return {e,score:priority*2+impact+country+nationalSport+action-limited+(e.updated===true?4:0)+Math.max(0,13-i/10)};
-    }).sort((a,b)=>b.score-a.score);
+      return {e,recent:A.firstPublished(groups.get(edition)[0])-A.firstPublished(e)<windowMs,score:priority*2+impact+country+nationalSport+action-limited+(e.updated===true?4:0)+Math.max(0,13-i/10)};
+    }).sort((a,b)=>Number(b.recent)-Number(a.recent)||b.score-a.score);
     const selection=[], seen=new Set(lead?[heroKey]:[]), categories=new Set();
     const add=e=>{const k=key(A,e);if(seen.has(k))return;seen.add(k);selection.push(e)};
-    for(const {e} of ranked){const c=category(e);if(!c||categories.has(c))continue;add(e);categories.add(c);if(selection.length===5)break;}
-    for(const {e} of ranked){if(selection.length===5)break;add(e);}
+    for(const recent of [true,false]){
+      const group=ranked.filter(item=>item.recent===recent);
+      for(const {e} of group){if(selection.length===5)break;const c=category(e);if(!c||categories.has(c))continue;add(e);categories.add(c);}
+      for(const {e} of group){if(selection.length===5)break;add(e);}
+    }
     const wire=[];
     for(const e of ordered){const k=key(A,e);if(seen.has(k))continue;seen.add(k);wire.push(e);if(wire.length===10)break;}
     const sections=A.CONFIG.categories.map(category=>{
       const stories=[];
       const pool=ordered.filter(e=>A.categoryFor(e)?.id===category.id&&!seen.has(key(A,e)));
-      const lead=pool.find(e=>e.image)||pool[0];
+      const lead=pool.find(e=>e.image&&day(e)===day(pool[0]))||pool[0];
       if(lead){stories.push(lead);seen.add(key(A,lead));}
       for(const e of pool){if(seen.has(key(A,e)))continue;seen.add(key(A,e));stories.push(e);if(stories.length===6)break;}
       return {category,stories};
     });
-    return {lead,selection,edition,today,wire,sections,remaining:ordered.filter(e=>!seen.has(key(A,e)))};
+    return {lead,newest:latest,selection,edition,today,wire,sections,remaining:ordered.filter(e=>!seen.has(key(A,e)))};
   }
   const dateLabel=day=>new Intl.DateTimeFormat('it-IT',{day:'numeric',month:'long',timeZone:'Europe/Rome'}).format(new Date(day+'T12:00:00Z'));
   function mountCarousel(block){

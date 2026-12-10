@@ -47,8 +47,12 @@
   });
 
   let timer = 0;
-  let generation = 0;
-  let minimumVersion = 0;
+  const initialVersion = preferStatic ? Number(zone.dataset.feedVersion) || 0 : 0;
+  let renderedVersion = initialVersion;
+  let expiresAt = preferStatic ? Number(zone.dataset.expiresAt) || 0 : 0;
+  let minimumVersion = initialVersion;
+  let cachedEdition = null;
+  let rendering = null;
   let stampCheck = null;
   const el = (tag, className, text) => {
     const node = document.createElement(tag);
@@ -268,18 +272,22 @@
     zone.dataset.uniqueCardCount = String(new Set(keys).size);
   }
   async function render() {
-    const current = ++generation;
-    clearTimeout(timer);
-    const [response, configResponse] = await Promise.all([
-      fetch('/assets/data/home-feed-v210.json', { credentials: 'same-origin', cache: 'no-store' }),
-      fetch('/assets/data/homepage-config-v504.json', { credentials: 'same-origin' })
-    ]);
-    if (!response.ok || !configResponse.ok) throw new Error('Feed homepage non disponibile');
-    const [payload, editorialConfig] = await Promise.all([response.json(), configResponse.json()]);
-    if (Number(payload.version || 0) < minimumVersion) return;
-    const overrides = editorialConfig && editorialConfig.articles || {};
-    const items = (Array.isArray(payload.items) ? payload.items : []).map((entry) => ({ imageHeight: payload.defaultImageHeight || 533, ...entry, ...(overrides[entry.url] || {}) }));
-    if (current !== generation) return;
+    if (!cachedEdition || cachedEdition.version < minimumVersion) {
+      const [response, configResponse] = await Promise.all([
+        fetch('/assets/data/home-feed-v210.json', { credentials: 'same-origin', cache: 'no-store' }),
+        fetch('/assets/data/homepage-config-v504.json', { credentials: 'same-origin', cache: 'no-store' })
+      ]);
+      if (!response.ok || !configResponse.ok) throw new Error('Feed homepage non disponibile');
+      const [payload, editorialConfig] = await Promise.all([response.json(), configResponse.json()]);
+      const version = Number(payload.version);
+      if (!Number.isSafeInteger(version) || version < minimumVersion) return;
+      if (!Array.isArray(payload.items) || !payload.items.length) throw new Error('Feed homepage vuoto');
+      const overrides = editorialConfig?.articles || {};
+      const items = payload.items.map((entry) => ({imageHeight:payload.defaultImageHeight || 533,...entry,...(overrides[entry.url] || {})}));
+      cachedEdition = {version, items};
+    }
+    const {version, items} = cachedEdition;
+    if (version < minimumVersion || document.visibilityState === 'hidden') return;
     const fragment = document.createDocumentFragment();
     const previousWire = document.getElementById('cm-ultima-ora');
     const wireWasOpen = !!previousWire?.querySelector('details[open]');
@@ -328,17 +336,31 @@
     hideLegacy();
     updateRest({rest:edition.remaining});
     verifyUnique();
-    const expiry = A.nextExpiry({now,featured:edition.lead});
-    if (expiry) timer = window.setTimeout(refresh, Math.max(50, expiry.getTime() - Date.now() + 25));
+    renderedVersion = version;
+    zone.dataset.feedVersion = String(version);
+    zone.dataset.state = 'ready';
+    delete zone.dataset.error;
+    const expiry = A.nextExpiry({now, featuredItems:[edition.lead,edition.newest]});
+    expiresAt = expiry?.getTime() || 0;
+    zone.dataset.expiresAt = String(expiresAt);
+    scheduleExpiry();
   }
-  const refresh = () => render().catch((error) => {
-    zone.dataset.state = 'feed-error';
-    zone.dataset.error = String(error && error.message || error).slice(0, 180);
-    console.error('CurioMondo homepage v504:', error);
-  });
+  const refresh = () => {
+    if (document.visibilityState === 'hidden') return;
+    if (!rendering) rendering = render().catch((error) => {
+      zone.dataset.state = 'feed-error';
+      zone.dataset.error = String(error && error.message || error).slice(0, 180);
+      console.error('CurioMondo homepage v504:', error);
+    }).finally(() => { rendering = null; });
+    return rendering;
+  };
+  const scheduleExpiry = () => {
+    clearTimeout(timer);
+    if (expiresAt > Date.now()) timer = window.setTimeout(syncIfStale, Math.max(50, expiresAt-Date.now()+25));
+  };
   mobileLayout.addEventListener?.('change', () => {
     placeZone();
-    if (zone.dataset.started) refresh();
+    syncIfStale();
   });
   const start = () => {
     if (zone.dataset.started) return;
@@ -350,15 +372,10 @@
       const response = await fetch('/assets/data/home-feed-stamp.json', { cache: 'no-store', credentials: 'same-origin' });
       if (!response.ok) return;
       const stamp = await response.json();
-      const bare = (value) => String(value || '').split('?')[0].split('#')[0].replace(/\.html$/, '').replace(/\/$/, '');
-      const wanted = bare(stamp && stamp.newest);
-      if (!wanted.startsWith('/notizie/')) return;
-      minimumVersion = Math.max(minimumVersion, Number(stamp.version) || 0);
-      const links = zone.querySelectorAll('a[href]');
-      for (const link of links) {
-        if (bare(link.getAttribute('href')) === wanted) return;
-      }
-      await (zone.dataset.started ? refresh() : start());
+      const version = Number(stamp?.version);
+      if (!Number.isSafeInteger(version) || version < 1) return;
+      minimumVersion = Math.max(minimumVersion, version);
+      if (minimumVersion > renderedVersion || (expiresAt && Date.now() >= expiresAt)) await refresh();
     } catch (error) {
       console.error('CurioMondo homepage sync:', error);
     }
@@ -373,9 +390,9 @@
     if (window.requestIdleCallback) window.requestIdleCallback(run, { timeout: 2500 });
     else window.setTimeout(run, 1500);
   };
-  // La home pubblicata resta com'è. Si controlla solo un file piccolo:
-  // il feed intero si scarica soltanto se manca la notizia più recente.
-  if (preferStatic) scheduleSync();
+  // Controlla la versione realmente mostrata, anche se il primo URL non cambia.
+  // Il feed completo viene riusato quando scade solo la finestra editoriale.
+  if (preferStatic) { scheduleExpiry(); scheduleSync(); }
   // Una scheda già aperta o ripristinata non riesegue gli script iniziali.
   window.addEventListener('pageshow', event => { if (event.persisted) syncIfStale(); });
   document.addEventListener('visibilitychange', () => { if (!document.hidden) syncIfStale(); });

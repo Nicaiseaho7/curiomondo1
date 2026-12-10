@@ -237,9 +237,11 @@ const ranked = items.filter((entry) => {
   const right = api.firstPublished(a);
   return (left ? left.getTime() : 0) - (right ? right.getTime() : 0);
 });
-// In primo piano lo sceglie home-flow-choices: fra le notizie dell'ultima ora,
+// In primo piano lo sceglie home-flow-choices: fra le notizie delle ultime tre ore,
 // quella più utile a chi vive in Italia.
-const initialEdition = choices.compose(api, ranked, new Date());
+const renderedAt = new Date();
+const initialEdition = choices.compose(api, ranked, renderedAt);
+const expiresAt = api.nextExpiry({now:renderedAt,featuredItems:[initialEdition.lead,ranked[0]]});
 const withHomeThumbnail = (entry) => {
   if (!entry?.srcset) return entry;
   const parts = String(entry.srcset).split(',').map((part) => part.trim()).filter(Boolean);
@@ -263,12 +265,12 @@ const withHomeThumbnail = (entry) => {
 };
 const edition = {...initialEdition, lead: withHomeThumbnail(initialEdition.lead)};
 const sectionsHtml = edition.sections.map(section).join('');
-const curiosita = curiositaRail();
+const homePath = path.join(root, 'index.html');
+let home = fs.readFileSync(homePath, 'utf8');
+const curiosita = curiositaRail() || home.match(/<section class="cm-topic-section cm-curiosita-rail\b[\s\S]*?<\/section>/)?.[0] || '';
 const orderedSections = sectionsHtml.includes('id="categoria-politica"')
   ? sectionsHtml.replace(/(<section class="cm-topic-section" data-category="politica"[\s\S]*?<\/section>)/, '$1' + curiosita)
   : sectionsHtml + curiosita;
-const homePath = path.join(root, 'index.html');
-let home = fs.readFileSync(homePath, 'utf8');
 const services = home.match(/<template id="cm-flow-services">([\s\S]*?)<\/template>/)?.[1] || '';
 // I banner già configurati dal sito restano invariati dopo il rendering.
 const ad = '<aside class="cm-safe-ad"[^>]*>[\\s\\S]*?<\\/aside>';
@@ -278,7 +280,7 @@ const withExistingAds = ['politica', 'tecnologia', 'ambiente'].reduce((markup, k
   const existing = home.match(new RegExp(after.source + '(' + ad + ')'))?.[1] || '';
   return existing ? markup.replace(after, (sectionHtml) => sectionHtml + existing) : markup;
 }, orderedSections);
-const html = `<div class="cm-home-editorial" id="cm-home-editorial-v504" data-static="ready"><div class="cm-flow-opening"><h2 class="cm-flow-opening-title">In primo piano</h2>${carousel(edition)}${ultimaOra(edition.wire)}</div><!-- cm-flow-ad-opening -->${openingAd}${services}${withExistingAds}</div>`;
+const html = `<div class="cm-home-editorial" id="cm-home-editorial-v504" data-static="ready" data-feed-version="${esc(feed.version)}" data-expires-at="${expiresAt?.getTime() || 0}"><div class="cm-flow-opening"><h2 class="cm-flow-opening-title">In primo piano</h2>${carousel(edition)}${ultimaOra(edition.wire)}</div><!-- cm-flow-ad-opening -->${openingAd}${services}${withExistingAds}</div>`;
 const block = `<!-- cm-home-editorial:start -->${html}<!-- cm-home-editorial:end -->`;
 if (home.includes('<!-- cm-home-editorial:start -->')) {
   home = home.replace(/<!-- cm-home-editorial:start -->[\s\S]*?<!-- cm-home-editorial:end -->/, block);
