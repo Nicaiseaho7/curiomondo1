@@ -1,5 +1,5 @@
 {
-  "lastVerified": "2026-12-10T01:05:21+01:00",
+  "lastVerified": "2026-12-11T01:06:09+01:00",
   "items": [
     {
       "id": "ape-sociale-domanda-30-novembre-2026",
@@ -882,6 +882,94 @@
       "allDay": false,
       "status": "attiva",
       "lastVerified": "2026-12-10T01:05:21+01:00"
+    },
+    {
+      "id": "scuole-rimborso-abbonamenti-15-marzo-2027",
+      "slug": "scuole-rimborso-abbonamenti-15-marzo-2027",
+      "title": "Abbonamenti scolastici: richieste di rimborso entro il 15 marzo 2027",
+      "shortTitle": "Abbonamenti scolastici",
+      "summary": "Le scuole statali e paritarie possono chiedere il rimborso fino al 90% delle spese ammissibili per giornali, periodici e riviste, anche digitali.",
+      "sourceUrl": "https://informazioneeditoria.gov.it/it/notizie/contributo-alle-scuole-per-l-acquisto-di-abbonamenti-a-quotidiani-periodici-riviste-scientifiche-e-di-settore-per-l-anno-scolastico-20262027/",
+      "sourceName": "Dipartimento per l’informazione e l’editoria",
+      "audience": "Istituzioni scolastiche statali e paritarie",
+      "region": "Tutta Italia",
+      "how": "Invio tramite SIDI, con domanda firmata digitalmente dal dirigente scolastico. L’avviso indica il giorno finale ma non specifica l’ora.",
+      "requirements": [
+        "Scuole di ogni ordine e grado",
+        "Abbonamenti a testate riconosciute utili alla didattica dal collegio dei docenti",
+        "Spese fatturate dal 1° settembre 2026 al 26 febbraio 2027 e pagate entro l’invio della domanda"
+      ],
+      "articles": [
+        {
+          "url": "/notizie/scuole-rimborso-abbonamenti-giornali-riviste-domande-10-12-2026.html",
+          "title": "Giornali e riviste a scuola, aperte le domande per il rimborso degli abbonamenti",
+          "image": "",
+          "description": ""
+        }
+      ],
+      "amount": "Fino al 90% della spesa riconosciuta, nei limiti delle risorse",
+      "dateType": "scadenza",
+      "category": "Formazione",
+      "date": "2027-03-15T23:59:59+01:00",
+      "allDay": true,
+      "status": "attiva",
+      "lastVerified": "2026-12-11T01:06:09+01:00"
+    },
+    {
+      "id": "lombardia-ecargo-motoveicoli-domande-30-giugno-2027",
+      "slug": "lombardia-ecargo-motoveicoli-domande-30-giugno-2027",
+      "title": "Lombardia, e-cargo bike e motoveicoli elettrici: domande entro il 30 giugno 2027",
+      "shortTitle": "Mobilità elettrica leggera",
+      "summary": "La Lombardia incentiva l’acquisto di bici cargo a pedalata assistita, ciclomotori e motoveicoli elettrici. Termine alle 12:00 del 30 giugno 2027, salvo esaurimento anticipato.",
+      "sourceUrl": "https://www.bandi.regione.lombardia.it/servizi/servizio/catalogo/dettaglio/ambiente-territorio/qualita-aria/rinnova-parco-veicolare-2026-cargo-bike-motoveicoli-elettrici-RLT12026057423",
+      "sourceName": "Regione Lombardia · Bandi e Servizi",
+      "audience": "Persone fisiche residenti in Lombardia",
+      "region": "Lombardia",
+      "how": "Domanda sul portale Bandi e Servizi con SPID, CIE o CNS; allegare l’ordine di acquisto firmato e seguire le istruzioni per la rendicontazione.",
+      "requirements": [
+        "Residenza in Lombardia",
+        "Nuova e-cargo bike o nuovo ciclomotore/motoveicolo unicamente elettrico ammesso dal bando",
+        "Documenti del veicolo da radiare, se si richiede il contributo legato alla radiazione"
+      ],
+      "articles": [
+        {
+          "url": "/notizie/lombardia-ecargo-moto-elettriche-bando-domande-10-12-2026.html",
+          "title": "Lombardia, al via il bando per e-cargo bike e motoveicoli elettrici",
+          "image": "",
+          "description": ""
+        }
+      ],
+      "amount": "Contributo a fondo perduto variabile secondo il mezzo e l’eventuale radiazione",
+      "dateType": "scadenza",
+      "category": "Bonus",
+      "date": "2027-06-30T12:00:00+02:00",
+      "allDay": false,
+      "status": "attiva",
+      "lastVerified": "2026-12-11T01:06:09+01:00"
+    },
+    {
+      "id": "sea-modal-shift-domande-14-dicembre-2026",
+      "slug": "sea-modal-shift-domande-14-dicembre-2026",
+      "title": "Sea Modal Shift: domande entro il 14 dicembre 2026",
+      "shortTitle": "Sea Modal Shift",
+      "summary": "Alle 12:00 del 14 dicembre chiude la quarta finestra dell’incentivo alle imprese di autotrasporto che usano tratte marittime ammesse.",
+      "sourceUrl": "https://www.mit.gov.it/documentazione/marebonus-sms",
+      "sourceName": "Ministero delle Infrastrutture e dei Trasporti",
+      "audience": "Imprese di autotrasporto merci",
+      "region": "Tutta Italia",
+      "how": "Inviare la domanda entro le ore 12:00 del 14 dicembre attraverso la piattaforma Invitalia collegata dall’avviso ministeriale; consultare il decreto direttoriale n. 328/2026.",
+      "requirements": [
+        "Impresa di autotrasporto ammissibile secondo il decreto",
+        "Imbarchi su tratte ammesse dal 6 dicembre 2026 al 5 dicembre 2027"
+      ],
+      "articles": [],
+      "amount": null,
+      "dateType": "scadenza",
+      "category": "Imprese",
+      "date": "2026-12-14T12:00:00+01:00",
+      "allDay": false,
+      "status": "attiva",
+      "lastVerified": "2026-12-11T01:06:09+01:00"
     }
   ]
 }

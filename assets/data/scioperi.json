@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "meta": {
     "timezone": "Europe/Rome",
-    "lastVerified": "2026-12-10T01:05:21+01:00",
-    "verificationLabel": "Ultimo aggiornamento da fonti ufficiali: 10/12/2026 alle 01:05 (ora italiana)",
+    "lastVerified": "2026-12-11T01:06:09+01:00",
+    "verificationLabel": "Ultimo aggiornamento da fonti ufficiali: 11/12/2026 alle 01:06 (ora italiana)",
     "dataPolicy": "Sono pubblicati soltanto dati riscontrati in calendari o comunicazioni ufficiali. I campi non disponibili sono indicati come Non comunicato.",
     "officialSources": [
       {
@@ -1187,24 +1187,24 @@
       "title": "Sciopero del personale AMT di Genova",
       "startDate": "2026-12-16",
       "endDate": "2026-12-16",
-      "startsAt": "2026-12-16T00:00:00+01:00",
-      "endsAt": "2026-12-16T23:59:00+01:00",
-      "scheduleText": "4 ore, varie modalità",
+      "startsAt": "2026-12-16T10:30:00+01:00",
+      "endsAt": "2026-12-16T15:30:00+01:00",
+      "scheduleText": "4 ore per servizio: urbano e bus sostitutivo Genova–Casella 11:30–15:30; provinciale 10:30–14:30.",
       "sector": "tpl",
       "sectorLabel": "Trasporto pubblico locale",
       "territory": "Genova",
-      "services": "Personale AMT di Genova",
+      "services": "AMT: trasporto urbano e provinciale, bus sostitutivo della Genova–Casella. Per i turni intermedi valgono gli orari specificati nell’avviso.",
       "organizations": "OST UGL AUTOFERRO + RSA",
       "status": "proclamato",
-      "guarantees": "Non comunicato",
+      "guarantees": "Biglietterie e Servizio Clienti urbani garantiti fino alle 12:15; biglietterie provinciali ferme 10:30–14:00. Garantito il servizio urbano per persone con disabilità e, in ambito provinciale, i servizi convenzionati dedicati a persone con disabilità e anziani.",
       "national": false,
       "regions": [
         "liguria"
       ],
-      "verifiedAt": "2026-11-30T00:15:00+01:00",
+      "verifiedAt": "2026-12-11T01:06:09+01:00",
       "source": {
-        "label": "Calendario ufficiale MIT",
-        "url": "https://scioperi.mit.gov.it/mit2/public/scioperi"
+        "label": "Avviso ufficiale AMT Genova",
+        "url": "https://www.amt.genova.it/amt/sciopero-del-trasporto-pubblico-proclamato-da-ugl-autoferrotranvieri-mercoledi-16-dicembre/"
       },
       "article": null
     },
@@ -2685,6 +2685,32 @@
         "url": "https://www.conapo.it/proclamazione-dello-sciopero-nazionale-dei-vigili-del-fuoco-dalle-10-00-alle-14-00-del-19-dicembre-2026"
       },
       "article": null
+    },
+    {
+      "id": "eav-2026-12-16-linee-vesuviane",
+      "title": "Sciopero dei macchinisti EAV sulle Linee Vesuviane",
+      "startDate": "2026-12-16",
+      "endDate": "2026-12-16",
+      "startsAt": "2026-12-16T19:45:00+01:00",
+      "endsAt": "2026-12-16T23:45:00+01:00",
+      "scheduleText": "4 ore, dalle 19:45 alle 23:45",
+      "sector": "treni",
+      "sectorLabel": "Trasporto ferroviario locale",
+      "territory": "Napoli e provincia",
+      "services": "EAV: solo macchinisti delle Linee Vesuviane. Possibili variazioni e soppressioni in base alle adesioni.",
+      "organizations": "Or.S.A.",
+      "status": "proclamato",
+      "guarantees": "Ultime corse garantite prima dello sciopero: da Napoli per Sorrento 19:30, Poggiomarino 19:40, Sarno 19:25, Torre Annunziata 19:20; da Volla per Baiano 19:05. Verso Napoli: da Sorrento 19:30, Poggiomarino 19:24, Sarno 19:24, Torre Annunziata 19:25; da Baiano per Volla 19:00.",
+      "national": false,
+      "regions": [
+        "campania"
+      ],
+      "source": {
+        "label": "Avviso ufficiale EAV",
+        "url": "https://www.eavsrl.it/linee-vesuviane-avviso-di-sciopero-di-4-ore-del-16-dicembre-2026/"
+      },
+      "article": null,
+      "verifiedAt": "2026-12-11T01:06:09+01:00"
     }
   ],
   "articles": [
