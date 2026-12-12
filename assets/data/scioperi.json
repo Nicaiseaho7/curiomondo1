@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "meta": {
     "timezone": "Europe/Rome",
-    "lastVerified": "2026-12-11T01:06:09+01:00",
-    "verificationLabel": "Ultimo aggiornamento da fonti ufficiali: 11/12/2026 alle 01:06 (ora italiana)",
+    "lastVerified": "2026-12-12T01:08:11+01:00",
+    "verificationLabel": "Ultimo aggiornamento da fonti ufficiali: 12/12/2026 alle 01:08 (ora italiana)",
     "dataPolicy": "Sono pubblicati soltanto dati riscontrati in calendari o comunicazioni ufficiali. I campi non disponibili sono indicati come Non comunicato.",
     "officialSources": [
       {
@@ -1838,18 +1838,18 @@
       "sector": "tpl",
       "sectorLabel": "Trasporto pubblico locale",
       "territory": "Napoli",
-      "services": "Personale Air Campania di Napoli",
+      "services": "Servizi Air Campania: possibili riduzioni fuori dalle fasce di garanzia.",
       "organizations": "OSR FILT-CGIL / FIT-CISL / UILT-UIL / UGL / FAISA-CISAL",
       "status": "proclamato",
-      "guarantees": "Non comunicato",
+      "guarantees": "Fasce garantite comunicate dall’azienda: 06:00–08:00, 13:00–15:00 e 17:00–19:00. Per il personale viaggiante e turnista lo sciopero riguarda l’intero turno, salvo queste fasce; per il restante personale riguarda l’intero turno.",
       "national": false,
       "regions": [
         "campania"
       ],
-      "verifiedAt": "2026-11-30T00:15:00+01:00",
+      "verifiedAt": "2026-12-12T01:08:11+01:00",
       "source": {
-        "label": "Calendario ufficiale MIT",
-        "url": "https://scioperi.mit.gov.it/mit2/public/scioperi"
+        "label": "Avviso ufficiale Air Campania dell’11 dicembre",
+        "url": "https://aircampania.it/avviso-di-sciopero-avpubco/"
       },
       "article": null
     },
@@ -2711,6 +2711,32 @@
       },
       "article": null,
       "verifiedAt": "2026-12-11T01:06:09+01:00"
+    },
+    {
+      "id": "amt-2026-12-12-genova",
+      "title": "AMT Genova: sciopero del trasporto pubblico dalle 11 alle 15",
+      "startDate": "2026-12-12",
+      "endDate": "2026-12-12",
+      "startsAt": "2026-12-12T11:00:00+01:00",
+      "endsAt": "2026-12-12T15:00:00+01:00",
+      "scheduleText": "11:00–15:00",
+      "sector": "tpl",
+      "sectorLabel": "Trasporto pubblico locale",
+      "territory": "Genova e provincia",
+      "services": "Servizi urbani e provinciali di AMT",
+      "organizations": "RSA FILT-CGIL, FIT-CISL, UILTRASPORTI e FAISA-CISAL",
+      "status": "proclamato",
+      "guarantees": "Garantito il servizio urbano dedicato alle persone con disabilità. In ambito provinciale sono garantiti soltanto i servizi convenzionati dedicati a persone con disabilità e anziani.",
+      "national": false,
+      "regions": [
+        "liguria"
+      ],
+      "source": {
+        "label": "Avviso ufficiale AMT Genova",
+        "url": "https://www.amt.genova.it/amt/sciopero-del-trasporto-pubblico-sabato-12-dicembre/"
+      },
+      "article": null,
+      "verifiedAt": "2026-12-12T01:08:11+01:00"
     }
   ],
   "articles": [

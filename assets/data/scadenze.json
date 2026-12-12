@@ -1,5 +1,5 @@
 {
-  "lastVerified": "2026-12-11T01:06:09+01:00",
+  "lastVerified": "2026-12-12T01:08:11+01:00",
   "items": [
     {
       "id": "ape-sociale-domanda-30-novembre-2026",
@@ -182,7 +182,7 @@
       "sourceName": "INPS",
       "audience": "Famiglie",
       "region": "Tutta Italia",
-      "how": "Non serve presentare domanda: i beneficiari sono individuati automaticamente. Entro il 16 dicembre va effettuato almeno un acquisto con la carta; chi deve ancora ritirarla può rivolgersi all’ufficio postale con comunicazione del Comune, documento di identità e codice fiscale.",
+      "how": "Non serve presentare domanda: i beneficiari sono individuati automaticamente. Entro il 16 dicembre va effettuato almeno un acquisto con la carta; chi deve ancora ritirarla può rivolgersi all’ufficio postale con comunicazione del Comune, documento di identità e codice fiscale. La carta si usa per alimenti ammessi nei punti vendita aderenti; il ministero pubblica entrambi gli elenchi.",
       "requirements": [
         "Essere stati individuati come beneficiari",
         "Avere ricevuto o ritirato la carta",
@@ -208,7 +208,7 @@
       "date": "2026-12-16T23:59:59+01:00",
       "allDay": true,
       "status": "attiva",
-      "lastVerified": "2026-12-09T01:09:33+01:00"
+      "lastVerified": "2026-12-12T01:08:11+01:00"
     },
     {
       "id": "contributi-adozioni-internazionali-31-dicembre-2026",
@@ -970,6 +970,56 @@
       "allDay": false,
       "status": "attiva",
       "lastVerified": "2026-12-11T01:06:09+01:00"
+    },
+    {
+      "id": "concorso-docenti-infanzia-primaria-2864-domande-30-dicembre-2026",
+      "slug": "concorso-docenti-infanzia-primaria-2864-domande-30-dicembre-2026",
+      "title": "Concorso docenti infanzia e primaria: candidature entro il 30 dicembre",
+      "shortTitle": "Docenti infanzia e primaria, D.D. 2864",
+      "summary": "Il decreto 2864 apre le candidature per 7.668 posti comuni e di sostegno. La domanda scade il 30 dicembre alle 23:59 italiane.",
+      "sourceUrl": "https://istruzione.umbria.it/usr-umbria/concorsi-ordinari-docenti-dd-dd-gg-n-2864-e-n-2865-del-10-dicembre-2026/",
+      "sourceName": "Ufficio scolastico regionale per l’Umbria",
+      "audience": "Aspiranti docenti",
+      "region": "Tutta Italia",
+      "how": "Accedi a inPA oppure al servizio Concorsi del Ministero con SPID o CIE e l’abilitazione a Istanze On Line. Leggi il D.D. 2864 e i suoi allegati prima di scegliere regione e tipologia di posto.",
+      "requirements": [
+        "Verificare nel bando il titolo di accesso per il tipo di posto scelto",
+        "Presentare la domanda per una sola regione",
+        "Versare 10 euro per ogni tipologia di posto richiesta e allegare la ricevuta"
+      ],
+      "articles": [],
+      "amount": "",
+      "dateType": "scadenza",
+      "category": "Concorsi",
+      "date": "2026-12-30T23:59:00+01:00",
+      "allDay": false,
+      "status": "attiva",
+      "lastVerified": "2026-12-12T01:08:11+01:00"
+    },
+    {
+      "id": "concorso-docenti-secondaria-2865-domande-30-dicembre-2026",
+      "slug": "concorso-docenti-secondaria-2865-domande-30-dicembre-2026",
+      "title": "Concorso docenti secondaria: candidature entro il 30 dicembre",
+      "shortTitle": "Docenti secondaria, D.D. 2865",
+      "summary": "Il decreto 2865 apre le candidature per 6.200 posti comuni nella secondaria di primo e secondo grado. Termine: 30 dicembre alle 23:59 italiane.",
+      "sourceUrl": "https://istruzione.umbria.it/usr-umbria/concorsi-ordinari-docenti-dd-dd-gg-n-2864-e-n-2865-del-10-dicembre-2026/",
+      "sourceName": "Ufficio scolastico regionale per l’Umbria",
+      "audience": "Aspiranti docenti",
+      "region": "Tutta Italia",
+      "how": "Accedi a inPA oppure al servizio Concorsi del Ministero con SPID o CIE e l’abilitazione a Istanze On Line. Il bando riguarda posti comuni, non di sostegno. Consulta gli allegati per i posti disponibili per regione e classe.",
+      "requirements": [
+        "Verificare titolo di accesso e classe di concorso nel D.D. 2865",
+        "Presentare la domanda per una sola regione",
+        "Versare 10 euro per ogni classe di concorso richiesta e allegare la ricevuta"
+      ],
+      "articles": [],
+      "amount": "",
+      "dateType": "scadenza",
+      "category": "Concorsi",
+      "date": "2026-12-30T23:59:00+01:00",
+      "allDay": false,
+      "status": "attiva",
+      "lastVerified": "2026-12-12T01:08:11+01:00"
     }
   ]
 }
