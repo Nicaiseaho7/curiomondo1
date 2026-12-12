@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Europe/Rome",
-  "lastVerified": "2026-12-12T14:34:08+01:00",
+  "lastVerified": "2026-12-12T15:54:25+01:00",
   "disclaimer": "Date, orari e disponibilità possono cambiare. Prima dell'acquisto verifica sempre la pagina ufficiale del promotore o della biglietteria autorizzata.",
   "events": [
     {
@@ -29970,6 +29970,87 @@
         "description": "L’agevolazione del 13 dicembre comprende anche Mogliano Veneto e precede le aperture natalizie dei Musei Civici.",
         "image": "/assets/images/editorial-auto/venezia-musei-in-festa-residenti-13-dicembre-12-12-2026-v1841-1200.webp",
         "imageAlt": "Museo civico veneziano con visitatori in controluce, scalone in pietra e finestre sulla laguna"
+      }
+    },
+    {
+      "id": "finali-campionati-italiani-elite-di-pugilato-cuneo-2026-12-13",
+      "artist": "Finali Campionati Italiani Elite di pugilato",
+      "tour": null,
+      "kind": "evento",
+      "start": "2026-12-13T14:30:00+01:00",
+      "end": "2026-12-13T18:30:00+01:00",
+      "showTime": true,
+      "city": "Cuneo",
+      "province": "CN",
+      "region": "Piemonte",
+      "venue": "Pala Ubi Banca",
+      "genre": "Sport",
+      "featured": false,
+      "status": "annunciato",
+      "ticketStatus": "unknown",
+      "sourceUrl": "https://www.fpi.it/pugilato-olimpico/news/campionati-italiani-elite-cuneo-2026-104%C2%B0-ed-maschile-e-25%C2%B0-ed-femminile-fight-week.html",
+      "ticketUrl": null,
+      "lastVerified": "2026-12-12T15:54:25+01:00",
+      "article": {
+        "url": "/notizie/boxe-cuneo-finali-elite-diretta-raiplay-12-12-2026.html",
+        "title": "Boxe, le finali degli Italiani Elite domenica a Cuneo: diretta su RaiPlay",
+        "description": "Il programma federale prevede la diretta dalle 14.30 per le sfide dei campionati maschili e femminili, con differita su Rai Sport dopo mezzanotte.",
+        "image": "/assets/images/editorial-auto/boxe-cuneo-finali-elite-diretta-raiplay-12-12-2026-v1842-1200.webp",
+        "imageAlt": "Illustrazione di un ring di pugilato in un palazzetto italiano, con il tavolo dei giudici a bordo ring."
+      }
+    },
+    {
+      "id": "la-riflessione-del-colore-castiglione-di-garfagnana-2026-12-12",
+      "artist": "La riflessione del colore",
+      "tour": null,
+      "kind": "evento",
+      "start": "2026-12-12T09:00:00+01:00",
+      "end": "2027-01-10T23:59:00+01:00",
+      "showTime": true,
+      "city": "Castiglione di Garfagnana",
+      "province": null,
+      "region": "Toscana",
+      "venue": "Torre dell’Orologio",
+      "genre": "Evento",
+      "featured": false,
+      "status": "annunciato",
+      "ticketStatus": "unknown",
+      "sourceUrl": "https://comune.castiglionedigarfagnana.lu.it/vivere-il-comune/eventi/mostra-la-riflessione-del-colore-di-maurizio-crudeli-inaugurazione-sabato-12-dicembre-2026/",
+      "ticketUrl": null,
+      "lastVerified": "2026-12-12T15:54:25+01:00",
+      "article": {
+        "url": "/notizie/castiglione-garfagnana-crudeli-torre-orologio-12-12-2026.html",
+        "title": "Castiglione di Garfagnana, i dipinti di Maurizio Crudeli nella Torre dell’Orologio",
+        "description": "La riflessione del colore è aperta dal 12 dicembre al 10 gennaio, ogni giorno dalle 9 alle 19.",
+        "image": "/assets/images/editorial-auto/castiglione-garfagnana-crudeli-torre-orologio-12-12-2026-v1842-1200.webp",
+        "imageAlt": "Torre in pietra in un borgo della Garfagnana e interno con dipinti astratti in esposizione"
+      }
+    },
+    {
+      "id": "coppa-del-mondo-di-combinata-nordica-gundersen-femminile-val-di-fiemme-2026-12-12",
+      "artist": "Coppa del Mondo di combinata nordica, Gundersen femminile",
+      "tour": null,
+      "kind": "evento",
+      "start": "2026-12-12T00:00:00+01:00",
+      "end": null,
+      "showTime": false,
+      "city": "Val di Fiemme",
+      "province": "TN",
+      "region": "Trentino-Alto Adige",
+      "venue": "Non comunicato",
+      "genre": "Sport",
+      "featured": false,
+      "status": "annunciato",
+      "ticketStatus": "unknown",
+      "sourceUrl": "https://www.fis-ski.com/nordic-combined/news/2026-27/hagen-cruises-to-fourth-straight-win-as-malacinski-claims-first-podium",
+      "ticketUrl": null,
+      "lastVerified": "2026-12-12T15:54:25+01:00",
+      "article": {
+        "url": "/notizie/combinata-nordica-fiemme-hagen-gundersen-malacinski-12-12-2026.html",
+        "title": "Combinata nordica, Hagen vince anche la Gundersen in Val di Fiemme",
+        "description": "Quarto successo su quattro in stagione per la norvegese. Le statunitensi Brabec e Malacinski completano il podio.",
+        "image": "/assets/images/editorial-auto/combinata-nordica-fiemme-hagen-gundersen-malacinski-12-12-2026-v1842-1200.webp",
+        "imageAlt": "Una fondista percorre un tratto innevato tra le montagne della Val di Fiemme."
       }
     }
   ]
