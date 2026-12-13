@@ -1,5 +1,5 @@
 {
-  "lastVerified": "2026-12-12T01:08:11+01:00",
+  "lastVerified": "2026-12-13T01:03:22+01:00",
   "items": [
     {
       "id": "ape-sociale-domanda-30-novembre-2026",
@@ -1020,6 +1020,63 @@
       "allDay": false,
       "status": "attiva",
       "lastVerified": "2026-12-12T01:08:11+01:00"
+    },
+    {
+      "id": "inps-disabilita-domanda-certificati-31-dicembre-2026",
+      "title": "Disabilità, domanda sui vecchi certificati entro il 31 dicembre nelle province non sperimentali",
+      "shortTitle": "Disabilità, vecchi certificati",
+      "summary": "Nelle province fuori dalla sperimentazione, chi ha un certificato medico introduttivo valido emesso con la vecchia procedura deve abbinarlo alla domanda di accertamento sanitario entro il 31 dicembre 2026, anche se i 90 giorni ordinari finirebbero dopo.",
+      "sourceUrl": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.messaggio-numero-4115-del-09-12-2026_16436.html",
+      "sourceName": "INPS, messaggio n. 4115 del 9 dicembre 2026",
+      "audience": "Persone con certificato medico introduttivo della procedura precedente nelle province non sperimentali",
+      "region": "Tutta Italia (solo province fuori dalla sperimentazione)",
+      "how": "Verifica se la tua provincia rientra nella sperimentazione consultando il messaggio INPS. Se non rientra e il certificato è ancora valido, presentalo insieme alla domanda amministrativa di accertamento sanitario nel servizio INPS. Puoi farti assistere da un patronato o da un intermediario autorizzato.",
+      "requirements": [
+        "Certificato medico introduttivo emesso secondo la procedura precedente e non scaduto",
+        "Provincia non coinvolta nella sperimentazione",
+        "Abbinare il certificato alla domanda entro il 31 dicembre: dopo il termine non sarà più utilizzabile"
+      ],
+      "articles": [
+        {
+          "url": "/notizie/inps-disabilita-2027-certificati-31-dicembre-12-12-2026.html",
+          "image": "/assets/images/editorial-auto/inps-disabilita-2027-certificati-31-dicembre-12-12-2026-v1841-480.webp",
+          "title": "Disabilità: cosa cambia per i certificati INPS",
+          "description": ""
+        }
+      ],
+      "category": "Salute",
+      "date": "2026-12-31T23:59:59+01:00",
+      "slug": "inps-disabilita-domanda-certificati-31-dicembre-2026",
+      "amount": "",
+      "dateType": "scadenza",
+      "allDay": true,
+      "status": "attiva",
+      "lastVerified": "2026-12-13T01:03:22+01:00"
+    },
+    {
+      "id": "inps-red-campagna-2026-1-marzo-2027",
+      "title": "INPS, RED 2026 e dichiarazioni di responsabilità entro il 1° marzo",
+      "shortTitle": "RED 2026 e dichiarazioni INPS",
+      "summary": "Entro il 1° marzo 2027 gli interessati devono dichiarare i redditi 2025 per le prestazioni collegate al reddito. La stessa data vale per le dichiarazioni di responsabilità richieste dall’INPS ai titolari di pensione sociale o assegno sociale.",
+      "sourceUrl": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.11.avvio-campagna-red-ordinaria-2026-e-dichiarazioni-di-responsabilit.html",
+      "sourceName": "INPS, Campagna RED ordinaria 2026",
+      "audience": "Titolari di prestazioni collegate al reddito oppure di pensione sociale o assegno sociale interessati dalle richieste INPS",
+      "region": "Tutta Italia",
+      "how": "Per il RED usa RED Precompilato o MyINPS con identità digitale, oppure rivolgiti a un CAF o a un professionista abilitato convenzionato. Per la dichiarazione di responsabilità segui la comunicazione INPS: il modello ACC. AS/PS riguarda la residenza effettiva in Italia e, per l’assegno sociale, gli eventuali ricoveri gratuiti.",
+      "requirements": [
+        "Controllare la comunicazione INPS e gli adempimenti richiesti",
+        "Per la campagna RED 2026 dichiarare i redditi pertinenti del 2025",
+        "Per la dichiarazione di responsabilità indicare gli eventi del 2025 e, quando necessario, allegare la documentazione sui ricoveri in strutture sanitarie pubbliche"
+      ],
+      "articles": [],
+      "category": "Pensioni",
+      "date": "2027-03-01T23:59:59+01:00",
+      "slug": "inps-red-campagna-2026-1-marzo-2027",
+      "amount": "",
+      "dateType": "scadenza",
+      "allDay": true,
+      "status": "attiva",
+      "lastVerified": "2026-12-13T01:03:22+01:00"
     }
   ]
 }
