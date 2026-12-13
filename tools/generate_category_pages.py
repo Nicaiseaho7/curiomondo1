@@ -69,12 +69,21 @@ def article_thumb(item):
             f'loading="lazy" decoding="async"></span>')
 
 
-def article_card(item):
-    return f'''<li><a href="{html.escape(item["url"], quote=True)}">{article_thumb(item)}<span class="category-card-copy"><small>{html.escape(item.get("section", "Notizie"))}</small><strong>{html.escape(item["title"])}</strong><span>{html.escape(item.get("excerpt", ""))}</span></span><span class="category-card-arrow" aria-hidden="true">→</span></a></li>'''
+SPORT_THUMB_LIMIT = 30
+
+
+def article_card(item, *, with_thumbnail=True):
+    thumbnail = article_thumb(item) if with_thumbnail else ""
+    return f'''<li><a href="{html.escape(item["url"], quote=True)}">{thumbnail}<span class="category-card-copy"><small>{html.escape(item.get("section", "Notizie"))}</small><strong>{html.escape(item["title"])}</strong><span>{html.escape(item.get("excerpt", ""))}</span></span><span class="category-card-arrow" aria-hidden="true">→</span></a></li>'''
 
 
 def render(slug, label, description, items):
-    cards = "".join(article_card(item) for item in items)
+    # La categoria Sport cresce senza limiti: le notizie meno recenti restano
+    # raggiungibili come schede testuali, senza migliaia di richieste di immagini.
+    cards = "".join(
+        article_card(item, with_thumbnail=(slug != "sport" or i < SPORT_THUMB_LIMIT))
+        for i, item in enumerate(items)
+    )
     schema_items = [{"@type": "ListItem", "position": index + 1, "url": f'https://curiomondo.it{item["url"]}', "name": item["title"]} for index, item in enumerate(items)]
     schema = json.dumps({"@context": "https://schema.org", "@type": "CollectionPage", "name": f"{label} | CurioMondo", "description": description, "url": f"https://curiomondo.it/categorie/{slug}/", "mainEntity": {"@type": "ItemList", "numberOfItems": len(items), "itemListElement": schema_items}}, ensure_ascii=False, separators=(",", ":"))
     # L'attributo viene composto fuori dalla f-string: con la barra rovesciata
