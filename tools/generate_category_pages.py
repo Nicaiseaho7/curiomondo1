@@ -70,11 +70,13 @@ def article_thumb(item):
 
 
 SPORT_THUMB_LIMIT = 30
+SPORT_TEXT_CARD_LAYOUT = '<style id="sport-text-card-layout">\n.category-shell .category-list > li > a.category-card--text-only {\n  display: grid !important;\n  grid-template-columns: minmax(0, 1fr) max-content !important;\n  align-items: center;\n  column-gap: 12px;\n}\n.category-shell a.category-card--text-only > .category-card-copy {\n  grid-area: 1 / 1;\n  width: auto;\n  min-width: 0;\n  max-width: none;\n  word-break: normal;\n  overflow-wrap: break-word;\n}\n.category-shell a.category-card--text-only > .category-card-arrow {\n  grid-area: 1 / 2;\n  justify-self: end;\n}\n</style>'
 
 
 def article_card(item, *, with_thumbnail=True):
     thumbnail = article_thumb(item) if with_thumbnail else ""
-    return f'''<li><a href="{html.escape(item["url"], quote=True)}">{thumbnail}<span class="category-card-copy"><small>{html.escape(item.get("section", "Notizie"))}</small><strong>{html.escape(item["title"])}</strong><span>{html.escape(item.get("excerpt", ""))}</span></span><span class="category-card-arrow" aria-hidden="true">→</span></a></li>'''
+    card_class = ' class="category-card--text-only"' if not with_thumbnail else ""
+    return f'''<li><a href="{html.escape(item["url"], quote=True)}"{card_class}>{thumbnail}<span class="category-card-copy"><small>{html.escape(item.get("section", "Notizie"))}</small><strong>{html.escape(item["title"])}</strong><span>{html.escape(item.get("excerpt", ""))}</span></span><span class="category-card-arrow" aria-hidden="true">→</span></a></li>'''
 
 
 def render(slug, label, description, items):
@@ -84,6 +86,7 @@ def render(slug, label, description, items):
         article_card(item, with_thumbnail=(slug != "sport" or i < SPORT_THUMB_LIMIT))
         for i, item in enumerate(items)
     )
+    text_card_layout = SPORT_TEXT_CARD_LAYOUT if slug == "sport" else ""
     schema_items = [{"@type": "ListItem", "position": index + 1, "url": f'https://curiomondo.it{item["url"]}', "name": item["title"]} for index, item in enumerate(items)]
     schema = json.dumps({"@context": "https://schema.org", "@type": "CollectionPage", "name": f"{label} | CurioMondo", "description": description, "url": f"https://curiomondo.it/categorie/{slug}/", "mainEntity": {"@type": "ItemList", "numberOfItems": len(items), "itemListElement": schema_items}}, ensure_ascii=False, separators=(",", ":"))
     # L'attributo viene composto fuori dalla f-string: con la barra rovesciata
@@ -98,7 +101,7 @@ def render(slug, label, description, items):
              f'alt="{html.escape(cover_alt, quote=True)}" width="1600" height="900" '
              f'fetchpriority="high" decoding="async">')
     return f'''<!doctype html>
-<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{label}: ultime notizie e approfondimenti | CurioMondo</title><meta name="description" content="{html.escape(description, quote=True)}"><meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="https://curiomondo.it/categorie/{slug}/"><link rel="stylesheet" href="/assets/css/site-base-v210.css"><link rel="stylesheet" href="/assets/css/global-header-v275.css?v=736"><link rel="stylesheet" href="/assets/css/category-pages-v303.css"><script type="application/ld+json">{schema}</script><script defer src="/assets/js/global-header-v275.js"></script></head>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{label}: ultime notizie e approfondimenti | CurioMondo</title><meta name="description" content="{html.escape(description, quote=True)}"><meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="https://curiomondo.it/categorie/{slug}/"><link rel="stylesheet" href="/assets/css/site-base-v210.css"><link rel="stylesheet" href="/assets/css/global-header-v275.css?v=736"><link rel="stylesheet" href="/assets/css/category-pages-v303.css">{text_card_layout}<script type="application/ld+json">{schema}</script><script defer src="/assets/js/global-header-v275.js"></script></head>
 <body><header class="cm-global-header" data-cm-global-header="v275"><nav class="cm-global-header__inner" aria-label="Navigazione della pagina"><a class="cm-global-header__back" href="/" aria-label="Torna alla home di CurioMondo"><span class="cm-global-header__back-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M19 12H5"></path><path d="m11 18-6-6 6-6"></path></svg></span></a><a class="cm-global-header__brand" href="/" aria-label="CurioMondo, home"><span aria-hidden="true">Curio<span>Mondo</span></span></a><button class="cm-global-header__theme" data-cm-global-theme type="button" aria-label="Attiva modalità scura" aria-pressed="false"><span aria-hidden="true">☾</span></button></nav></header>
 <main class="category-shell"><nav class="category-breadcrumb" aria-label="Percorso"><a href="/">Home</a><span>›</span><a href="/notizie/">Notizie</a><span>›</span><span>{label}</span></nav><header class="category-hero"><div class="category-hero-copy"><span class="category-kicker">CATEGORIA</span><h1>{label}</h1><p>{html.escape(description)}</p><strong>{len(items)} articoli</strong></div>{cover}</header><nav class="category-switcher" aria-label="Altre categorie">{switches}</nav><section aria-labelledby="category-latest"><div class="category-section-head"><h2 id="category-latest">Ultimi articoli</h2><span>Dal più recente</span></div><ul class="category-list">{cards}</ul></section></main>
 </body></html>
