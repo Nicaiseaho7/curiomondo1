@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Europe/Rome",
-  "lastVerified": "2026-12-14T01:07:28+01:00",
+  "lastVerified": "2026-12-14T06:40:44+01:00",
   "disclaimer": "Date, orari e disponibilità possono cambiare. Prima dell'acquisto verifica sempre la pagina ufficiale del promotore o della biglietteria autorizzata.",
   "events": [
     {
@@ -30946,6 +30946,58 @@
       "sourceUrl": "https://static-www.comune.napoli.it/wp-content/uploads/2026/11/Altri-Natali_programma_agg.-07.12.2026.pdf#page=6",
       "ticketUrl": "https://static-www.comune.napoli.it/wp-content/uploads/2026/11/Altri-Natali_programma_agg.-07.12.2026.pdf#page=6",
       "lastVerified": "2026-12-14T01:07:28+01:00"
+    },
+    {
+      "id": "firenze-ruth-orkin-villa-bardini-2026-12-12",
+      "artist": "Ruth Orkin. An American Girl in Italy",
+      "tour": "Mostra fotografica",
+      "start": "2026-12-12T00:00:00+01:00",
+      "end": "2027-03-31T23:59:00+02:00",
+      "city": "Firenze",
+      "province": "FI",
+      "region": "Toscana",
+      "venue": "Villa Bardini, Costa San Giorgio 2",
+      "genre": "Mostra",
+      "sourceUrl": "https://camera.to/mostre/ruth-orkin-a-firenze/",
+      "showTime": false,
+      "kind": "evento",
+      "status": "annunciato",
+      "ticketStatus": "unknown",
+      "featured": false,
+      "lastVerified": "2026-12-14T06:40:44+01:00",
+      "article": {
+        "url": "/notizie/firenze-villa-bardini-ruth-orkin-american-girl-75-anni-14-12-2026.html",
+        "title": "Villa Bardini racconta con 51 fotografie l’Italia di Ruth Orkin",
+        "description": "La mostra fiorentina celebra i 75 anni di American Girl in Italy. L’esposizione, curata da Walter Guadagnini, resta aperta fino al 31 marzo.",
+        "image": "/assets/images/editorial-auto/firenze-villa-bardini-ruth-orkin-american-girl-75-anni-14-12-2026-v1850-800.webp"
+      },
+      "ticketUrl": null
+    },
+    {
+      "id": "savona-magia-di-carta-inaugurazione-2026-12-14",
+      "artist": "Inaugurazione di Magia di Carta",
+      "tour": "Apertura della biblioteca per la prima infanzia",
+      "start": "2026-12-14T16:30:00+01:00",
+      "city": "Savona",
+      "province": "SV",
+      "region": "Liguria",
+      "venue": "Comitato territoriale di Lavagnola, via Crispi 20A",
+      "genre": "Letture e biblioteca",
+      "sourceUrl": "https://www.comune.savona.it/it/news/nasce-magia-di-carta-lunedi-14-dicembre-inaugura-la-nuova-biblioteca-0-6-a-savona",
+      "showTime": true,
+      "kind": "evento",
+      "status": "annunciato",
+      "ticketStatus": "unknown",
+      "featured": false,
+      "lastVerified": "2026-12-14T06:40:44+01:00",
+      "article": {
+        "url": "/notizie/savona-biblioteca-prima-infanzia-magia-di-carta-lavagnola-14-12-2026.html",
+        "title": "Savona apre a Lavagnola una biblioteca per i bambini fino a sei anni",
+        "description": "Magia di Carta nasce in via Crispi 20A. All’inaugurazione del 14 dicembre sarà possibile ritirare la tessera e partecipare alle letture.",
+        "image": "/assets/images/editorial-auto/savona-biblioteca-prima-infanzia-magia-di-carta-lavagnola-14-12-2026-v1850-800.webp"
+      },
+      "ticketUrl": null,
+      "end": null
     }
   ]
 }
