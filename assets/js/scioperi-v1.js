@@ -184,7 +184,8 @@
       const allRegionEvents = state.current.filter(event => event.regions.includes(region.slug));
       const filtered = sorted(state.filtered.filter(event => event.regions.includes(region.slug)));
       $('.region-count', item).textContent = plural(filtered.length, 'sciopero', 'scioperi');
-      $('.region-next', item).textContent = filtered.length ? `Prossimo: ${shortDate(filtered[0])}` : 'Nessuna data nei risultati';
+      const nextActive = filtered.find(event => !['revocato','rinviato','sospeso','annullato'].includes(event.status));
+      $('.region-next', item).textContent = nextActive ? `Prossimo: ${shortDate(nextActive)}` : 'Nessuno sciopero attivo nei risultati';
       const panel = $('.region-panel', item);
       if (filtered.length) panel.innerHTML = `<div class="events-list">${filtered.map(event => eventCard(event, `region-${region.slug}`)).join('')}</div>`;
       else if (!allRegionEvents.length) panel.innerHTML = empty('Al momento non risultano scioperi programmati per questa regione.');
