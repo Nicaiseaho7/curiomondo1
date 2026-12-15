@@ -1,5 +1,5 @@
 {
-  "lastVerified": "2026-12-14T01:07:28+01:00",
+  "lastVerified": "2026-12-15T01:04:22+01:00",
   "items": [
     {
       "id": "ape-sociale-domanda-30-novembre-2026",
@@ -1203,6 +1203,106 @@
       "allDay": false,
       "status": "attiva",
       "lastVerified": "2026-12-14T01:07:28+01:00"
+    },
+    {
+      "id": "ebitemp-rimborso-abbonamenti-extraurbani-31-gennaio-2027",
+      "slug": "ebitemp-rimborso-abbonamenti-extraurbani-31-gennaio-2027",
+      "title": "Ebitemp: rimborso degli abbonamenti extraurbani scaduti nel 2026",
+      "shortTitle": "Rimborso abbonamenti Ebitemp",
+      "summary": "Il 31 gennaio 2027 scade la richiesta di rimborso per gli abbonamenti extraurbani nominativi la cui validità è terminata nel 2026. Conta la scadenza dell’abbonamento, non la data di acquisto.",
+      "sourceUrl": "https://ebitemp.it/prestazioni/trasporto/trasporto-extraurbano",
+      "sourceName": "Ebitemp",
+      "audience": "Lavoratrici e lavoratori in somministrazione",
+      "region": "Tutta Italia",
+      "how": "Invia la domanda tramite MyEbitemp, anche con l’assistenza di uno sportello sindacale. Allega le ricevute nominative o, se non disponibili, un riepilogo rilasciato dal gestore. Se presenti a gennaio una richiesta per mensili dell’anno precedente, vale come una delle quattro richieste del nuovo anno.",
+      "requirements": [
+        "Comune di lavoro diverso da quello di residenza o domicilio",
+        "Alla prima richiesta, almeno 30 giorni di contratto incluse le proroghe; nei mesi successivi, almeno 7 giorni consecutivi di contratto",
+        "Abbonamenti extraurbani nominativi mensili, plurimensili o annuali pagati dal richiedente; almeno 70 euro cumulativi per richiesta",
+        "Biglietti singoli, carnet e abbonamenti settimanali esclusi"
+      ],
+      "articles": [],
+      "amount": "Fino al costo sostenuto, con tetti di 180 euro al mese e 1.440 euro l’anno",
+      "dateType": "scadenza",
+      "category": "Bonus",
+      "date": "2027-01-31T23:59:59+01:00",
+      "allDay": true,
+      "status": "attiva",
+      "lastVerified": "2026-12-15T01:04:22+01:00"
+    },
+    {
+      "id": "servizio-civile-delegati-candidature-28-dicembre-2026",
+      "slug": "servizio-civile-delegati-candidature-28-dicembre-2026",
+      "title": "Servizio civile universale: proroga per candidarsi a delegato",
+      "shortTitle": "Delegati del Servizio civile",
+      "summary": "Il Dipartimento ha spostato dal 14 dicembre al 28 dicembre 2026, ore 15:00, il termine per candidarsi a delegato delle Regioni, delle Province autonome e dell’estero. La procedura riguarda la rappresentanza dei volontari, non l’accesso al Servizio civile.",
+      "sourceUrl": "https://www.politichegiovanili.gov.it/comunicazione/news/2026/12/proroga-candidature/",
+      "sourceName": "Dipartimento per le Politiche Giovanili e il Servizio Civile Universale",
+      "audience": "Operatori volontari del Servizio civile universale",
+      "region": "Tutta Italia",
+      "how": "Presenta candidatura e programma attraverso la piattaforma EVOL. Per le altre tappe consulta il calendario aggiornato nell’avviso di proroga.",
+      "requirements": [
+        "Essere operatore volontario del Servizio civile universale in servizio il 16 novembre 2026",
+        "Presentare il programma con la candidatura"
+      ],
+      "articles": [],
+      "amount": null,
+      "dateType": "scadenza",
+      "category": "Altro",
+      "date": "2026-12-28T15:00:00+01:00",
+      "allDay": false,
+      "status": "attiva",
+      "lastVerified": "2026-12-15T01:04:22+01:00"
+    },
+    {
+      "id": "rigenerazioni-fase-3-candidature-21-dicembre-2026",
+      "slug": "rigenerazioni-fase-3-candidature-21-dicembre-2026",
+      "title": "RiGenerazioni, fase 3: scadenza per i progetti esecutivi",
+      "shortTitle": "RiGenerazioni, fase 3",
+      "summary": "Il 21 dicembre alle 12:00 chiude la fase di candidatura per il finanziamento dei progetti. La procedura è riservata ai capofila che hanno superato la fase 1 e completato la fase 2.",
+      "sourceUrl": "https://www.sportesalute.eu/rigenerazioni/avviso-pubblico.html",
+      "sourceName": "Sport e Salute e Dipartimento per le Politiche Giovanili",
+      "audience": "Enti del Terzo Settore ammessi alla fase 3",
+      "region": "Tutta Italia",
+      "how": "Il capofila trasmette il progetto esecutivo e gli allegati tramite la piattaforma Bandi di Sport e Salute.",
+      "requirements": [
+        "Associazione o fondazione iscritta al RUNTS, con proposta ammessa nella fase 1 e percorso di accompagnamento della fase 2 completato",
+        "Partenariato di almeno tre soggetti, compreso il capofila",
+        "Progetto di durata da 18 a 24 mesi con attività gratuite rivolte a giovani tra i 14 e i 35 anni"
+      ],
+      "articles": [],
+      "amount": "Da 150.000 a 250.000 euro per progetto",
+      "dateType": "scadenza",
+      "category": "Altro",
+      "date": "2026-12-21T12:00:00+01:00",
+      "allDay": false,
+      "status": "attiva",
+      "lastVerified": "2026-12-15T01:04:22+01:00"
+    },
+    {
+      "id": "vigili-del-fuoco-15-ispettori-antincendi-13-gennaio-2027",
+      "slug": "vigili-del-fuoco-15-ispettori-antincendi-13-gennaio-2027",
+      "title": "Vigili del fuoco: domande per 15 ispettori antincendi",
+      "shortTitle": "15 ispettori antincendi",
+      "summary": "Il concorso pubblico per esami mette a disposizione 15 posti nel Corpo nazionale dei vigili del fuoco. Il termine pubblicato su inPA è il 13 gennaio 2027 alle 23:59.",
+      "sourceUrl": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9fae75b23d07472e96ee7058d94ef895",
+      "sourceName": "Ministero dell’Interno – Dipartimento dei Vigili del Fuoco (inPA)",
+      "audience": "Laureati in ingegneria o architettura",
+      "region": "Tutta Italia",
+      "how": "Presenta domanda sul portale Concorsi online dei Vigili del Fuoco con SPID o CIE, secondo le modalità del bando.",
+      "requirements": [
+        "Laurea in una delle classi di ingegneria o architettura ammesse dall’articolo 2 del bando",
+        "Abilitazione professionale attinente al titolo",
+        "Cittadinanza italiana e altri requisiti di partecipazione indicati nel bando"
+      ],
+      "articles": [],
+      "amount": "15 posti",
+      "dateType": "scadenza",
+      "category": "Concorsi",
+      "date": "2027-01-13T23:59:00+01:00",
+      "allDay": false,
+      "status": "attiva",
+      "lastVerified": "2026-12-15T01:04:22+01:00"
     }
   ]
 }

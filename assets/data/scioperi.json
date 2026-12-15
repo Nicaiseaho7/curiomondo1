@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "meta": {
     "timezone": "Europe/Rome",
-    "lastVerified": "2026-12-14T01:07:28+01:00",
-    "verificationLabel": "Ultimo aggiornamento da fonti ufficiali: 14/12/2026 alle 01:07 (ora italiana)",
+    "lastVerified": "2026-12-15T01:04:22+01:00",
+    "verificationLabel": "Ultimo aggiornamento da fonti ufficiali: 15/12/2026 alle 01:04 (ora italiana)",
     "dataPolicy": "Sono pubblicati soltanto dati riscontrati in calendari o comunicazioni ufficiali. I campi non disponibili sono indicati come Non comunicato.",
     "officialSources": [
       {
@@ -1745,7 +1745,7 @@
       "services": "Personale operativo equipaggi società Italo NTV",
       "organizations": "UILT-UIL",
       "status": "proclamato",
-      "guarantees": "Per il 16 dicembre Italo ha pubblicato l’elenco ufficiale. Controllare il numero del treno e la colonna Note: alcune corse sono garantite soltanto su parte della tratta.",
+      "guarantees": "Controlla il numero del treno e la colonna Note del PDF: alcune corse sono garantite solo su una parte del percorso. Se la tua corsa non è garantita, Italo consente di spostarti gratis su un treno garantito: usa «Modifica il tuo viaggio» nell’avviso del 16–17 dicembre sul sito Italo.",
       "national": true,
       "regions": [
         "abruzzo",
@@ -1769,7 +1769,7 @@
         "valle-d-aosta",
         "veneto"
       ],
-      "verifiedAt": "2026-12-13T01:04:29+01:00",
+      "verifiedAt": "2026-12-15T01:04:22+01:00",
       "source": {
         "label": "Italo – elenco ufficiale dei treni garantiti del 16 dicembre",
         "url": "https://www.italotreno.com/-/media/Images/content/pdf/sciopero/2026/12/lista-garantiti-161226-b.pdf"
@@ -1790,7 +1790,7 @@
       "services": "Personale società Italo NTV",
       "organizations": "FILT-CGIL / FIT-CISL / UGL Ferrovieri",
       "status": "proclamato",
-      "guarantees": "Per il 16 dicembre Italo ha pubblicato l’elenco ufficiale. Controllare il numero del treno e la colonna Note: alcune corse sono garantite soltanto su parte della tratta.",
+      "guarantees": "Controlla il numero del treno e la colonna Note del PDF: alcune corse sono garantite solo su una parte del percorso. Se la tua corsa non è garantita, Italo consente di spostarti gratis su un treno garantito: usa «Modifica il tuo viaggio» nell’avviso del 16–17 dicembre sul sito Italo.",
       "national": true,
       "regions": [
         "abruzzo",
@@ -1814,7 +1814,7 @@
         "valle-d-aosta",
         "veneto"
       ],
-      "verifiedAt": "2026-12-13T01:04:29+01:00",
+      "verifiedAt": "2026-12-15T01:04:22+01:00",
       "source": {
         "label": "Italo – elenco ufficiale dei treni garantiti del 16 dicembre",
         "url": "https://www.italotreno.com/-/media/Images/content/pdf/sciopero/2026/12/lista-garantiti-161226-b.pdf"
@@ -1823,7 +1823,7 @@
     },
     {
       "id": "mit-2026-12-16-air-campania-napoli",
-      "title": "Sciopero del personale Air Campania di Napoli",
+      "title": "Sciopero del personale Air Campania",
       "startDate": "2026-12-16",
       "endDate": "2026-12-16",
       "startsAt": "2026-12-16T00:00:00+01:00",
@@ -1831,8 +1831,8 @@
       "scheduleText": "24 ore",
       "sector": "tpl",
       "sectorLabel": "Trasporto pubblico locale",
-      "territory": "Napoli",
-      "services": "Servizi Air Campania: possibili riduzioni fuori dalle fasce di garanzia.",
+      "territory": "Rete Air Campania",
+      "services": "L’avviso aziendale riguarda il personale Air Campania e non è limitato alle corse di Napoli. Possibili riduzioni del servizio fuori dalle fasce di garanzia.",
       "organizations": "OSR FILT-CGIL / FIT-CISL / UILT-UIL / UGL / FAISA-CISAL",
       "status": "proclamato",
       "guarantees": "Fasce garantite comunicate dall’azienda: 06:00–08:00, 13:00–15:00 e 17:00–19:00. Per il personale viaggiante e turnista lo sciopero riguarda l’intero turno, salvo queste fasce; per il restante personale riguarda l’intero turno.",
@@ -1840,7 +1840,7 @@
       "regions": [
         "campania"
       ],
-      "verifiedAt": "2026-12-12T01:08:11+01:00",
+      "verifiedAt": "2026-12-15T01:04:22+01:00",
       "source": {
         "label": "Avviso ufficiale Air Campania dell’11 dicembre",
         "url": "https://aircampania.it/avviso-di-sciopero-avpubco/"
@@ -1913,7 +1913,7 @@
       "services": "Personale operativo equipaggi società Italo NTV",
       "organizations": "UILT-UIL",
       "status": "proclamato",
-      "guarantees": "Per il 16 dicembre Italo ha pubblicato l’elenco ufficiale. Controllare il numero del treno e la colonna Note: alcune corse sono garantite soltanto su parte della tratta.",
+      "guarantees": "Controlla il numero del treno e la colonna Note del PDF: alcune corse sono garantite solo su una parte del percorso. Se la tua corsa non è garantita, Italo consente di spostarti gratis su un treno garantito: usa «Modifica il tuo viaggio» nell’avviso del 16–17 dicembre sul sito Italo.",
       "national": true,
       "regions": [
         "abruzzo",
@@ -1937,7 +1937,7 @@
         "valle-d-aosta",
         "veneto"
       ],
-      "verifiedAt": "2026-12-13T01:04:29+01:00",
+      "verifiedAt": "2026-12-15T01:04:22+01:00",
       "source": {
         "label": "Italo – elenco ufficiale dei treni garantiti del 16 dicembre",
         "url": "https://www.italotreno.com/-/media/Images/content/pdf/sciopero/2026/12/lista-garantiti-161226-b.pdf"
