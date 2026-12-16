@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Europe/Rome",
-  "lastVerified": "2026-12-15T22:45:00+01:00",
+  "lastVerified": "2026-12-16T01:03:00+01:00",
   "disclaimer": "Date, orari e disponibilità possono cambiare. Prima dell'acquisto verifica sempre la pagina ufficiale del promotore o della biglietteria autorizzata.",
   "events": [
     {
@@ -31700,6 +31700,69 @@
         "description": "Il coro diretto da Marco Gemmani è atteso in Duomo il 18 dicembre alle 21, nel quarto centenario della nascita del compositore.",
         "image": "/assets/images/editorial-auto/mestre-duomo-concerto-natale-cappella-marciana-legrenzi-15-12-2026-v1857-800.webp"
       }
+    },
+    {
+      "end": null,
+      "featured": false,
+      "status": "annunciato",
+      "ticketStatus": "available",
+      "lastVerified": "2026-12-16T01:03:00+01:00",
+      "article": null,
+      "showTime": true,
+      "kind": "concerto",
+      "id": "john-lakin-friends-roma-2026-12-22",
+      "artist": "John Lakin & Friends",
+      "tour": "Roma Gospel Festival 2026",
+      "start": "2026-12-22T20:00:00+01:00",
+      "city": "Roma",
+      "province": "RM",
+      "region": "Lazio",
+      "venue": "Auditorium Parco della Musica – Sala Sinopoli",
+      "genre": "Gospel",
+      "sourceUrl": "https://www.auditorium.com/it/event/john-lakin-friends/",
+      "ticketUrl": "https://www.auditorium.com/it/event/john-lakin-friends/"
+    },
+    {
+      "end": null,
+      "featured": false,
+      "status": "annunciato",
+      "ticketStatus": "available",
+      "lastVerified": "2026-12-16T01:03:00+01:00",
+      "article": null,
+      "showTime": true,
+      "kind": "concerto",
+      "id": "new-york-city-gospel-choir-roma-2026-12-23",
+      "artist": "The New York City Gospel Choir",
+      "tour": "Roma Gospel Festival 2026",
+      "start": "2026-12-23T20:00:00+01:00",
+      "city": "Roma",
+      "province": "RM",
+      "region": "Lazio",
+      "venue": "Auditorium Parco della Musica – Sala Sinopoli",
+      "genre": "Gospel",
+      "sourceUrl": "https://www.auditorium.com/it/event/the-new-york-city-gospel-choir/",
+      "ticketUrl": "https://www.auditorium.com/it/event/the-new-york-city-gospel-choir/"
+    },
+    {
+      "end": null,
+      "featured": false,
+      "status": "annunciato",
+      "ticketStatus": "available",
+      "lastVerified": "2026-12-16T01:03:00+01:00",
+      "article": null,
+      "showTime": true,
+      "kind": "concerto",
+      "id": "vincent-tharpe-kenosis-roma-2027-01-01",
+      "artist": "Vincent Tharpe & Kenosis",
+      "tour": "Roma Gospel Festival 2026",
+      "start": "2027-01-01T18:00:00+01:00",
+      "city": "Roma",
+      "province": "RM",
+      "region": "Lazio",
+      "venue": "Auditorium Parco della Musica – Sala Sinopoli",
+      "genre": "Gospel",
+      "sourceUrl": "https://www.auditorium.com/it/event/vincent-tharpe-kenosis-2/",
+      "ticketUrl": "https://www.auditorium.com/it/event/vincent-tharpe-kenosis-2/"
     }
   ]
 }
