@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Europe/Rome",
-  "lastVerified": "2026-12-16T22:04:01+01:00",
+  "lastVerified": "2026-12-16T22:06:48+01:00",
   "disclaimer": "Date, orari e disponibilità possono cambiare. Prima dell'acquisto verifica sempre la pagina ufficiale del promotore o della biglietteria autorizzata.",
   "events": [
     {
@@ -31996,6 +31996,136 @@
         "title": "«Orlando» di Virginia Woolf diventa una commedia al Teatro delle Muse",
         "description": "Dopo l’anteprima del 16 dicembre, Marche Teatro porta l’adattamento di Giuseppe Dipasquale in stagione dal 17 al 20.",
         "image": "/assets/images/editorial-auto/2026/12/16/ancona-teatro-muse-orlando-commedia-woolf-dipasquale-16-12-2026-v1860-800.webp"
+      }
+    },
+    {
+      "id": "roma-cinecitta-aperta-2026-12-18",
+      "kind": "evento",
+      "artist": "Cinecittà Aperta",
+      "tour": "Evento culturale",
+      "start": "2026-12-18T18:00:00+01:00",
+      "end": "2026-12-20T21:00:00+01:00",
+      "showTime": true,
+      "city": "Roma",
+      "province": "RM",
+      "region": "Lazio",
+      "venue": "Studi di Cinecittà, via Tuscolana 1055",
+      "genre": "Evento culturale",
+      "status": "programmato",
+      "ticketStatus": "unknown",
+      "sourceUrl": "https://www.turismoroma.it/it/eventi/cinecitt%C3%A0-aperta-gli-studi-di-tuscolana-aperti-gratuitamente-tre-serate",
+      "ticketUrl": null,
+      "featured": false,
+      "lastVerified": "2026-12-16T22:06:48+01:00",
+      "article": {
+        "url": "/notizie/roma-cinecitta-aperta-tre-serate-gratuite-16-12-2026.html",
+        "title": "Cinecittà apre gratis al pubblico per tre sere dal 18 dicembre",
+        "description": "A Roma il nuovo parco d’ingresso e gli spazi museali si visitano dalle 18 alle 21. Si entra fino alle 20, a capienza disponibile.",
+        "image": "/assets/images/editorial-auto/2026/12/16/roma-cinecitta-aperta-tre-serate-gratuite-16-12-2026-v1861-800.webp"
+      }
+    },
+    {
+      "id": "pavia-francesco-guccini-il-maestrone-2026-12-19",
+      "kind": "evento",
+      "artist": "Francesco Guccini il maestrone",
+      "tour": "Evento culturale",
+      "start": "2026-12-19T21:00:00+01:00",
+      "end": null,
+      "showTime": true,
+      "city": "Pavia",
+      "province": "PV",
+      "region": "Lombardia",
+      "venue": "Biblioteca Universitaria, Strada Nuova 65",
+      "genre": "Evento culturale",
+      "status": "programmato",
+      "ticketStatus": "unknown",
+      "sourceUrl": "https://biblioteche.cultura.gov.it/it/calendario-eventi/evento/Il-Maestrone/",
+      "ticketUrl": null,
+      "featured": false,
+      "lastVerified": "2026-12-16T22:06:48+01:00",
+      "article": {
+        "url": "/notizie/pavia-biblioteca-universitaria-omaggio-guccini-16-12-2026.html",
+        "title": "Pavia, l’omaggio a Guccini alla Biblioteca Universitaria",
+        "description": "Sabato 19 dicembre parole e musica dal vivo con Matteo e Cristiano Callegari e la violinista Maddalena Gallotti.",
+        "image": "/assets/images/editorial-auto/2026/12/16/pavia-biblioteca-universitaria-omaggio-guccini-16-12-2026-v1861-800.webp"
+      }
+    },
+    {
+      "id": "caserta-apertura-serale-con-gran-ballo-a-corte-2026-12-19",
+      "kind": "evento",
+      "artist": "Apertura serale con Gran ballo a corte",
+      "tour": "Evento culturale",
+      "start": "2026-12-19T19:15:00+01:00",
+      "end": "2026-12-19T23:15:00+01:00",
+      "showTime": true,
+      "city": "Caserta",
+      "province": "CE",
+      "region": "Campania",
+      "venue": "Appartamenti Reali, Reggia di Caserta",
+      "genre": "Evento culturale",
+      "status": "programmato",
+      "ticketStatus": "unknown",
+      "sourceUrl": "https://reggiadicaserta.cultura.gov.it/event/apertura-straordinaria-serale-degli-appartamenti-reali/",
+      "ticketUrl": null,
+      "featured": false,
+      "lastVerified": "2026-12-16T22:06:48+01:00",
+      "article": {
+        "url": "/notizie/caserta-reggia-apertura-serale-gran-ballo-16-12-2026.html",
+        "title": "Reggia di Caserta, sabato apertura serale con il Gran ballo",
+        "description": "Il 19 dicembre gli Appartamenti Reali aprono alle 19.15. Ultimo ingresso dall’esterno alle 22 e chiusura del museo alle 23.15.",
+        "image": "/assets/images/editorial-auto/2026/12/16/caserta-reggia-apertura-serale-gran-ballo-16-12-2026-v1861-800.webp"
+      }
+    },
+    {
+      "id": "milano-on-the-road-mimmo-rotella-2026-12-19",
+      "kind": "evento",
+      "artist": "On the Road – Mimmo Rotella",
+      "tour": "Evento culturale",
+      "start": "2026-12-19T00:00:00+01:00",
+      "end": "2027-03-28T23:59:59+02:00",
+      "showTime": false,
+      "city": "Milano",
+      "province": "MI",
+      "region": "Lombardia",
+      "venue": "Fabbrica del Vapore, Spazio Messina",
+      "genre": "Evento culturale",
+      "status": "programmato",
+      "ticketStatus": "unknown",
+      "sourceUrl": "https://www.fabbricadelvapore.org/web/fabbrica-del-vapore/w/on-the-road-mimmo-rotella",
+      "ticketUrl": null,
+      "featured": false,
+      "lastVerified": "2026-12-16T22:06:48+01:00",
+      "article": {
+        "url": "/notizie/milano-fabbrica-vapore-mimmo-rotella-on-the-road-16-12-2026.html",
+        "title": "Milano, i manifesti di Mimmo Rotella alla Fabbrica del Vapore",
+        "description": "«On the Road» apre sabato 19 nello Spazio Messina: circa cinquanta opere raccontano l’arte dello strappo.",
+        "image": "/assets/images/editorial-auto/2026/12/16/milano-fabbrica-vapore-mimmo-rotella-on-the-road-16-12-2026-v1861-800.webp"
+      }
+    },
+    {
+      "id": "codroipo-nicola-benois-scenografo-del-novecento-2026-12-19",
+      "kind": "evento",
+      "artist": "Nicola Benois scenografo del Novecento",
+      "tour": "Evento culturale",
+      "start": "2026-12-19T00:00:00+01:00",
+      "end": "2027-04-04T23:59:59+02:00",
+      "showTime": false,
+      "city": "Codroipo",
+      "province": "UD",
+      "region": "Friuli Venezia Giulia",
+      "venue": "Villa Manin, Passariano",
+      "genre": "Evento culturale",
+      "status": "programmato",
+      "ticketStatus": "unknown",
+      "sourceUrl": "https://www.villamanin.it/evento/nicola-benois-scenografo-del-novecento/",
+      "ticketUrl": null,
+      "featured": false,
+      "lastVerified": "2026-12-16T22:06:48+01:00",
+      "article": {
+        "url": "/notizie/villa-manin-nicola-benois-scenografia-scala-16-12-2026.html",
+        "title": "Villa Manin racconta il teatro del Novecento attraverso Nicola Benois",
+        "description": "A Passariano undici sale tra bozzetti, costumi e foto d’epoca. Il percorso apre al pubblico sabato 19 dicembre.",
+        "image": "/assets/images/editorial-auto/2026/12/16/villa-manin-nicola-benois-scenografia-scala-16-12-2026-v1861-800.webp"
       }
     }
   ]
