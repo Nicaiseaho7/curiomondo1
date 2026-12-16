@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Europe/Rome",
-  "lastVerified": "2026-12-16T18:34:47+01:00",
+  "lastVerified": "2026-12-16T22:04:01+01:00",
   "disclaimer": "Date, orari e disponibilità possono cambiare. Prima dell'acquisto verifica sempre la pagina ufficiale del promotore o della biglietteria autorizzata.",
   "events": [
     {
@@ -31892,6 +31892,110 @@
         "title": "Capodimonte dedica a Francesco Solimena la sua prima grande monografica",
         "description": "La mostra presentata il 16 dicembre apre al pubblico giovedì: al primo piano del museo napoletano più di 70 opere, con prestiti europei.",
         "image": "/assets/images/editorial-auto/2026/12/16/napoli-capodimonte-francesco-solimena-mostra-16-12-2026-v1858-800.webp"
+      }
+    },
+    {
+      "id": "piacenza-1336-dalla-selva-alla-luce-2026-12-18",
+      "kind": "evento",
+      "artist": "1336. Dalla selva alla luce",
+      "tour": "Evento culturale",
+      "start": "2026-12-18T00:00:00+01:00",
+      "end": "2027-04-18T23:59:59+02:00",
+      "showTime": false,
+      "city": "Piacenza",
+      "province": "PC",
+      "region": "Emilia-Romagna",
+      "venue": "XNL Piacenza",
+      "genre": "Evento culturale",
+      "status": "programmato",
+      "ticketStatus": "unknown",
+      "sourceUrl": "https://xnlpiacenza.it/event/1336-dalla-selva-alla-luce/",
+      "ticketUrl": null,
+      "featured": false,
+      "lastVerified": "2026-12-16T22:04:01+01:00",
+      "article": {
+        "url": "/notizie/piacenza-xnl-dante-codice-landiano-16-12-2026.html",
+        "title": "Piacenza espone il Codice Landiano, la più antica Commedia datata",
+        "description": "Il manoscritto del 1336 è al centro della mostra «Dalla selva alla luce» a XNL dal 18 dicembre.",
+        "image": "/assets/images/editorial-auto/2026/12/16/piacenza-xnl-dante-codice-landiano-16-12-2026-v1860-800.webp"
+      }
+    },
+    {
+      "id": "roma-frontiere-la-geopolitica-dell-architettura-2026-12-18",
+      "kind": "evento",
+      "artist": "Frontiere. La geopolitica dell’architettura",
+      "tour": "Evento culturale",
+      "start": "2026-12-18T00:00:00+01:00",
+      "end": "2027-04-25T23:59:59+02:00",
+      "showTime": false,
+      "city": "Roma",
+      "province": "RM",
+      "region": "Lazio",
+      "venue": "MAXXI, galleria KME",
+      "genre": "Evento culturale",
+      "status": "programmato",
+      "ticketStatus": "unknown",
+      "sourceUrl": "https://www.maxxi.art/events/frontiere-la-geopolitica-dellarchitettura/",
+      "ticketUrl": null,
+      "featured": false,
+      "lastVerified": "2026-12-16T22:04:01+01:00",
+      "article": {
+        "url": "/notizie/roma-maxxi-frontiere-geopolitica-architettura-16-12-2026.html",
+        "title": "Roma, al MAXXI «Frontiere» esplora come cambia l’architettura",
+        "description": "Mostra dal 18 dicembre nella galleria KME. Giovedì l’incontro con curatori e progettisti, gratuito con prenotazione.",
+        "image": "/assets/images/editorial-auto/2026/12/16/roma-maxxi-frontiere-geopolitica-architettura-16-12-2026-v1860-800.webp"
+      }
+    },
+    {
+      "id": "ragusa-di-carte-e-di-immagini-inaugurazione-archivio-di-stato-2026-12-19",
+      "kind": "evento",
+      "artist": "Di carte e di immagini – inaugurazione Archivio di Stato",
+      "tour": "Evento culturale",
+      "start": "2026-12-19T17:30:00+01:00",
+      "end": "2026-12-19T21:30:00+01:00",
+      "showTime": true,
+      "city": "Ragusa",
+      "province": "RG",
+      "region": "Sicilia",
+      "venue": "Archivio di Stato, viale del Fante 10",
+      "genre": "Evento culturale",
+      "status": "programmato",
+      "ticketStatus": "unknown",
+      "sourceUrl": "https://archivi.cultura.gov.it/archivio-notizie/notizia?cHash=a55ebdbe23e600a431ff466cdc763758&tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=2936",
+      "ticketUrl": null,
+      "featured": false,
+      "lastVerified": "2026-12-16T22:04:01+01:00",
+      "article": {
+        "url": "/notizie/ragusa-archivio-stato-nuovi-locali-16-12-2026.html",
+        "title": "Ragusa, l’Archivio di Stato apre nuovi locali accessibili al piano strada",
+        "description": "Sabato 19 dicembre inaugurazione alle 17.30 in viale del Fante, con visita straordinaria e una mostra documentaria.",
+        "image": "/assets/images/editorial-auto/2026/12/16/ragusa-archivio-stato-nuovi-locali-16-12-2026-v1860-800.webp"
+      }
+    },
+    {
+      "id": "ancona-orlando-la-commedia-2026-12-17",
+      "kind": "evento",
+      "artist": "Orlando, la commedia",
+      "tour": "Teatro",
+      "start": "2026-12-17T20:30:00+01:00",
+      "end": "2026-12-20T18:00:00+01:00",
+      "showTime": true,
+      "city": "Ancona",
+      "province": "AN",
+      "region": "Marche",
+      "venue": "Teatro delle Muse",
+      "genre": "Teatro",
+      "status": "programmato",
+      "ticketStatus": "unknown",
+      "sourceUrl": "https://www.comune.ancona.it/it/eventi/730982",
+      "ticketUrl": null,
+      "featured": false,
+      "lastVerified": "2026-12-16T22:04:01+01:00",
+      "article": {
+        "url": "/notizie/ancona-teatro-muse-orlando-commedia-woolf-dipasquale-16-12-2026.html",
+        "title": "«Orlando» di Virginia Woolf diventa una commedia al Teatro delle Muse",
+        "description": "Dopo l’anteprima del 16 dicembre, Marche Teatro porta l’adattamento di Giuseppe Dipasquale in stagione dal 17 al 20.",
+        "image": "/assets/images/editorial-auto/2026/12/16/ancona-teatro-muse-orlando-commedia-woolf-dipasquale-16-12-2026-v1860-800.webp"
       }
     }
   ]
