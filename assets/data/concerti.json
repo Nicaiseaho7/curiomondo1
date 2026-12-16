@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Europe/Rome",
-  "lastVerified": "2026-12-16T01:03:00+01:00",
+  "lastVerified": "2026-12-16T18:34:47+01:00",
   "disclaimer": "Date, orari e disponibilità possono cambiare. Prima dell'acquisto verifica sempre la pagina ufficiale del promotore o della biglietteria autorizzata.",
   "events": [
     {
@@ -31763,6 +31763,136 @@
       "genre": "Gospel",
       "sourceUrl": "https://www.auditorium.com/it/event/vincent-tharpe-kenosis-2/",
       "ticketUrl": "https://www.auditorium.com/it/event/vincent-tharpe-kenosis-2/"
+    },
+    {
+      "id": "roma-la-mosca-verdolina-2026-12-17",
+      "kind": "evento",
+      "artist": "La mosca verdolina",
+      "tour": "Teatro",
+      "start": "2026-12-17T00:00:00+01:00",
+      "end": "2027-01-06T23:59:59+01:00",
+      "showTime": false,
+      "city": "Roma",
+      "province": "RM",
+      "region": "Lazio",
+      "venue": "Teatro Torlonia",
+      "genre": "Teatro",
+      "status": "programmato",
+      "ticketStatus": "unknown",
+      "sourceUrl": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-torlonia/la-mosca-verdolina/",
+      "ticketUrl": null,
+      "featured": false,
+      "lastVerified": "2026-12-16T18:34:47+01:00",
+      "article": {
+        "url": "/notizie/roma-teatro-torlonia-mosca-verdolina-giorgio-parisi-16-12-2026.html",
+        "title": "Roma, la «Mosca Verdolina» di Giorgio Parisi arriva al Teatro Torlonia",
+        "description": "Dal 17 dicembre al 6 gennaio uno spettacolo dai cinque anni, tra esperimenti, animali parlanti e domande da fare insieme.",
+        "image": "/assets/images/editorial-auto/2026/12/16/roma-teatro-torlonia-mosca-verdolina-giorgio-parisi-16-12-2026-v1858-800.webp"
+      }
+    },
+    {
+      "id": "reggio-calabria-il-pithos-di-polistena-2026-12-18",
+      "kind": "evento",
+      "artist": "Il pithos di Polistena",
+      "tour": "Mostra",
+      "start": "2026-12-18T00:00:00+01:00",
+      "end": "2027-04-18T23:59:59+02:00",
+      "showTime": false,
+      "city": "Reggio Calabria",
+      "province": "RC",
+      "region": "Calabria",
+      "venue": "Museo Archeologico Nazionale",
+      "genre": "Mostra",
+      "status": "programmato",
+      "ticketStatus": "unknown",
+      "sourceUrl": "https://museoarcheologicoreggiocalabria.cultura.gov.it/eventi/il-pithos-di-polistena-dallo-scavo-alla-valorizzazione/",
+      "ticketUrl": null,
+      "featured": false,
+      "lastVerified": "2026-12-16T18:34:47+01:00",
+      "article": {
+        "url": "/notizie/reggio-calabria-marrc-pithos-polistena-16-12-2026.html",
+        "title": "Reggio Calabria, il museo archeologico espone il pithos di Polistena",
+        "description": "Il grande recipiente dell’età del Bronzo, trovato nel 2020, si vedrà da venerdì insieme ai reperti del suo contesto.",
+        "image": "/assets/images/editorial-auto/2026/12/16/reggio-calabria-marrc-pithos-polistena-16-12-2026-v1858-800.webp"
+      }
+    },
+    {
+      "id": "bologna-the-house-of-the-milky-way-2026-12-16",
+      "kind": "evento",
+      "artist": "The House of the Milky Way",
+      "tour": "Mostra",
+      "start": "2026-12-16T00:00:00+01:00",
+      "end": "2027-03-14T23:59:59+01:00",
+      "showTime": false,
+      "city": "Bologna",
+      "province": "BO",
+      "region": "Emilia-Romagna",
+      "venue": "Collezione di Zoologia, via Selmi 3",
+      "genre": "Mostra",
+      "status": "programmato",
+      "ticketStatus": "unknown",
+      "sourceUrl": "https://sma.unibo.it/it/agenda/the-house-of-the-milky-way-mostra-1/",
+      "ticketUrl": null,
+      "featured": false,
+      "lastVerified": "2026-12-16T18:34:47+01:00",
+      "article": {
+        "url": "/notizie/bologna-zoologia-house-milky-way-16-12-2026.html",
+        "title": "Una casa comune per la Via Lattea nella Collezione di Zoologia di Bologna",
+        "description": "L’installazione del duo Antonello Ghezzi e degli studenti dell’Ateneo è visitabile gratis dal 16 dicembre al 14 marzo.",
+        "image": "/assets/images/editorial-auto/2026/12/16/bologna-zoologia-house-milky-way-16-12-2026-v1858-800.webp"
+      }
+    },
+    {
+      "id": "verbania-mea-aqua-ignis-est-2026-12-17",
+      "kind": "evento",
+      "artist": "Mea aqua ignis est",
+      "tour": "Mostra",
+      "start": "2026-12-17T00:00:00+01:00",
+      "end": "2027-01-10T23:59:59+01:00",
+      "showTime": false,
+      "city": "Verbania",
+      "province": "VB",
+      "region": "Piemonte",
+      "venue": "Casa Ceretti",
+      "genre": "Mostra",
+      "status": "programmato",
+      "ticketStatus": "unknown",
+      "sourceUrl": "https://www.museodelpaesaggio.it/mostre/mea-aqua-ignis-est/",
+      "ticketUrl": null,
+      "featured": false,
+      "lastVerified": "2026-12-16T18:34:47+01:00",
+      "article": {
+        "url": "/notizie/verbania-museo-paesaggio-mea-aqua-ignis-16-12-2026.html",
+        "title": "A Verbania acqua e fuoco si incontrano nella mostra di Emilio Alberti",
+        "description": "Il Museo del Paesaggio presenta la personale a Casa Ceretti: dal 17 dicembre visite a ingresso libero fino al 10 gennaio.",
+        "image": "/assets/images/editorial-auto/2026/12/16/verbania-museo-paesaggio-mea-aqua-ignis-16-12-2026-v1858-800.webp"
+      }
+    },
+    {
+      "id": "napoli-francesco-solimena-napoli-seduce-l-europa-2026-12-17",
+      "kind": "evento",
+      "artist": "Francesco Solimena. Napoli seduce l’Europa",
+      "tour": "Mostra",
+      "start": "2026-12-17T00:00:00+01:00",
+      "end": "2027-05-09T23:59:59+02:00",
+      "showTime": false,
+      "city": "Napoli",
+      "province": "NA",
+      "region": "Campania",
+      "venue": "Museo e Real Bosco di Capodimonte",
+      "genre": "Mostra",
+      "status": "programmato",
+      "ticketStatus": "unknown",
+      "sourceUrl": "https://capodimonte.cultura.gov.it/mostra/francesco-solimena-napoli-seduce-leuropa/",
+      "ticketUrl": null,
+      "featured": false,
+      "lastVerified": "2026-12-16T18:34:47+01:00",
+      "article": {
+        "url": "/notizie/napoli-capodimonte-francesco-solimena-mostra-16-12-2026.html",
+        "title": "Capodimonte dedica a Francesco Solimena la sua prima grande monografica",
+        "description": "La mostra presentata il 16 dicembre apre al pubblico giovedì: al primo piano del museo napoletano più di 70 opere, con prestiti europei.",
+        "image": "/assets/images/editorial-auto/2026/12/16/napoli-capodimonte-francesco-solimena-mostra-16-12-2026-v1858-800.webp"
+      }
     }
   ]
 }
