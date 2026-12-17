@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Europe/Rome",
-  "lastVerified": "2026-12-17T20:03:37+01:00",
+  "lastVerified": "2026-12-18T00:26:35+01:00",
   "disclaimer": "Date, orari e disponibilità possono cambiare. Prima dell'acquisto verifica sempre la pagina ufficiale del promotore o della biglietteria autorizzata.",
   "events": [
     {
@@ -38910,6 +38910,64 @@
       "title": "Natale in Rosa con Alessandra Alessi",
       "description": "Domenica 20 dicembre due appuntamenti musicali distinti alla Grazia e in cattedrale.",
       "image": "/assets/images/editorial-auto/2026/12/17/caltanissetta-novena-canti-voci-luce-17-12-2026-v1872-800.webp",
+      "ticketStatus": "unknown"
+    },
+    {
+      "artist": "Cappella Musicale Maberini e Juvenes Cantores",
+      "start": "2026-12-19T18:30:00+01:00",
+      "end": null,
+      "city": "Sarzana",
+      "province": "SP",
+      "region": "Liguria",
+      "venue": "Cattedrale di Santa Maria Assunta",
+      "ticketUrl": "https://comune.sarzana.sp.it/vivere-il-comune/eventi/eventi-culturali/conceeto-natalizio-festival-incanto-armonico-magnificat.html",
+      "sourceUrl": "https://comune.sarzana.sp.it/vivere-il-comune/eventi/eventi-culturali/conceeto-natalizio-festival-incanto-armonico-magnificat.html",
+      "genre": "Musica classica",
+      "status": "annunciato",
+      "kind": "evento",
+      "id": "sarzana-magnificat-incanto-armonico",
+      "tour": "Magnificat – InCanto Armonico",
+      "showTime": true,
+      "featured": false,
+      "lastVerified": "2026-12-18T00:25:17+01:00",
+      "article": {
+        "url": "/notizie/sarzana-magnificat-incanto-armonico-18-12-2026.html",
+        "title": "Sarzana, il Magnificat di Vivaldi nella cattedrale",
+        "description": "Sabato 19 dicembre alle 18.30 la Cappella Maberini e gli Juvenes Cantores per il festival InCanto Armonico.",
+        "image": "/assets/images/editorial-auto/2026/12/18/sarzana-magnificat-incanto-armonico-18-12-2026-v1873-800.webp"
+      },
+      "title": "Magnificat – InCanto Armonico",
+      "description": "Sabato 19 dicembre alle 18.30 la Cappella Maberini e gli Juvenes Cantores per il festival InCanto Armonico.",
+      "image": "/assets/images/editorial-auto/2026/12/18/sarzana-magnificat-incanto-armonico-18-12-2026-v1873-800.webp",
+      "ticketStatus": "unknown"
+    },
+    {
+      "artist": "New York City Gospel Choir",
+      "start": "2026-12-18T21:00:00+01:00",
+      "end": null,
+      "city": "Cremona",
+      "province": "CR",
+      "region": "Lombardia",
+      "venue": "Teatro Amilcare Ponchielli",
+      "ticketUrl": "https://www.teatroponchielli.it/spettacolo/the-spirit-of-gospel-christmas/",
+      "sourceUrl": "https://www.teatroponchielli.it/spettacolo/the-spirit-of-gospel-christmas/",
+      "genre": "Gospel",
+      "status": "annunciato",
+      "kind": "evento",
+      "id": "cremona-ponchielli-gospel-medea",
+      "tour": "The Spirit of Gospel Christmas",
+      "showTime": true,
+      "featured": false,
+      "lastVerified": "2026-12-18T00:25:27+01:00",
+      "article": {
+        "url": "/notizie/cremona-ponchielli-gospel-medea-18-12-2026.html",
+        "title": "Cremona, il New York City Gospel Choir al Ponchielli per MEDeA",
+        "description": "Il concerto del 18 dicembre alle 21 sostiene le attività dell’associazione per le persone malate e le loro famiglie.",
+        "image": "/assets/images/editorial-auto/2026/12/18/cremona-ponchielli-gospel-medea-18-12-2026-v1873-800.webp"
+      },
+      "title": "The Spirit of Gospel Christmas",
+      "description": "Il concerto del 18 dicembre alle 21 sostiene le attività dell’associazione per le persone malate e le loro famiglie.",
+      "image": "/assets/images/editorial-auto/2026/12/18/cremona-ponchielli-gospel-medea-18-12-2026-v1873-800.webp",
       "ticketStatus": "unknown"
     }
   ]
