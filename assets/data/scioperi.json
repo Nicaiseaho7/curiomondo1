@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "meta": {
     "timezone": "Europe/Rome",
-    "lastVerified": "2026-12-15T01:04:22+01:00",
-    "verificationLabel": "Ultimo aggiornamento da fonti ufficiali: 15/12/2026 alle 01:04 (ora italiana)",
+    "lastVerified": "2026-12-17T01:05:58+01:00",
+    "verificationLabel": "Ultimo aggiornamento da fonti ufficiali: 17/12/2026 alle 01:05 (ora italiana)",
     "dataPolicy": "Sono pubblicati soltanto dati riscontrati in calendari o comunicazioni ufficiali. I campi non disponibili sono indicati come Non comunicato.",
     "officialSources": [
       {
@@ -1832,18 +1832,18 @@
       "sector": "tpl",
       "sectorLabel": "Trasporto pubblico locale",
       "territory": "Rete Air Campania",
-      "services": "L’avviso aziendale riguarda il personale Air Campania e non è limitato alle corse di Napoli. Possibili riduzioni del servizio fuori dalle fasce di garanzia.",
+      "services": "Il 15 dicembre Air Campania ha revocato lo sciopero di 24 ore previsto per il 16 dicembre. L’azienda ha confermato il servizio secondo la programmazione ordinaria.",
       "organizations": "OSR FILT-CGIL / FIT-CISL / UILT-UIL / UGL / FAISA-CISAL",
-      "status": "proclamato",
-      "guarantees": "Fasce garantite comunicate dall’azienda: 06:00–08:00, 13:00–15:00 e 17:00–19:00. Per il personale viaggiante e turnista lo sciopero riguarda l’intero turno, salvo queste fasce; per il restante personale riguarda l’intero turno.",
+      "status": "revocato",
+      "guarantees": "Non applicabili: sciopero revocato.",
       "national": false,
       "regions": [
         "campania"
       ],
-      "verifiedAt": "2026-12-15T01:04:22+01:00",
+      "verifiedAt": "2026-12-17T01:05:58+01:00",
       "source": {
-        "label": "Avviso ufficiale Air Campania dell’11 dicembre",
-        "url": "https://aircampania.it/avviso-di-sciopero-avpubco/"
+        "label": "Air Campania, avviso di revoca del 15 dicembre 2026",
+        "url": "https://aircampania.it/revocato-lo-sciopero-previsto-il-16-dicembre-2026/"
       },
       "article": null
     },

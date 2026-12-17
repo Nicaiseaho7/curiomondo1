@@ -1,5 +1,5 @@
 {
-  "lastVerified": "2026-12-16T01:03:00+01:00",
+  "lastVerified": "2026-12-17T01:05:58+01:00",
   "items": [
     {
       "id": "ape-sociale-domanda-30-novembre-2026",
@@ -177,12 +177,12 @@
       "slug": "carta-dedicata-a-te-attivazione-16-dicembre-2026",
       "title": "Carta Dedicata a te: termine per il primo acquisto",
       "shortTitle": "Carta Dedicata a te",
-      "summary": "Il primo acquisto va effettuato entro il 16 dicembre 2026 per non perdere il contributo di 500 euro relativo all’annualità 2026. La scadenza riguarda soltanto quella quota.",
+      "summary": "Il termine per il primo acquisto è scaduto il 16 dicembre 2026. Riguardava soltanto la quota 2026 da 500 euro, non l’annualità 2027.",
       "sourceUrl": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.date-e-scadenze-per-adi-auu-e-carta-dedicata-a-te-a-dicembre-2026.html",
       "sourceName": "INPS",
       "audience": "Famiglie",
       "region": "Tutta Italia",
-      "how": "Non serve presentare domanda: i beneficiari sono individuati automaticamente. Entro il 16 dicembre va effettuato almeno un acquisto con la carta; chi deve ancora ritirarla può rivolgersi all’ufficio postale con comunicazione del Comune, documento di identità e codice fiscale. La carta si usa per alimenti ammessi nei punti vendita aderenti; il ministero pubblica entrambi gli elenchi.",
+      "how": "Il primo acquisto doveva essere effettuato entro il 16 dicembre 2026 per non perdere la quota di quell’anno. Non era prevista una domanda: i beneficiari sono individuati automaticamente. Per informazioni sulla propria posizione, consultare l’INPS o rivolgersi al Comune.",
       "requirements": [
         "Essere stati individuati come beneficiari",
         "Avere ricevuto o ritirato la carta",
@@ -207,8 +207,8 @@
       "category": "Altro",
       "date": "2026-12-16T23:59:59+01:00",
       "allDay": true,
-      "status": "attiva",
-      "lastVerified": "2026-12-12T01:08:11+01:00"
+      "status": "chiusa",
+      "lastVerified": "2026-12-17T01:05:58+01:00"
     },
     {
       "id": "contributi-adozioni-internazionali-31-dicembre-2026",
@@ -1375,6 +1375,103 @@
       "allDay": false,
       "status": "attiva",
       "lastVerified": "2026-12-16T01:03:00+01:00"
+    },
+    {
+      "id": "cciaa-catanzaro-crotone-vibo-videosorveglianza-31-gennaio-2027",
+      "slug": "cciaa-catanzaro-crotone-vibo-videosorveglianza-31-gennaio-2027",
+      "title": "Calabria, contributi per la videosorveglianza delle imprese",
+      "shortTitle": "Contributi videosorveglianza in tre province",
+      "summary": "Domande dalle 12:00 del 17 dicembre 2026 alle 23:00 del 31 gennaio 2027, salvo esaurimento dei fondi. La Camera ha stanziato 120.000 euro.",
+      "sourceUrl": "https://czkrvv.camcom.it/bando-per-la-concessione-di-contributi-per-sistemi-di-video-sorveglianza-digitale-anno-2026/",
+      "sourceName": "Camera di Commercio di Catanzaro, Crotone e Vibo Valentia",
+      "audience": "Imprese",
+      "region": "Calabria",
+      "how": "Dalle 12:00 del 17 dicembre, inviare il modulo A firmato digitalmente sulla piattaforma Restart, con accesso SPID, CNS o CIE. Verificare sulla fonte ufficiale che lo sportello sia ancora aperto.",
+      "requirements": [
+        "Unità locale in provincia di Catanzaro, Crotone o Vibo Valentia",
+        "Obblighi e specifiche del bando",
+        "Spesa minima di 1.000 euro, IVA esclusa"
+      ],
+      "articles": [],
+      "amount": "50% della spesa, fino a 2.500 euro",
+      "dateType": "scadenza",
+      "category": "Imprese",
+      "date": "2027-01-31T23:00:00+01:00",
+      "allDay": false,
+      "status": "attiva",
+      "lastVerified": "2026-12-17T01:05:58+01:00"
+    },
+    {
+      "id": "brandizzo-due-funzionari-amministrativi-contabili-10-gennaio-2027",
+      "slug": "brandizzo-due-funzionari-amministrativi-contabili-10-gennaio-2027",
+      "title": "Brandizzo: concorso per due funzionari amministrativo-contabili",
+      "shortTitle": "Brandizzo: 2 funzionari",
+      "summary": "Due posti a tempo pieno e indeterminato nel Settore finanziario e tributi. Domande entro le 23:59 del 10 gennaio 2027.",
+      "sourceUrl": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=18fa94ba2e374190b4887159f3b554aa",
+      "sourceName": "Comune di Brandizzo, inPA",
+      "audience": "Candidati in possesso dei requisiti del bando",
+      "region": "Piemonte",
+      "how": "Presentare la candidatura tramite inPA e consultare il bando allegato per requisiti, prove e istruzioni.",
+      "requirements": [
+        "Titolo di studio e altri requisiti indicati nel bando",
+        "Concorso per esami"
+      ],
+      "articles": [],
+      "amount": "",
+      "dateType": "scadenza",
+      "category": "Concorsi",
+      "date": "2027-01-10T23:59:00+01:00",
+      "allDay": false,
+      "status": "attiva",
+      "lastVerified": "2026-12-17T01:05:58+01:00"
+    },
+    {
+      "id": "cnr-roma-funzionario-risorse-umane-15-gennaio-2027",
+      "slug": "cnr-roma-funzionario-risorse-umane-15-gennaio-2027",
+      "title": "CNR Roma: un funzionario per l’Ufficio gestione risorse umane",
+      "shortTitle": "CNR Roma: 1 funzionario",
+      "summary": "Un posto a tempo pieno e indeterminato nell’amministrazione centrale del CNR, bando 367.652 FA UGRU. Candidature entro le 18:00 del 15 gennaio 2027.",
+      "sourceUrl": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=5a55cbf2e7ad49f5a45ad0a90874feb0",
+      "sourceName": "Consiglio Nazionale delle Ricerche, inPA",
+      "audience": "Candidati in possesso dei requisiti del bando",
+      "region": "Lazio",
+      "how": "Inviare la domanda esclusivamente con il sistema Selezioni online del CNR, seguendo il collegamento nella scheda inPA.",
+      "requirements": [
+        "Titoli e requisiti previsti dal bando",
+        "Compilazione della documentazione indicata nella scheda"
+      ],
+      "articles": [],
+      "amount": "",
+      "dateType": "scadenza",
+      "category": "Concorsi",
+      "date": "2027-01-15T18:00:00+01:00",
+      "allDay": false,
+      "status": "attiva",
+      "lastVerified": "2026-12-17T01:05:58+01:00"
+    },
+    {
+      "id": "palermo-villa-sofia-cervello-cinque-dirigenti-medici-15-gennaio-2027",
+      "slug": "palermo-villa-sofia-cervello-cinque-dirigenti-medici-15-gennaio-2027",
+      "title": "Palermo: cinque dirigenti medici di emergenza-urgenza",
+      "shortTitle": "Palermo: 5 dirigenti medici",
+      "summary": "Cinque assunzioni a tempo pieno e indeterminato: tre posti al presidio Villa Sofia e due al Cervello. Candidature entro le 23:59 del 15 gennaio 2027.",
+      "sourceUrl": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=f64ccde36e6a4462a94b4df9ca9608e2",
+      "sourceName": "Azienda Ospedaliera Villa Sofia-Cervello, inPA",
+      "audience": "Medici in possesso dei requisiti del bando",
+      "region": "Sicilia",
+      "how": "Consultare il bando integrale e seguire il collegamento per la candidatura riportato nella scheda inPA.",
+      "requirements": [
+        "Requisiti per la disciplina di medicina d’emergenza-urgenza indicati nel bando",
+        "Concorso per titoli ed esami"
+      ],
+      "articles": [],
+      "amount": "",
+      "dateType": "scadenza",
+      "category": "Concorsi",
+      "date": "2027-01-15T23:59:00+01:00",
+      "allDay": false,
+      "status": "attiva",
+      "lastVerified": "2026-12-17T01:05:58+01:00"
     }
   ]
 }
