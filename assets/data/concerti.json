@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Europe/Rome",
-  "lastVerified": "2026-12-18T00:26:35+01:00",
+  "lastVerified": "2026-12-18T00:29:05+01:00",
   "disclaimer": "Date, orari e disponibilità possono cambiare. Prima dell'acquisto verifica sempre la pagina ufficiale del promotore o della biglietteria autorizzata.",
   "events": [
     {
@@ -38968,6 +38968,35 @@
       "title": "The Spirit of Gospel Christmas",
       "description": "Il concerto del 18 dicembre alle 21 sostiene le attività dell’associazione per le persone malate e le loro famiglie.",
       "image": "/assets/images/editorial-auto/2026/12/18/cremona-ponchielli-gospel-medea-18-12-2026-v1873-800.webp",
+      "ticketStatus": "unknown"
+    },
+    {
+      "artist": "Accademia di Belcanto e I Cantori di Perugia",
+      "start": "2026-12-19T21:00:00+01:00",
+      "end": null,
+      "city": "Foligno",
+      "province": "PG",
+      "region": "Umbria",
+      "venue": "Auditorium San Domenico",
+      "ticketUrl": "https://comune.foligno.pg.it/natale2026/programma/",
+      "sourceUrl": "https://comune.foligno.pg.it/natale2026/programma/",
+      "genre": "Musica classica",
+      "status": "annunciato",
+      "kind": "evento",
+      "id": "foligno-concerto-natale-belcanto",
+      "tour": "Concerto degli auguri di Natale",
+      "showTime": true,
+      "featured": false,
+      "lastVerified": "2026-12-18T00:27:37+01:00",
+      "article": {
+        "url": "/notizie/foligno-concerto-natale-belcanto-18-12-2026.html",
+        "title": "Foligno, le voci del Belcanto per il concerto degli auguri",
+        "description": "Sabato 19 dicembre alle 21, all’Auditorium San Domenico, cantanti dell’Accademia e coro I Cantori di Perugia.",
+        "image": "/assets/images/editorial-auto/2026/12/18/foligno-concerto-natale-belcanto-18-12-2026-v1874-800.webp"
+      },
+      "title": "Concerto degli auguri di Natale",
+      "description": "Sabato 19 dicembre alle 21, all’Auditorium San Domenico, cantanti dell’Accademia e coro I Cantori di Perugia.",
+      "image": "/assets/images/editorial-auto/2026/12/18/foligno-concerto-natale-belcanto-18-12-2026-v1874-800.webp",
       "ticketStatus": "unknown"
     }
   ]
