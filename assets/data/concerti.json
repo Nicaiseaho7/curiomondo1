@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Europe/Rome",
-  "lastVerified": "2026-12-18T00:29:05+01:00",
+  "lastVerified": "2026-12-18T01:01:31+01:00",
   "disclaimer": "Date, orari e disponibilità possono cambiare. Prima dell'acquisto verifica sempre la pagina ufficiale del promotore o della biglietteria autorizzata.",
   "events": [
     {
@@ -38998,6 +38998,48 @@
       "description": "Sabato 19 dicembre alle 21, all’Auditorium San Domenico, cantanti dell’Accademia e coro I Cantori di Perugia.",
       "image": "/assets/images/editorial-auto/2026/12/18/foligno-concerto-natale-belcanto-18-12-2026-v1874-800.webp",
       "ticketStatus": "unknown"
+    },
+    {
+      "id": "santana-pordenone-2027-07-17",
+      "artist": "Santana",
+      "tour": "Planet of Free Will Global Tour 2027 · Pordenone Blues & Co. Festival",
+      "start": "2027-07-17T21:00:00+02:00",
+      "end": null,
+      "city": "Pordenone",
+      "province": "PN",
+      "region": "Friuli-Venezia Giulia",
+      "venue": "Parco San Valentino",
+      "genre": "Rock e blues",
+      "kind": "concerto",
+      "status": "annunciato",
+      "ticketStatus": "unknown",
+      "sourceUrl": "https://dalessandroegalli.com/events/34434/tickets/",
+      "ticketUrl": "https://www.ticketone.it/event/carlos-santana-santana-planet-of-free-will-global-tour-2027-parco-san-valentino-22320255/",
+      "featured": false,
+      "showTime": true,
+      "lastVerified": "2026-12-18T01:01:31+01:00",
+      "article": null
+    },
+    {
+      "id": "santana-lucca-2027-07-18",
+      "artist": "Santana",
+      "tour": "Planet of Free Will Global Tour 2027 · con Marcus Miller e Lisa Fischer",
+      "start": "2027-07-18T21:00:00+02:00",
+      "end": null,
+      "city": "Lucca",
+      "province": "LU",
+      "region": "Toscana",
+      "venue": "Mura storiche, viale Carducci",
+      "genre": "Rock e blues",
+      "kind": "concerto",
+      "status": "annunciato",
+      "ticketStatus": "unknown",
+      "sourceUrl": "https://summer-festival.com/events/20710/santana/",
+      "ticketUrl": "https://www.ticketone.it/event/carlos-santana-santana-planet-of-free-will-global-tour-2027-mura-di-lucca-22306234/",
+      "featured": false,
+      "showTime": true,
+      "lastVerified": "2026-12-18T01:01:31+01:00",
+      "article": null
     }
   ]
 }

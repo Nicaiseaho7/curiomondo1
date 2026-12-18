@@ -1,5 +1,5 @@
 {
-  "lastVerified": "2026-12-17T01:05:58+01:00",
+  "lastVerified": "2026-12-18T01:01:31+01:00",
   "items": [
     {
       "id": "ape-sociale-domanda-30-novembre-2026",
@@ -120,25 +120,32 @@
       "slug": "bonus-patente-autotrasporto-31-dicembre-2026",
       "title": "Bonus Patente per l’autotrasporto",
       "shortTitle": "Bonus Patente per l’autotrasporto",
-      "summary": "Il Bonus Patente per il trasporto di mezzi pesanti resta richiedibile fino al 31 dicembre 2026 o fino all’esaurimento dei fondi.",
-      "sourceUrl": "https://www.mit.gov.it/documentazione/buono-patente-autotrasporto",
+      "summary": "Il MIT ha riaperto le domande il 17 dicembre. Il buono copre l’80% delle spese ammissibili, fino a 2.500 euro. Termine il 31 dicembre 2026, salvo esaurimento anticipato dei fondi.",
+      "sourceUrl": "https://www.mit.gov.it/comunicazione/news/autotrasporto-dal-17-dicembre-torna-il-bonus-patente-fino-2500-euro",
       "sourceName": "Ministero delle Infrastrutture e dei Trasporti",
       "audience": "Giovani",
       "region": "Tutta Italia",
-      "how": "Richiesta attraverso la piattaforma ufficiale del Ministero, finché sono disponibili risorse.",
+      "how": "Apri l’avviso del MIT e segui il collegamento al portale Patenti Autotrasporto. Verifica lì la disponibilità dei fondi e scegli una scuola guida aderente. È previsto un solo buono per richiedente.",
       "requirements": [
-        "Possedere i requisiti anagrafici della misura",
-        "Conseguire patenti o abilitazioni ammesse",
-        "Disponibilità dei fondi"
+        "Avere tra 18 e 35 anni secondo i criteri del programma",
+        "Conseguire una patente C1, C1E, C, CE, D1, D1E, D, DE o la Carta di qualificazione del conducente (CQC), secondo i requisiti del MIT",
+        "Presentare la richiesta quando sono disponibili risorse"
       ],
-      "articles": [],
-      "amount": "Voucher secondo i limiti della misura",
+      "articles": [
+        {
+          "url": "/notizie/bonus-patente-autotrasporto-riapertura-mit-17-12-2026.html",
+          "title": "Bonus patente autotrasporto, il MIT fissa al 17 dicembre la riapertura",
+          "image": "/assets/images/editorial-auto/2026/12/17/bonus-patente-autotrasporto-riapertura-mit-17-12-2026-v1865-480.webp",
+          "description": ""
+        }
+      ],
+      "amount": "80% delle spese ammissibili, fino a 2.500 euro",
       "dateType": "scadenza",
       "category": "Bonus",
       "date": "2026-12-31T23:59:59+01:00",
       "allDay": true,
       "status": "attiva",
-      "lastVerified": "2026-12-02T02:23:43+01:00"
+      "lastVerified": "2026-12-18T01:01:31+01:00"
     },
     {
       "id": "brevetti-plus-domande-25-novembre-2026",
@@ -302,14 +309,14 @@
     {
       "id": "disegni-plus-domande-17-dicembre-2026",
       "slug": "disegni-plus-domande-17-dicembre-2026",
-      "title": "Disegni+: apertura delle domande 2026",
+      "title": "Disegni+ 2026: sportello chiuso per esaurimento dei fondi",
       "shortTitle": "Disegni+",
-      "summary": "Dal 17 dicembre parte la procedura per gli incentivi destinati alla valorizzazione di disegni e modelli delle PMI.",
-      "sourceUrl": "https://www.disegnipiu2026.it/faq",
-      "sourceName": "Portale ufficiale Disegni+",
+      "summary": "Lo sportello ha ricevuto domande dalle 12:00 alle 18:00 del 17 dicembre 2026. Le risorse sono esaurite e il decreto del Ministero dispone la chiusura dal 18 dicembre.",
+      "sourceUrl": "https://disegnipiu2026.it/sites/default/files/articoli/2026-12/DD_chiusura_sportello_Disegni_signed.pdf",
+      "sourceName": "Ministero delle Imprese e del Made in Italy, decreto del 17 dicembre 2026",
       "audience": "PMI",
       "region": "Tutta Italia",
-      "how": "Invia la domanda sulla piattaforma ufficiale Disegni+ il 17 dicembre dalle 12:00 alle 18:00 (ora italiana). Se restano fondi, lo sportello riapre nella stessa fascia nei successivi giorni lavorativi, dal lunedì al venerdì.",
+      "how": "Non è più possibile presentare una nuova domanda. Chi l’ha già inviata può consultarla dall’area dedicata del portale ufficiale Disegni+.",
       "requirements": [
         "Micro, piccola o media impresa con sede in Italia",
         "Disegno o modello ammissibile",
@@ -328,8 +335,8 @@
       "category": "Imprese",
       "date": "2026-12-17T12:00:00+01:00",
       "allDay": false,
-      "status": "attiva",
-      "lastVerified": "2026-12-02T02:23:43+01:00"
+      "status": "chiusa",
+      "lastVerified": "2026-12-18T01:01:31+01:00"
     },
     {
       "id": "marchi-plus-domande-3-dicembre-2026",
@@ -1472,6 +1479,37 @@
       "allDay": false,
       "status": "attiva",
       "lastVerified": "2026-12-17T01:05:58+01:00"
+    },
+    {
+      "id": "inl-300-ispettori-sicurezza-lavoro-14-gennaio-2027",
+      "slug": "inl-300-ispettori-sicurezza-lavoro-14-gennaio-2027",
+      "title": "INL: concorso per 300 ispettori tecnici di salute e sicurezza sul lavoro",
+      "shortTitle": "INL: 300 ispettori tecnici",
+      "summary": "Prorogate alle 23:59 del 14 gennaio 2027 le candidature per 300 posti a tempo indeterminato in otto regioni. In Lombardia i posti sono 108.",
+      "sourceUrl": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=86194021dc55455fa4808c33eb5c0694",
+      "sourceName": "Ispettorato Nazionale del Lavoro, portale inPA",
+      "audience": "Candidati in possesso dei requisiti del bando",
+      "region": "Emilia-Romagna, Friuli-Venezia Giulia, Liguria, Lombardia, Piemonte, Valle d’Aosta, Toscana e Veneto",
+      "how": "Apri il bando su inPA, leggi la modifica del 15 dicembre sui requisiti e seleziona il codice del profilo territoriale. Invia la candidatura dal collegamento relativo al profilo entro l’orario indicato.",
+      "requirements": [
+        "Possedere uno dei titoli di studio ammessi dal bando aggiornato",
+        "Rispettare i requisiti di accesso del concorso"
+      ],
+      "articles": [
+        {
+          "url": "/notizie/inl-concorso-300-ispettori-proroga-gennaio-17-12-2026.html",
+          "title": "Concorso per 300 ispettori del lavoro, domande fino al 14 gennaio",
+          "image": "/assets/images/editorial-auto/2026/12/17/inl-concorso-300-ispettori-proroga-gennaio-17-12-2026-v1865-480.webp",
+          "description": ""
+        }
+      ],
+      "amount": "",
+      "dateType": "scadenza",
+      "category": "Concorsi",
+      "date": "2027-01-14T23:59:00+01:00",
+      "allDay": false,
+      "status": "attiva",
+      "lastVerified": "2026-12-18T01:01:31+01:00"
     }
   ]
 }
