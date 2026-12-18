@@ -4,7 +4,7 @@
   const responsiveSources = (entry) => {
     if (typeof entry.srcset === 'string') return entry.srcset;
     if (entry.deriveResponsiveSources !== true || typeof entry.image !== 'string' ||
-        !/^\/assets\/images\/editorial-auto\/[a-z0-9-]+-800\.webp$/.test(entry.image)) return '';
+        !/^\/assets\/images\/editorial-auto\/(?:20\d\d\/(?:0[1-9]|1[0-2])\/(?:0[1-9]|[12]\d|3[01])\/)?[a-z0-9-]+-800\.webp$/.test(entry.image)) return '';
     const stem = entry.image.slice(0, -9);
     return [480, 800, 1200].map((w) => stem + '-' + w + '.webp ' + w + 'w').join(',');
   };
