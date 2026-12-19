@@ -2637,19 +2637,19 @@
     },
     {
       "id": "conapo-2026-12-19-vigili-del-fuoco-nazionale",
-      "title": "Sciopero nazionale dei Vigili del fuoco",
+      "title": "Revocato lo sciopero nazionale dei Vigili del fuoco",
       "startDate": "2026-12-19",
       "endDate": "2026-12-19",
       "startsAt": "2026-12-19T00:00:00+01:00",
       "endsAt": "2026-12-19T23:59:00+01:00",
-      "scheduleText": "Personale operativo turnista: 10:00–14:00; restante personale: intera giornata lavorativa.",
+      "scheduleText": "Sciopero revocato. Orario originario: 10:00–14:00 per i turnisti; intera giornata lavorativa per il restante personale.",
       "sector": "altri",
       "sectorLabel": "Vigili del fuoco",
       "territory": "Tutta Italia",
       "services": "Personale del Corpo nazionale dei Vigili del fuoco",
       "organizations": "CONAPO / FNS CISL / CONFSAL VVF",
-      "status": "proclamato",
-      "guarantees": "È garantito il soccorso tecnico urgente.",
+      "status": "revocato",
+      "guarantees": "La revoca non cambia il servizio di soccorso tecnico urgente, che sarebbe rimasto pienamente operativo anche in caso di sciopero.",
       "national": true,
       "regions": [
         "abruzzo",
@@ -2673,10 +2673,10 @@
         "valle-d-aosta",
         "veneto"
       ],
-      "verifiedAt": "2026-12-10T01:05:21+01:00",
+      "verifiedAt": "2026-12-19T05:23:26+01:00",
       "source": {
-        "label": "CONAPO · Proclamazione nazionale",
-        "url": "https://www.conapo.it/proclamazione-dello-sciopero-nazionale-dei-vigili-del-fuoco-dalle-10-00-alle-14-00-del-19-dicembre-2026"
+        "label": "CONAPO, FNS CISL e CONFSAL VVF · Nota di revoca del 18 dicembre 2026",
+        "url": "https://www.conapo.it/wp-content/uploads/2026/12/20261218_CONAPO_FNSCISL_CONFSAL_revoca_sciopero_per_risultato.pdf#page=2"
       },
       "article": null
     },
