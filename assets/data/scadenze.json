@@ -1,5 +1,5 @@
 {
-  "lastVerified": "2026-12-18T01:01:31+01:00",
+  "lastVerified": "2026-12-19T01:03:52+01:00",
   "items": [
     {
       "id": "ape-sociale-domanda-30-novembre-2026",
@@ -1510,6 +1510,38 @@
       "allDay": false,
       "status": "attiva",
       "lastVerified": "2026-12-18T01:01:31+01:00"
+    },
+    {
+      "id": "mimit-pmi-moda-domande-1-aprile-2027",
+      "slug": "mimit-pmi-moda-domande-1-aprile-2027",
+      "title": "PMI della moda: domande per gli incentivi MIMIT entro il 1° aprile 2027",
+      "shortTitle": "PMI moda: incentivi MIMIT",
+      "summary": "Domande su Invitalia dalle 12:00 del 28 gennaio alle 12:00 del 1° aprile 2027. La misura da 100 milioni sostiene programmi di investimento in Italia.",
+      "sourceUrl": "https://www.mimit.gov.it/it/normativa/decreti-direttoriali/decreto-direttoriale-15-dicembre-2026-pmi-filiera-della-moda-termini-e-modalita-di-presentazione-delle-domande-di-agevolazione",
+      "sourceName": "Ministero delle Imprese e del Made in Italy",
+      "audience": "Piccole e medie imprese della filiera della moda",
+      "region": "Tutta Italia",
+      "how": "Consulta il decreto e verifica che la tua attività rientri fra quelle ammesse. Presenta la domanda esclusivamente con la procedura telematica di Invitalia dalle 12:00 del 28 gennaio 2027 alle 12:00 del 1° aprile 2027. Le domande sono valutate con una graduatoria.",
+      "requirements": [
+        "PMI regolarmente costituita, iscritta e attiva nel Registro delle imprese",
+        "Attività della filiera della moda tra quelle indicate dal decreto",
+        "Programma da 1 a 20 milioni di euro da realizzare in Italia"
+      ],
+      "articles": [
+        {
+          "url": "/notizie/mimit-moda-100-milioni-domande-18-12-2026.html",
+          "title": "Moda, domande dal 28 gennaio per i 100 milioni destinati alle PMI",
+          "image": "/assets/images/editorial-auto/2026/12/18/mimit-moda-100-milioni-domande-18-12-2026-v1881-480.webp",
+          "description": ""
+        }
+      ],
+      "amount": "Dotazione complessiva: 100 milioni di euro. Contributo a fondo perduto e, su richiesta, finanziamento agevolato.",
+      "dateType": "scadenza",
+      "category": "Imprese",
+      "date": "2027-04-01T12:00:00+02:00",
+      "allDay": false,
+      "status": "attiva",
+      "lastVerified": "2026-12-19T01:03:52+01:00"
     }
   ]
 }
