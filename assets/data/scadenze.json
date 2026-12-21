@@ -1,5 +1,5 @@
 {
-  "lastVerified": "2026-12-20T00:59:15+01:00",
+  "lastVerified": "2026-12-21T01:02:57+01:00",
   "items": [
     {
       "id": "ape-sociale-domanda-30-novembre-2026",
@@ -1606,6 +1606,38 @@
       "allDay": false,
       "status": "attiva",
       "lastVerified": "2026-12-20T00:59:15+01:00"
+    },
+    {
+      "id": "transizione-5-0-contributo-imprese-escluse-15-aprile-2027",
+      "slug": "transizione-5-0-contributo-imprese-escluse-15-aprile-2027",
+      "title": "Transizione 5.0: contributo alle imprese escluse, domande entro il 15 aprile 2027",
+      "shortTitle": "Transizione 5.0: domande di erogazione",
+      "summary": "Le imprese incluse nell’elenco MIMIT possono presentare la domanda di erogazione dal 16 dicembre 2026 al 15 aprile 2027. La misura riguarda impianti da fonti rinnovabili destinati all’autoconsumo e le relative spese ammissibili.",
+      "sourceUrl": "https://www.mimit.gov.it/it/normativa/decreti-direttoriali/decreto-direttoriale-14-dicembre-2026-contributo-per-le-imprese-escluse-da-transizione-5-0-termini-e-modalita-di-presentazione-delle-domande-di-erogazione-del-contributo",
+      "sourceName": "Ministero delle Imprese e del Made in Italy",
+      "audience": "Imprese incluse nell’elenco dei beneficiari",
+      "region": "Tutta Italia",
+      "how": "Presentare la domanda esclusivamente attraverso la piattaforma nella sezione Transizione 5.0 del GSE. Consultare il decreto direttoriale e i suoi allegati per i dati e i documenti richiesti. La mancata domanda entro il termine comporta la decadenza dal contributo.",
+      "requirements": [
+        "Inclusione nell’elenco dei beneficiari pubblicato dal MIMIT",
+        "Esclusione dal precedente credito d’imposta per esaurimento delle risorse e regolarità tecnica comunicata dal GSE",
+        "Documentazione e dichiarazioni richieste dal decreto direttoriale"
+      ],
+      "articles": [
+        {
+          "url": "/notizie/transizione-50-contributo-impianti-rinnovabili-domande-gse-16-12-2026.html",
+          "title": "Transizione 5.0, domande al GSE per le imprese già ammesse al contributo",
+          "image": "/assets/images/editorial-auto/2026/12/16/transizione-50-contributo-impianti-rinnovabili-domande-gse-16-12-2026-v1858-1200.webp",
+          "description": ""
+        }
+      ],
+      "amount": "Dotazione complessiva di 197,7 milioni di euro per il triennio 2026–2028; non è l’importo per impresa.",
+      "dateType": "scadenza",
+      "category": "Imprese",
+      "date": "2027-04-15T23:59:59+02:00",
+      "allDay": true,
+      "status": "attiva",
+      "lastVerified": "2026-12-21T01:02:57+01:00"
     }
   ]
 }
