@@ -40,13 +40,13 @@
 
   function sorted(events, direction = 'asc') {
     return [...events].sort((a, b) => {
-      const diff = new Date(a.startsAt).getTime() - new Date(b.startsAt).getTime();
+      const diff = new Date(a.startsAt || a.startDate).getTime() - new Date(b.startsAt || b.startDate).getTime();
       return direction === 'desc' ? -diff : diff;
     });
   }
 
   function dateParts(event) {
-    const date = new Date(event.startsAt);
+    const date = new Date(event.startsAt || event.startDate);
     const weekday = new Intl.DateTimeFormat('it-IT', {timeZone:'Europe/Rome', weekday:'short'}).format(date).replace('.', '');
     const day = new Intl.DateTimeFormat('it-IT', {timeZone:'Europe/Rome', day:'2-digit'}).format(date);
     const month = new Intl.DateTimeFormat('it-IT', {timeZone:'Europe/Rome', month:'short'}).format(date).replace('.', '');
@@ -54,15 +54,15 @@
   }
 
   function longDate(event) {
-    const start = new Date(event.startsAt);
-    const end = new Date(event.endsAt);
+    const start = new Date(event.startsAt || event.startDate);
+    const end = new Date(event.endsAt || event.endDate);
     const format = new Intl.DateTimeFormat('it-IT', {timeZone:'Europe/Rome', weekday:'long', day:'numeric', month:'long', year:'numeric'});
     if (event.startDate === event.endDate) return format.format(start);
     return `${format.format(start)} – ${format.format(end)}`;
   }
 
   function shortDate(event) {
-    return new Intl.DateTimeFormat('it-IT', {timeZone:'Europe/Rome', day:'numeric', month:'short'}).format(new Date(event.startsAt)).replace('.', '');
+    return new Intl.DateTimeFormat('it-IT', {timeZone:'Europe/Rome', day:'numeric', month:'short'}).format(new Date(event.startsAt || event.startDate)).replace('.', '');
   }
 
   function verifiedDate(value) {
@@ -81,7 +81,7 @@
     return `<article class="event-card" data-status="${escapeHtml(event.status)}" data-event-id="${escapeHtml(event.id)}" data-context="${escapeHtml(context)}">
       <details class="event-fold">
         <summary>
-          <time class="event-date" datetime="${escapeHtml(event.startsAt)}"><span class="weekday">${escapeHtml(d.weekday)}</span><strong>${escapeHtml(d.day)}</strong><span class="month">${escapeHtml(d.month)}</span></time>
+          <time class="event-date" datetime="${escapeHtml(event.startsAt || event.startDate)}"><span class="weekday">${escapeHtml(d.weekday)}</span><strong>${escapeHtml(d.day)}</strong><span class="month">${escapeHtml(d.month)}</span></time>
           ${page === 'current' ? `<span class="event-heading"><span class="event-title">${escapeHtml(event.title)}</span><span class="event-preview">${escapeHtml(event.sectorLabel)} · ${escapeHtml(event.territory)}<br>${escapeHtml(event.scheduleText)}</span></span>` : `<h3>${escapeHtml(event.title)}</h3>`}
           <span class="status-badge" data-status="${escapeHtml(event.status)}">${escapeHtml(titleCase(event.status))}</span>
           <span class="fold-chevron" aria-hidden="true"></span>
@@ -266,7 +266,7 @@
       const d = dateParts(event);
       const isToday = event.startDate <= today && event.endDate >= today;
       return `<article class="strike-next-card">
-        <div class="strike-next-top"><time datetime="${escapeHtml(event.startsAt)}"><strong>${escapeHtml(isToday ? 'Oggi' : d.weekday)}</strong>${isToday ? '' : ' ' + escapeHtml(d.day + ' ' + d.month)}</time><span class="status-badge" data-status="${escapeHtml(event.status)}">${escapeHtml(titleCase(event.status))}</span></div>
+        <div class="strike-next-top"><time datetime="${escapeHtml(event.startsAt || event.startDate)}"><strong>${escapeHtml(isToday ? 'Oggi' : d.weekday)}</strong>${isToday ? '' : ' ' + escapeHtml(d.day + ' ' + d.month)}</time><span class="status-badge" data-status="${escapeHtml(event.status)}">${escapeHtml(titleCase(event.status))}</span></div>
         <h3><a href="#${escapeHtml(encodeURIComponent(event.id))}">${escapeHtml(event.title)}</a></h3>
         <p>${escapeHtml(event.sectorLabel)} · ${escapeHtml(event.territory)}</p>
         <p class="strike-next-hours">${escapeHtml(event.scheduleText)}</p>
