@@ -283,7 +283,7 @@
       if (!Number.isSafeInteger(version) || version < minimumVersion) return;
       if (!Array.isArray(payload.items) || !payload.items.length) throw new Error('Feed homepage vuoto');
       const overrides = editorialConfig?.articles || {};
-      const items = payload.items.map((entry) => ({imageHeight:payload.defaultImageHeight || 533,...entry,...(overrides[entry.url] || {})}));
+      const items = (await A.completeFeed(payload)).map((entry) => ({imageHeight:payload.defaultImageHeight || 533,...entry,...(overrides[entry.url] || {})}));
       cachedEdition = {version, items};
     }
     const {version, items} = cachedEdition;

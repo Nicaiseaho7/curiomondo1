@@ -134,5 +134,19 @@
       .filter((timestamp) => timestamp > now.getTime());
     return new Date(Math.min(high, ...futureExpiries));
   }
-  return { CONFIG, allocate, canonicalKey, categoryFor, firstPublished, importance, isPromotable, nextExpiry, zonedDay };
+  async function completeFeed(payload) {
+    const current = Array.isArray(payload.items) ? payload.items : [];
+    if (!payload.archive) return current;
+    const response = await fetch('/assets/data/home-feed-archive-v210.json', {
+      credentials: 'same-origin', cache: 'no-store'
+    });
+    if (!response.ok) throw new Error('Archivio del feed non disponibile');
+    const {items: older} = await response.json();
+    if (!Array.isArray(older) || older.length !== payload.archive.count ||
+        older[0]?.url !== payload.archive.first || older.at(-1)?.url !== payload.archive.last) {
+      throw new Error('Archivio del feed incoerente');
+    }
+    return current.concat(older);
+  }
+  return { CONFIG, allocate, canonicalKey, categoryFor, firstPublished, importance, isPromotable, nextExpiry, zonedDay, completeFeed };
 }));

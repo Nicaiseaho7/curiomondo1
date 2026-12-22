@@ -115,7 +115,8 @@ def immagini_per_url():
     categoria resterebbe di solo testo.
     """
     try:
-        feed = json.loads(FEED.read_text(encoding="utf-8"))
+        from sitemap_urls import read_home_feed
+        feed = read_home_feed(ROOT)
     except Exception:
         return {}
     return {voce["url"]: voce for voce in feed.get("items", []) if voce.get("url")}

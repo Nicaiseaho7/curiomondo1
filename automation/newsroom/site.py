@@ -117,7 +117,7 @@ def _related(article: dict[str, Any]) -> list[dict[str, str]]:
     path = ROOT / "assets/data/home-feed-v210.json"
     if not path.exists():
         return []
-    items = json.loads(path.read_text(encoding="utf-8")).get("items", [])
+    items = _sitemap_tools().read_home_feed(ROOT).get("items", [])
     current_url = f"/notizie/{article.get('slug', '')}.html"
     category = str(article.get("categoria", "")).casefold()
     source = " ".join((str(article.get("titolo", "")), str(article.get("sommario", "")), category)).casefold()
@@ -652,8 +652,7 @@ def sync_surfaces(
     # nel checkout su cui il lotto viene applicato. Una superficie arrivata da
     # uno ZIP più vecchio non può ridurre questo insieme.
     published_pages = sitemap_tools.published_news(ROOT)
-    home_feed_path = ROOT / "assets/data/home-feed-v210.json"
-    home_feed = json.loads(home_feed_path.read_text(encoding="utf-8"))
+    home_feed = sitemap_tools.read_home_feed(ROOT)
     old_by_url = {i.get("url"): i for i in home_feed.get("items", [])}
     new_by_url = {f"/notizie/{a['slug']}.html": a for a in new_articles}
     recent_locs = {loc for _, loc in sitemap_tools.news_window(published_pages, datetime.now(ROME))}
@@ -731,7 +730,7 @@ def sync_surfaces(
             ]
         feed_items.append(merged)
     home_feed["version"] = version; home_feed["items"] = feed_items
-    home_feed_path.write_text(json.dumps(home_feed, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    sitemap_tools.feed_storage().store_feed(ROOT, home_feed)
     _write_home_feed_sidecars(home_feed)
 
     other = [i for i in search.get("items", []) if i.get("url") not in parsed_urls]

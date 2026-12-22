@@ -154,6 +154,14 @@ const curiositaRail = () => {
 };
 
 const feed = JSON.parse(fs.readFileSync(path.join(root, 'assets/data/home-feed-v210.json'), 'utf8'));
+if (feed.archive) {
+  const {items: older} = JSON.parse(fs.readFileSync(path.join(root, 'assets/data/home-feed-archive-v210.json'), 'utf8'));
+  if (!Array.isArray(older) || older.length !== feed.archive.count ||
+      older[0]?.url !== feed.archive.first || older.at(-1)?.url !== feed.archive.last) {
+    throw new Error('Archivio del feed incoerente');
+  }
+  feed.items = feed.items.concat(older);
+}
 const config = JSON.parse(fs.readFileSync(path.join(root, 'assets/data/homepage-config-v504.json'), 'utf8'));
 const overrides = config.articles || {};
 const CLUB = new Set('milan inter juventus napoli roma lazio atalanta fiorentina torino bologna genoa cagliari udinese monza lecce verona venezia parma como frosinone sassuolo cremonese empoli virtus olimpia besiktas zalgiris olympiacos panathinaikos barcellona barcelona'.split(' '));
@@ -267,7 +275,7 @@ const edition = {...initialEdition, lead: withHomeThumbnail(initialEdition.lead)
 const sectionsHtml = edition.sections.map(section).join('');
 const homePath = path.join(root, 'index.html');
 let home = fs.readFileSync(homePath, 'utf8');
-const curiosita = curiositaRail() || home.match(/<section class="cm-topic-section cm-curiosita-rail\b[\s\S]*?<\/section>/)?.[0] || '';
+const curiosita = (process.env.CM_KEEP_CURIO_RAIL === '1' ? '' : curiositaRail()) || home.match(/<section class="cm-topic-section cm-curiosita-rail\b[\s\S]*?<\/section>/)?.[0] || '';
 const orderedSections = sectionsHtml.includes('id="categoria-politica"')
   ? sectionsHtml.replace(/(<section class="cm-topic-section" data-category="politica"[\s\S]*?<\/section>)/, '$1' + curiosita)
   : sectionsHtml + curiosita;

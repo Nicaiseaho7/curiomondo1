@@ -558,7 +558,7 @@ ticker=' '.join(home.xpath('//nav[contains(@class,"ticker-track")]//a[contains(@
 if not home_v19 and not ticker: errors.append('ultime notizie assenti nel ticker')
 feed_path=root/'assets/data/home-feed-v210.json'
 if feed_path.exists():
-    feed_items=json.loads(feed_path.read_text(encoding='utf-8')).get('items') or []
+    feed_items=sitemap_urls.read_home_feed(root).get('items') or []
     ranked=[]
     for index, item in enumerate(feed_items):
         if item.get('draft') is True or item.get('published') is False: continue
@@ -650,7 +650,7 @@ for card in home.xpath('//*[contains(concat(" ",normalize-space(@class)," ")," f
         except ValueError:
             errors.append(f'data card non valida: {hrefs[0]}')
 try:
-    home_feed=json.loads((root/'assets/data/home-feed-v210.json').read_text())
+    home_feed=sitemap_urls.read_home_feed(root)
     feed_urls=[item.get('url') for item in home_feed.get('items',[])]
     if featured_href and featured_href[0] not in feed_urls:
         errors.append('l’articolo In evidenza non è conservato nel feed cronologico completo')

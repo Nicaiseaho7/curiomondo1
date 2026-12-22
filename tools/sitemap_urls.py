@@ -26,6 +26,17 @@ LOC = f"{{{SM_NS}}}loc"
 ROME = ZoneInfo("Europe/Rome")
 SITE = "https://curiomondo.it"
 
+@lru_cache(maxsize=1)
+def feed_storage():
+    spec = importlib.util.spec_from_file_location("cm_home_feed_data", Path(__file__).with_name("home_feed_data.py"))
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+def read_home_feed(repo: Path) -> dict:
+    return feed_storage().read_feed(repo)
+
 
 class _NewsPageParser(HTMLParser):
     def __init__(self) -> None:
@@ -211,7 +222,7 @@ def news_completeness_errors(repo: Path, now: datetime | None = None) -> list[st
         ("assets/data/home-feed-v210.json", "home-feed-v210.json"),
     ):
         try:
-            data = json.loads((repo / relative).read_text(encoding="utf-8"))
+            data = read_home_feed(repo) if label == "home-feed-v210.json" else json.loads((repo / relative).read_text(encoding="utf-8"))
             actual = {str(item.get("url")) for item in data.get("items", []) if isinstance(item, dict)}
             missing(label, actual, dated if label == "home-feed-v210.json" else expected)
         except (OSError, ValueError, json.JSONDecodeError) as exc:
@@ -469,7 +480,7 @@ def main() -> int:
     root = Path(__file__).resolve().parents[1]
     if args.refresh_news:
         pages = published_news(root)
-        feed = json.loads((root / "assets/data/home-feed-v210.json").read_text(encoding="utf-8"))
+        feed = read_home_feed(root)
         titles = {SITE + row["url"]: row["title"] for row in feed["items"]}
         paths = write_news_sitemaps(root, pages, titles, datetime.now(ROME))
         print("News Sitemap: " + ", ".join(paths))

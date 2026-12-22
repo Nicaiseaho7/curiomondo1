@@ -5,7 +5,7 @@ from functools import lru_cache
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 from datetime import datetime, timezone
-import json, re, unicodedata
+import importlib.util, json, re, unicodedata
 from lxml import html, etree
 
 CANONICAL_HOSTS = {'', 'curiomondo.it', 'www.curiomondo.it'}
@@ -105,7 +105,10 @@ class Catalog:
 @lru_cache(maxsize=3)
 def _catalog(root_text, stamp):
     root = Path(root_text)
-    rows = json.loads((root/'assets/data/home-feed-v210.json').read_text(encoding='utf-8'))['items']
+    spec = importlib.util.spec_from_file_location("cm_home_feed_data", root / "tools/home_feed_data.py")
+    storage = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(storage)
+    rows = storage.read_feed(root)["items"]
     return Catalog(root, rows)
 
 def load_catalog(root):
