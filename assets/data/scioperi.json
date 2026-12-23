@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "meta": {
     "timezone": "Europe/Rome",
-    "lastVerified": "2026-12-22T01:06:37+01:00",
-    "verificationLabel": "Ultimo aggiornamento da fonti ufficiali: 22/12/2026 alle 01:06 (ora italiana)",
+    "lastVerified": "2026-12-23T01:01:19+01:00",
+    "verificationLabel": "Ultimo aggiornamento da fonti ufficiali: 23/12/2026 alle 01:01 (ora italiana)",
     "dataPolicy": "Sono pubblicati soltanto dati riscontrati in calendari o comunicazioni ufficiali. I campi non disponibili sono indicati come Non comunicato.",
     "officialSources": [
       {
@@ -1659,10 +1659,10 @@
       "id": "mit-2027-02-01-usb-plurisettoriale",
       "title": "Sciopero nazionale USB Lavoro Privato in settori ferroviario, TPL, marittimo e aereo",
       "startDate": "2027-02-01",
-      "endDate": "2027-02-01",
+      "endDate": "2027-02-03",
       "startsAt": "2027-02-01T09:00:00+01:00",
-      "endsAt": "2027-02-01T17:00:00+01:00",
-      "scheduleText": "Ferroviario 8 ore dalle 9:00 alle 17:00; TPL e marittimo 4 ore con modalità territoriali; aereo 4 ore dalle 10:00 alle 14:00",
+      "endsAt": "2027-02-03T14:00:00+01:00",
+      "scheduleText": "1 febbraio: ferroviario dalle 09:00 alle 17:00; 2 febbraio: TPL e marittimo, 4 ore con modalità territoriali; 3 febbraio: aereo dalle 10:00 alle 14:00. Non è un’astensione continua di tre giorni.",
       "sector": "altri",
       "sectorLabel": "Plurisettoriale",
       "territory": "Tutta Italia",
@@ -1693,10 +1693,10 @@
         "valle-d-aosta",
         "veneto"
       ],
-      "verifiedAt": "2026-11-30T00:15:00+01:00",
+      "verifiedAt": "2026-12-23T01:01:19+01:00",
       "source": {
-        "label": "Calendario ufficiale MIT",
-        "url": "https://scioperi.mit.gov.it/mit2/public/scioperi"
+        "label": "Calendario ufficiale MIT · modalità",
+        "url": "https://scioperi.mit.gov.it/scioperi?page=3"
       },
       "article": null
     },
@@ -2826,6 +2826,408 @@
       "source": {
         "label": "CISL, comunicato di proclamazione",
         "url": "https://www.cisl.it/sciopero-mom-mobilita-marca/"
+      },
+      "article": null
+    },
+    {
+      "id": "mit-2027-01-08-gest-firenze",
+      "title": "Sciopero del personale GEST della tramvia di Firenze",
+      "startDate": "2027-01-08",
+      "endDate": "2027-01-08",
+      "startsAt": null,
+      "endsAt": null,
+      "scheduleText": "24 ore; orari di dettaglio non comunicati. Proclamazione: 07/12/2026.",
+      "sector": "tpl",
+      "sectorLabel": "Trasporto pubblico locale",
+      "territory": "Firenze",
+      "services": "Personale GEST, servizio tramviario di Firenze.",
+      "organizations": "OSP COBAS LAVORO PRIVATO",
+      "status": "proclamato",
+      "guarantees": "Non comunicato",
+      "national": false,
+      "regions": [
+        "toscana"
+      ],
+      "verifiedAt": "2026-12-23T01:01:19+01:00",
+      "source": {
+        "label": "Calendario ufficiale MIT · stato In Programma",
+        "url": "https://scioperi.mit.gov.it/scioperi"
+      },
+      "article": null
+    },
+    {
+      "id": "mit-2027-01-08-amt-genova",
+      "title": "Sciopero del personale AMT di Genova",
+      "startDate": "2027-01-08",
+      "endDate": "2027-01-08",
+      "startsAt": null,
+      "endsAt": null,
+      "scheduleText": "24 ore; orari di dettaglio non comunicati. Proclamazione: 17/12/2026.",
+      "sector": "tpl",
+      "sectorLabel": "Trasporto pubblico locale",
+      "territory": "Genova",
+      "services": "Personale AMT Genova; servizi effettivamente coinvolti da precisare.",
+      "organizations": "OST UGL AUTOFERRO + RSA",
+      "status": "proclamato",
+      "guarantees": "Non comunicato",
+      "national": false,
+      "regions": [
+        "liguria"
+      ],
+      "verifiedAt": "2026-12-23T01:01:19+01:00",
+      "source": {
+        "label": "Calendario ufficiale MIT · stato In Programma",
+        "url": "https://scioperi.mit.gov.it/scioperi"
+      },
+      "article": null
+    },
+    {
+      "id": "mit-2027-01-08-autolinee-toscane-firenze-extraurbano",
+      "title": "Sciopero di Autolinee Toscane nel bacino extraurbano di Firenze",
+      "startDate": "2027-01-08",
+      "endDate": "2027-01-08",
+      "startsAt": null,
+      "endsAt": null,
+      "scheduleText": "24 ore; orari di dettaglio non comunicati. Proclamazione: 22/12/2026.",
+      "sector": "tpl",
+      "sectorLabel": "Trasporto pubblico locale",
+      "territory": "Firenze, bacino extraurbano",
+      "services": "Personale Autolinee Toscane del bacino extraurbano di Firenze.",
+      "organizations": "OSP COBAS LAVORO PRIVATO",
+      "status": "proclamato",
+      "guarantees": "Non comunicato",
+      "national": false,
+      "regions": [
+        "toscana"
+      ],
+      "verifiedAt": "2026-12-23T01:01:19+01:00",
+      "source": {
+        "label": "Calendario ufficiale MIT · stato In Programma",
+        "url": "https://scioperi.mit.gov.it/scioperi"
+      },
+      "article": null
+    },
+    {
+      "id": "mit-2027-01-09-altmann-rail-traction",
+      "title": "Sciopero del personale Altmann Rail Traction",
+      "startDate": "2027-01-09",
+      "endDate": "2027-01-09",
+      "startsAt": "2027-01-09T02:01:00+01:00",
+      "endsAt": "2027-01-09T04:00:00+01:00",
+      "scheduleText": "2 ore, dalle 02:01 alle 04:00. Proclamazione: 11/12/2026.",
+      "sector": "treni",
+      "sectorLabel": "Trasporto merci su rotaia",
+      "territory": "Tutta Italia",
+      "services": "Personale della società Altmann Rail Traction; riguarda il trasporto merci, non è uno sciopero generale dei passeggeri.",
+      "organizations": "FIT-CISL/ORSA FERROVIE",
+      "status": "proclamato",
+      "guarantees": "Non comunicato",
+      "national": true,
+      "regions": [
+        "abruzzo",
+        "basilicata",
+        "calabria",
+        "campania",
+        "emilia-romagna",
+        "friuli-venezia-giulia",
+        "lazio",
+        "liguria",
+        "lombardia",
+        "marche",
+        "molise",
+        "piemonte",
+        "puglia",
+        "sardegna",
+        "sicilia",
+        "toscana",
+        "trentino-alto-adige",
+        "umbria",
+        "valle-d-aosta",
+        "veneto"
+      ],
+      "verifiedAt": "2026-12-23T01:01:19+01:00",
+      "source": {
+        "label": "Calendario ufficiale MIT · stato In Programma",
+        "url": "https://scioperi.mit.gov.it/scioperi"
+      },
+      "article": null
+    },
+    {
+      "id": "mit-2027-01-15-enav-acc-roma",
+      "title": "Sciopero del personale ENAV ACC Roma",
+      "startDate": "2027-01-15",
+      "endDate": "2027-01-15",
+      "startsAt": "2027-01-15T13:00:00+01:00",
+      "endsAt": "2027-01-15T17:00:00+01:00",
+      "scheduleText": "4 ore, dalle 13:00 alle 17:00. Proclamazione: 02/12/2026.",
+      "sector": "aerei",
+      "sectorLabel": "Trasporto aereo",
+      "territory": "ACC Roma, rilevanza nazionale secondo MIT",
+      "services": "Personale del centro di controllo d’area ENAV di Roma.",
+      "organizations": "RSA UILT-UIL",
+      "status": "proclamato",
+      "guarantees": "Non comunicato",
+      "national": false,
+      "regions": [
+        "lazio"
+      ],
+      "verifiedAt": "2026-12-23T01:01:19+01:00",
+      "source": {
+        "label": "Calendario ufficiale MIT · stato In Programma",
+        "url": "https://scioperi.mit.gov.it/scioperi?page=2"
+      },
+      "article": null
+    },
+    {
+      "id": "mit-2027-01-15-securpol-palermo",
+      "title": "Sciopero Securpol all’aeroporto Falcone e Borsellino di Palermo",
+      "startDate": "2027-01-15",
+      "endDate": "2027-01-15",
+      "startsAt": null,
+      "endsAt": null,
+      "scheduleText": "Intera giornata; orario esatto non comunicato. Proclamazione: 09/12/2026.",
+      "sector": "aerei",
+      "sectorLabel": "Trasporto aereo",
+      "territory": "Aeroporto di Palermo; rilevanza interregionale secondo MIT",
+      "services": "Addetti ai servizi di vigilanza e sicurezza Securpol presso l’aeroporto.",
+      "organizations": "OSR UILTUCS-UIL",
+      "status": "proclamato",
+      "guarantees": "Non comunicato",
+      "national": false,
+      "regions": [
+        "sicilia"
+      ],
+      "verifiedAt": "2026-12-23T01:01:19+01:00",
+      "source": {
+        "label": "Calendario ufficiale MIT · stato In Programma",
+        "url": "https://scioperi.mit.gov.it/scioperi?page=3"
+      },
+      "article": null
+    },
+    {
+      "id": "mit-2027-01-16-arst-sardegna",
+      "title": "Sciopero del personale ARST in Sardegna",
+      "startDate": "2027-01-16",
+      "endDate": "2027-01-16",
+      "startsAt": null,
+      "endsAt": null,
+      "scheduleText": "4 ore, con modalità differenti; orari da precisare. Proclamazione: 17/12/2026.",
+      "sector": "tpl",
+      "sectorLabel": "Trasporto pubblico locale",
+      "territory": "Sardegna",
+      "services": "Personale della società ARST.",
+      "organizations": "OSR ORSA AUTOFERRO TPL",
+      "status": "proclamato",
+      "guarantees": "Non comunicato",
+      "national": false,
+      "regions": [
+        "sardegna"
+      ],
+      "verifiedAt": "2026-12-23T01:01:19+01:00",
+      "source": {
+        "label": "Calendario ufficiale MIT · stato In Programma",
+        "url": "https://scioperi.mit.gov.it/scioperi?page=3"
+      },
+      "article": null
+    },
+    {
+      "id": "mit-2027-01-19-cub-sgb-ferrovie",
+      "title": "Sciopero nazionale CUB Trasporti e SGB Ferrovie",
+      "startDate": "2027-01-19",
+      "endDate": "2027-01-20",
+      "startsAt": "2027-01-19T21:00:00+01:00",
+      "endsAt": "2027-01-20T20:59:00+01:00",
+      "scheduleText": "Ferroviario e merci su rotaia: 24 ore dalle 21:00 del 19 gennaio alle 20:59 del 20 gennaio; TPL delle aziende indicate: intera prestazione del 20 gennaio. Proclamazione: 14/12/2026.",
+      "sector": "treni",
+      "sectorLabel": "Ferroviario, trasporto merci su rotaia e TPL",
+      "territory": "Tutta Italia",
+      "services": "Personale delle imprese ferroviarie; per il TPL il MIT indica Ferrovie Sud Est, SAD, Trentino Trasporti, Ferrovie Udine C., Sistemi Territoriali, TFT, Ferrotramviaria, Ferrovia Adriatico Sangritana-TUA, EAV, Ferrovie del Gargano e Ferrovie della Calabria.",
+      "organizations": "CUB TRASPORTI/SGB FERROVIE",
+      "status": "proclamato",
+      "guarantees": "Non comunicato",
+      "national": true,
+      "regions": [
+        "abruzzo",
+        "basilicata",
+        "calabria",
+        "campania",
+        "emilia-romagna",
+        "friuli-venezia-giulia",
+        "lazio",
+        "liguria",
+        "lombardia",
+        "marche",
+        "molise",
+        "piemonte",
+        "puglia",
+        "sardegna",
+        "sicilia",
+        "toscana",
+        "trentino-alto-adige",
+        "umbria",
+        "valle-d-aosta",
+        "veneto"
+      ],
+      "verifiedAt": "2026-12-23T01:01:19+01:00",
+      "source": {
+        "label": "Calendario ufficiale MIT · stato In Programma",
+        "url": "https://scioperi.mit.gov.it/scioperi?page=3"
+      },
+      "article": null
+    },
+    {
+      "id": "mit-2027-01-20-fs-security-liguria",
+      "title": "Sciopero del personale FS Security in Liguria",
+      "startDate": "2027-01-20",
+      "endDate": "2027-01-20",
+      "startsAt": "2027-01-20T09:01:00+01:00",
+      "endsAt": "2027-01-20T17:00:00+01:00",
+      "scheduleText": "8 ore, dalle 09:01 alle 17:00. Proclamazione: 10/12/2026.",
+      "sector": "treni",
+      "sectorLabel": "Ferroviario",
+      "territory": "Liguria",
+      "services": "Personale FS Security in Liguria.",
+      "organizations": "OSR FILT-CGIL/FIT-CISL/UILT-UIL/UGL/FAST/ORSA FERROVIE",
+      "status": "proclamato",
+      "guarantees": "Non comunicato",
+      "national": false,
+      "regions": [
+        "liguria"
+      ],
+      "verifiedAt": "2026-12-23T01:01:19+01:00",
+      "source": {
+        "label": "Calendario ufficiale MIT · stato In Programma",
+        "url": "https://scioperi.mit.gov.it/scioperi?page=3"
+      },
+      "article": null
+    },
+    {
+      "id": "mit-2027-01-22-rfi-circolazione-veneto",
+      "title": "Sciopero RFI, circolazione e uffici in Veneto",
+      "startDate": "2027-01-22",
+      "endDate": "2027-01-22",
+      "startsAt": "2027-01-22T09:01:00+01:00",
+      "endsAt": "2027-01-22T17:00:00+01:00",
+      "scheduleText": "8 ore, dalle 09:01 alle 17:00. Proclamazione: 14/12/2026.",
+      "sector": "treni",
+      "sectorLabel": "Ferroviario",
+      "territory": "Veneto",
+      "services": "Personale dei settori circolazione e uffici di RFI in Veneto.",
+      "organizations": "OSR FIT-CISL",
+      "status": "proclamato",
+      "guarantees": "Non comunicato",
+      "national": false,
+      "regions": [
+        "veneto"
+      ],
+      "verifiedAt": "2026-12-23T01:01:19+01:00",
+      "source": {
+        "label": "Calendario ufficiale MIT · stato In Programma",
+        "url": "https://scioperi.mit.gov.it/scioperi?page=3"
+      },
+      "article": null
+    },
+    {
+      "id": "mit-2027-01-29-trenitalia-equipaggi-sicilia",
+      "title": "Sciopero degli equipaggi Trenitalia in Sicilia",
+      "startDate": "2027-01-29",
+      "endDate": "2027-01-29",
+      "startsAt": "2027-01-29T09:01:00+01:00",
+      "endsAt": "2027-01-29T17:00:00+01:00",
+      "scheduleText": "8 ore, dalle 09:01 alle 17:00. Proclamazione: 07/12/2026.",
+      "sector": "treni",
+      "sectorLabel": "Ferroviario",
+      "territory": "Sicilia",
+      "services": "Equipaggi della direzione regionale Sicilia di Trenitalia.",
+      "organizations": "OSR FILT-CGIL/FIT-CISL/UILT-UIL/UGL FERROVIERI/FAST-CONFSAL/ORSA FERROVIE",
+      "status": "proclamato",
+      "guarantees": "Non comunicato",
+      "national": false,
+      "regions": [
+        "sicilia"
+      ],
+      "verifiedAt": "2026-12-23T01:01:19+01:00",
+      "source": {
+        "label": "Calendario ufficiale MIT · stato In Programma",
+        "url": "https://scioperi.mit.gov.it/scioperi?page=3"
+      },
+      "article": null
+    },
+    {
+      "id": "mit-2027-02-12-eav-napoli-ferroviario",
+      "title": "Sciopero della divisione ferroviaria EAV di Napoli",
+      "startDate": "2027-02-12",
+      "endDate": "2027-02-12",
+      "startsAt": "2027-02-12T19:30:00+01:00",
+      "endsAt": "2027-02-12T23:30:00+01:00",
+      "scheduleText": "4 ore, dalle 19:30 alle 23:30. Proclamazione: 10/12/2026.",
+      "sector": "tpl",
+      "sectorLabel": "Trasporto pubblico locale",
+      "territory": "Napoli",
+      "services": "Personale della divisione di trasporto ferroviario di EAV.",
+      "organizations": "OSR FILT-CGIL/UILT-UIL/UGL-FNA",
+      "status": "proclamato",
+      "guarantees": "Non comunicato",
+      "national": false,
+      "regions": [
+        "campania"
+      ],
+      "verifiedAt": "2026-12-23T01:01:19+01:00",
+      "source": {
+        "label": "Calendario ufficiale MIT · stato In Programma",
+        "url": "https://scioperi.mit.gov.it/scioperi?page=3"
+      },
+      "article": null
+    },
+    {
+      "id": "mit-2027-02-12-rfi-coa-roma",
+      "title": "Sciopero RFI, circolazione e orario area Roma",
+      "startDate": "2027-02-12",
+      "endDate": "2027-02-12",
+      "startsAt": "2027-02-12T09:01:00+01:00",
+      "endsAt": "2027-02-12T16:59:00+01:00",
+      "scheduleText": "8 ore dalle 09:01 alle 16:59 del 12 febbraio. Il MIT segnala inoltre astensione dal lavoro straordinario dalle 00:01 del 29 gennaio alle 23:59 del 27 febbraio. Proclamazione: 14/12/2026.",
+      "sector": "treni",
+      "sectorLabel": "Ferroviario",
+      "territory": "Roma e area territoriale",
+      "services": "Personale struttura circolazione e orario COA Roma, sala circolazione e reticolo territoriale.",
+      "organizations": "OSR UILT-UIL/ORSA FERROVIE",
+      "status": "proclamato",
+      "guarantees": "Non comunicato",
+      "national": false,
+      "regions": [
+        "lazio"
+      ],
+      "verifiedAt": "2026-12-23T01:01:19+01:00",
+      "source": {
+        "label": "Calendario ufficiale MIT · stato In Programma",
+        "url": "https://scioperi.mit.gov.it/scioperi?page=3"
+      },
+      "article": null
+    },
+    {
+      "id": "mit-2027-02-19-securpol-palermo",
+      "title": "Sciopero Securpol all’aeroporto Falcone e Borsellino di Palermo",
+      "startDate": "2027-02-19",
+      "endDate": "2027-02-19",
+      "startsAt": "2027-02-19T00:01:00+01:00",
+      "endsAt": "2027-02-19T23:39:00+01:00",
+      "scheduleText": "Il MIT indica 24 ore, dalle 00:01 alle 23:39; l’orario di termine è riportato come pubblicato. Proclamazione: 22/12/2026.",
+      "sector": "aerei",
+      "sectorLabel": "Trasporto aereo",
+      "territory": "Aeroporto di Palermo; rilevanza interregionale secondo MIT",
+      "services": "Addetti ai servizi di vigilanza e sicurezza Securpol presso l’aeroporto.",
+      "organizations": "OSR UILTUCS-UIL",
+      "status": "proclamato",
+      "guarantees": "Non comunicato",
+      "national": false,
+      "regions": [
+        "sicilia"
+      ],
+      "verifiedAt": "2026-12-23T01:01:19+01:00",
+      "source": {
+        "label": "Calendario ufficiale MIT · stato In Programma",
+        "url": "https://scioperi.mit.gov.it/scioperi?page=4"
       },
       "article": null
     }

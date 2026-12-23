@@ -1,5 +1,5 @@
 {
-  "lastVerified": "2026-12-22T01:06:37+01:00",
+  "lastVerified": "2026-12-23T01:01:19+01:00",
   "items": [
     {
       "id": "ape-sociale-domanda-30-novembre-2026",
@@ -1738,6 +1738,128 @@
       "allDay": false,
       "status": "attiva",
       "lastVerified": "2026-12-22T01:06:37+01:00"
+    },
+    {
+      "id": "mimit-brindisi-area-crisi-domande-20-aprile-2027",
+      "slug": "mimit-brindisi-area-crisi-domande-20-aprile-2027",
+      "title": "Brindisi: incentivi per l’area di crisi industriale, domande entro il 20 aprile",
+      "shortTitle": "Incentivi area di crisi Brindisi",
+      "summary": "Dal 19 gennaio alle 12:00 del 20 aprile 2027 si apre la finestra per investimenti e sviluppo imprenditoriale nel Comune di Brindisi e negli altri comuni della provincia individuati dal bando.",
+      "sourceUrl": "https://www.mimit.gov.it/it/incentivi/brindisi-aree-di-crisi-industriale-2026",
+      "sourceName": "MIMIT",
+      "audience": "Imprese",
+      "region": "Puglia",
+      "how": "Inviare la domanda a Invitalia secondo i modelli e le modalità della legge 181/1989. Le istanze sono valutate secondo la graduatoria e nei limiti delle risorse disponibili.",
+      "requirements": [
+        "Iniziativa nei territori indicati dal Ministero",
+        "Programma di investimento ammissibile",
+        "Requisiti della circolare 3546 del 7 dicembre 2026"
+      ],
+      "articles": [],
+      "amount": "7.746.965 euro per il Comune di Brindisi e 8.707.907,98 euro per gli altri comuni, dotazioni lorde del compenso di gestione",
+      "dateType": "scadenza",
+      "category": "Imprese",
+      "date": "2027-04-20T12:00:00+02:00",
+      "allDay": false,
+      "status": "attiva",
+      "lastVerified": "2026-12-23T01:01:19+01:00"
+    },
+    {
+      "id": "cnpp-pensioni-romene-in-italia-certificato-vita-31-marzo-2027",
+      "slug": "cnpp-pensioni-romene-in-italia-certificato-vita-31-marzo-2027",
+      "title": "Pensioni romene in Italia: certificato di esistenza in vita entro il 31 marzo",
+      "shortTitle": "Pensioni romene: certificato di vita",
+      "summary": "Per i pensionati non residenti in Romania ai quali si applica la verifica CNPP, la prima finestra del 2027 va dal 1° gennaio al 31 marzo. La mancata trasmissione comporta la sospensione dal mese successivo.",
+      "sourceUrl": "https://www.cnpp.ro/activitati-cnpp/relatii-internationale/pensii-internationale/certificatul-de-viata/",
+      "sourceName": "Casa Națională de Pensii Publice (CNPP)",
+      "audience": "Pensionati",
+      "region": "Tutta Italia",
+      "how": "Scaricare il modello romeno-italiano dalla pagina CNPP. Firmarlo in presenza di un’autorità abilitata (tra quelle citate dalla CNPP, consolati, notai, medici di famiglia e patronati INAS, INCA o ITAL UIL). Inviarlo alla cassa pensionistica territoriale romena competente per posta, fax o e-mail. La ripresa dopo sospensione segue le condizioni e la prescrizione indicate dalla CNPP.",
+      "requirements": [
+        "Pensione romena in pagamento su conto in Romania o all’estero",
+        "Residenza fuori dalla Romania",
+        "Assenza di mandatario con procura speciale e obbligo di comunicazione nei termini descritti dalla CNPP"
+      ],
+      "articles": [],
+      "amount": "Continuità del pagamento della pensione",
+      "dateType": "scadenza",
+      "category": "Pensioni",
+      "date": "2027-03-31T23:59:59+02:00",
+      "allDay": true,
+      "status": "attiva",
+      "lastVerified": "2026-12-23T01:01:19+01:00"
+    },
+    {
+      "id": "campionati-filosofia-iscrizioni-11-gennaio-2027",
+      "slug": "campionati-filosofia-iscrizioni-11-gennaio-2027",
+      "title": "Campionati di Filosofia 2026-27: iscrizioni entro l’11 gennaio",
+      "shortTitle": "Campionati di Filosofia",
+      "summary": "La XXV edizione è rivolta agli studenti della scuola secondaria di secondo grado e fa parte del programma di valorizzazione delle eccellenze.",
+      "sourceUrl": "https://www.istruzioneer.gov.it/2026/12/22/xxv-edizione-campionati-di-filosofia-a-s-2026-27/",
+      "sourceName": "Ufficio scolastico regionale Emilia-Romagna · MIM",
+      "audience": "Scuole e studenti",
+      "region": "Tutta Italia",
+      "how": "Le scuole interessate consultano l’avviso e le istruzioni della manifestazione e presentano le domande entro l’11 gennaio 2027.",
+      "requirements": [
+        "Scuola secondaria di secondo grado",
+        "Seguire le modalità della competizione indicate nella nota ufficiale"
+      ],
+      "articles": [],
+      "amount": "Partecipazione ai campionati",
+      "dateType": "scadenza",
+      "category": "Formazione",
+      "date": "2027-01-11T23:59:59+01:00",
+      "allDay": true,
+      "status": "attiva",
+      "lastVerified": "2026-12-23T01:01:19+01:00"
+    },
+    {
+      "id": "avellino-ato-concorsi-quattro-posti-21-gennaio-2027",
+      "slug": "avellino-ato-concorsi-quattro-posti-21-gennaio-2027",
+      "title": "ATO Avellino: concorsi per quattro posti, domande entro il 21 gennaio",
+      "shortTitle": "ATO Avellino: quattro posti",
+      "summary": "Il portale inPA indica quattro posti complessivi, con procedure per specialista contabile, ingegnere o architetto e collaboratore amministrativo.",
+      "sourceUrl": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=636877f2f2904427a519972b6fbb6882",
+      "sourceName": "Ambito Territoriale Ottimale di Avellino · inPA",
+      "audience": "Candidati",
+      "region": "Campania",
+      "how": "Consultare il bando del profilo scelto e utilizzare il relativo collegamento di candidatura inPA entro le 23:59 del 21 gennaio 2027.",
+      "requirements": [
+        "Requisiti specifici del profilo indicati nei bandi",
+        "Presentazione della domanda entro la scadenza"
+      ],
+      "articles": [],
+      "amount": "4 posti complessivi",
+      "dateType": "scadenza",
+      "category": "Concorsi",
+      "date": "2027-01-21T23:59:00+01:00",
+      "allDay": false,
+      "status": "attiva",
+      "lastVerified": "2026-12-23T01:01:19+01:00"
+    },
+    {
+      "id": "inaf-arcetri-collaboratore-amministrativo-legge-68-21-gennaio-2027",
+      "slug": "inaf-arcetri-collaboratore-amministrativo-legge-68-21-gennaio-2027",
+      "title": "INAF Arcetri: un posto di collaboratore amministrativo riservato, domande entro il 21 gennaio",
+      "shortTitle": "INAF Arcetri: collaboratore riservato",
+      "summary": "Concorso per titoli ed esami per un collaboratore di amministrazione, VII livello, a tempo pieno e indeterminato presso l’Osservatorio astrofisico di Arcetri. Riservato ai soggetti dell’articolo 1 della legge 68/1999.",
+      "sourceUrl": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=8048ca244e2e485a948da6b587d9851c",
+      "sourceName": "INAF · inPA",
+      "audience": "Candidati categorie riservate",
+      "region": "Toscana",
+      "how": "Leggere il bando 2026INAFAMM-OAA-Legge68-009 e inviare la candidatura attraverso il collegamento PICA indicato su inPA entro le 23:59 del 21 gennaio.",
+      "requirements": [
+        "Appartenenza alle categorie di cui all’articolo 1 della legge 68/1999",
+        "Requisiti del bando ufficiale"
+      ],
+      "articles": [],
+      "amount": "1 posto a tempo pieno e indeterminato",
+      "dateType": "scadenza",
+      "category": "Concorsi",
+      "date": "2027-01-21T23:59:00+01:00",
+      "allDay": false,
+      "status": "attiva",
+      "lastVerified": "2026-12-23T01:01:19+01:00"
     }
   ]
 }
