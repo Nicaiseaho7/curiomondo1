@@ -1,5 +1,5 @@
 {
-  "lastVerified": "2026-12-23T01:01:19+01:00",
+  "lastVerified": "2026-12-24T01:05:42+01:00",
   "items": [
     {
       "id": "ape-sociale-domanda-30-novembre-2026",
@@ -1221,21 +1221,28 @@
       "sourceName": "Ebitemp",
       "audience": "Lavoratrici e lavoratori in somministrazione",
       "region": "Tutta Italia",
-      "how": "Invia la domanda tramite MyEbitemp, anche con l’assistenza di uno sportello sindacale. Allega le ricevute nominative o, se non disponibili, un riepilogo rilasciato dal gestore. Se presenti a gennaio una richiesta per mensili dell’anno precedente, vale come una delle quattro richieste del nuovo anno.",
+      "how": "Presenta la domanda su MyEbitemp, anche tramite uno sportello sindacale. Se mancano le ricevute nominative, chiedi al venditore un riepilogo degli abbonamenti con intestatario, costo e validità. La richiesta a gennaio per i mensili dell’anno precedente occupa una delle quattro richieste del nuovo anno. Gli importi rimborsati non sono detraibili nella dichiarazione dei redditi: conserva la documentazione e verifica eventuali rimborsi successivi con il CAF. Per la detrazione conta l’anno del pagamento; qui invece conta l’anno di fine validità del pass.",
       "requirements": [
         "Comune di lavoro diverso da quello di residenza o domicilio",
         "Alla prima richiesta, almeno 30 giorni di contratto incluse le proroghe; nei mesi successivi, almeno 7 giorni consecutivi di contratto",
         "Abbonamenti extraurbani nominativi mensili, plurimensili o annuali pagati dal richiedente; almeno 70 euro cumulativi per richiesta",
         "Biglietti singoli, carnet e abbonamenti settimanali esclusi"
       ],
-      "articles": [],
+      "articles": [
+        {
+          "url": "/approfondimenti/detrazione-abbonamenti-trasporto-pubblico-730-documenti.html",
+          "title": "Detrazione degli abbonamenti al trasporto pubblico: documenti e 730",
+          "image": "",
+          "description": ""
+        }
+      ],
       "amount": "Fino al costo sostenuto, con tetti di 180 euro al mese e 1.440 euro l’anno",
       "dateType": "scadenza",
       "category": "Bonus",
       "date": "2027-01-31T23:59:59+01:00",
       "allDay": true,
       "status": "attiva",
-      "lastVerified": "2026-12-15T01:04:22+01:00"
+      "lastVerified": "2026-12-24T01:05:42+01:00"
     },
     {
       "id": "servizio-civile-delegati-candidature-28-dicembre-2026",
@@ -1794,12 +1801,12 @@
       "slug": "campionati-filosofia-iscrizioni-11-gennaio-2027",
       "title": "Campionati di Filosofia 2026-27: iscrizioni entro l’11 gennaio",
       "shortTitle": "Campionati di Filosofia",
-      "summary": "La XXV edizione è rivolta agli studenti della scuola secondaria di secondo grado e fa parte del programma di valorizzazione delle eccellenze.",
-      "sourceUrl": "https://www.istruzioneer.gov.it/2026/12/22/xxv-edizione-campionati-di-filosofia-a-s-2026-27/",
-      "sourceName": "Ufficio scolastico regionale Emilia-Romagna · MIM",
+      "summary": "La XXXV edizione è riservata agli studenti della scuola secondaria di secondo grado e fa parte del programma di valorizzazione delle eccellenze.",
+      "sourceUrl": "https://istruzioneveneto.gov.it/20261223_44367/",
+      "sourceName": "MIM · USR Veneto",
       "audience": "Scuole e studenti",
       "region": "Tutta Italia",
-      "how": "Le scuole interessate consultano l’avviso e le istruzioni della manifestazione e presentano le domande entro l’11 gennaio 2027.",
+      "how": "Le scuole interessate compilano il modulo di partecipazione su www.philolympia.org entro l’11 gennaio 2027, seguendo la nota ministeriale 222548 e il regolamento.",
       "requirements": [
         "Scuola secondaria di secondo grado",
         "Seguire le modalità della competizione indicate nella nota ufficiale"
@@ -1811,7 +1818,7 @@
       "date": "2027-01-11T23:59:59+01:00",
       "allDay": true,
       "status": "attiva",
-      "lastVerified": "2026-12-23T01:01:19+01:00"
+      "lastVerified": "2026-12-24T01:05:42+01:00"
     },
     {
       "id": "avellino-ato-concorsi-quattro-posti-21-gennaio-2027",
@@ -1860,6 +1867,186 @@
       "allDay": false,
       "status": "attiva",
       "lastVerified": "2026-12-23T01:01:19+01:00"
+    },
+    {
+      "id": "iscrizioni-scuola-2027-2028-16-febbraio-2027",
+      "slug": "iscrizioni-scuola-2027-2028-16-febbraio-2027",
+      "title": "Iscrizioni scolastiche 2027/28: domande entro il 16 febbraio",
+      "shortTitle": "Iscrizioni scolastiche 2027/28",
+      "summary": "Il Ministero ha fissato la finestra dal 12 gennaio 2027 alle 8:00 al 16 febbraio alle 20:00 per le iscrizioni alle classi iniziali.",
+      "sourceUrl": "https://ra.istruzioneer.gov.it/2026/12/23/iscrizioni-per-lanno-scolastico-2027-28-invio-delle-domande-dal-12-gennaio-al-16-febbraio/",
+      "sourceName": "MIM · Ufficio scolastico di Ravenna",
+      "audience": "Famiglie",
+      "region": "Tutta Italia",
+      "how": "Per primaria e secondarie statali utilizzare la piattaforma Unica; per la scuola dell’infanzia presentare la domanda alla scuola, secondo modalità indicate dalla nota ministeriale. Consultare gli istituti per il codice e per eventuali indicazioni specifiche.",
+      "requirements": [
+        "Iscrizione alla classe iniziale",
+        "Seguire le modalità della nota MIM n. 222952 del 22 dicembre 2026"
+      ],
+      "articles": [
+        {
+          "url": "/notizie/scuola-iscrizioni-2027-2028-domande-12-gennaio-16-febbraio-24-12-2026.html",
+          "title": "Iscrizioni scolastiche 2027/28, le date e le modalità",
+          "image": "",
+          "description": ""
+        }
+      ],
+      "amount": "",
+      "dateType": "scadenza",
+      "category": "Formazione",
+      "date": "2027-02-16T20:00:00+01:00",
+      "allDay": false,
+      "status": "attiva",
+      "lastVerified": "2026-12-24T01:05:42+01:00"
+    },
+    {
+      "id": "new-design-xv-iscrizioni-15-gennaio-2027",
+      "slug": "new-design-xv-iscrizioni-15-gennaio-2027",
+      "title": "New Design XV: iscrizioni delle scuole entro il 15 gennaio",
+      "shortTitle": "New Design XV",
+      "summary": "La competizione nazionale di progettazione è rivolta agli studenti del terzo, quarto e quinto anno dei licei artistici.",
+      "sourceUrl": "https://istruzioneveneto.gov.it/20261223_44379/",
+      "sourceName": "MIM · USR Veneto",
+      "audience": "Licei artistici",
+      "region": "Tutta Italia",
+      "how": "L’istituzione scolastica compila il modulo dedicato su www.new-design.it entro il 15 gennaio; consultare la nota 223415 e il bando per le regole del progetto.",
+      "requirements": [
+        "Licei artistici statali o paritari",
+        "Studenti del III, IV e V anno"
+      ],
+      "articles": [
+        {
+          "url": "/notizie/new-design-2027-concorso-licei-artistici-iscrizioni-24-12-2026.html",
+          "title": "New Design 2027: concorso per i licei artistici",
+          "image": "",
+          "description": ""
+        }
+      ],
+      "amount": "",
+      "dateType": "scadenza",
+      "category": "Formazione",
+      "date": "2027-01-15T23:59:59+01:00",
+      "allDay": true,
+      "status": "attiva",
+      "lastVerified": "2026-12-24T01:05:42+01:00"
+    },
+    {
+      "id": "concorso-legalita-merito-scuole-22-gennaio-2027",
+      "slug": "concorso-legalita-merito-scuole-22-gennaio-2027",
+      "title": "Concorso legalità e merito: candidature delle scuole entro il 22 gennaio",
+      "shortTitle": "Concorso legalità e merito",
+      "summary": "Decima edizione del progetto nazionale sulla cultura della legalità, rivolto alle classi terze, quarte e quinte delle scuole secondarie di secondo grado.",
+      "sourceUrl": "https://istruzioneveneto.gov.it/20261223_44357/",
+      "sourceName": "MIM · USR Veneto",
+      "audience": "Scuole secondarie di secondo grado",
+      "region": "Tutta Italia",
+      "how": "Caricare la scheda di candidatura esclusivamente sulla piattaforma PimerMonitor entro le ore 12:00 del 22 gennaio 2027. Leggere la nota e il bando.",
+      "requirements": [
+        "Istituzioni scolastiche statali o paritarie",
+        "Classi terze, quarte e quinte",
+        "Non possono candidarsi le scuole che hanno partecipato nelle ultime tre edizioni"
+      ],
+      "articles": [
+        {
+          "url": "/notizie/concorso-scuole-legalita-merito-decima-edizione-gennaio-24-12-2026.html",
+          "title": "Concorso scuole, legalità e merito: decima edizione",
+          "image": "",
+          "description": ""
+        }
+      ],
+      "amount": "",
+      "dateType": "scadenza",
+      "category": "Formazione",
+      "date": "2027-01-22T12:00:00+01:00",
+      "allDay": false,
+      "status": "attiva",
+      "lastVerified": "2026-12-24T01:05:42+01:00"
+    },
+    {
+      "id": "inail-autoliquidazione-premio-16-febbraio-2027",
+      "slug": "inail-autoliquidazione-premio-16-febbraio-2027",
+      "title": "INAIL autoliquidazione 2026/27: versamento entro il 16 febbraio",
+      "shortTitle": "INAIL: pagamento autoliquidazione",
+      "summary": "Scade il versamento del premio in unica soluzione o della prima rata; gli eventuali contributi associativi sono da pagare integralmente entro la stessa data.",
+      "sourceUrl": "https://www.inail.it/portale/it/atti-e-documenti/note-provvedimenti-e-istruzioni-operative/istruzioni-operative/istruzione-operativa.2026.12.istr-op-autoliq-26-27.html",
+      "sourceName": "INAIL",
+      "audience": "Datori di lavoro",
+      "region": "Tutta Italia",
+      "how": "Consultare le basi di calcolo e le istruzioni INAIL per il modello F24. Se le retribuzioni previste nel 2027 sono inferiori a quelle del 2026, inviare entro lo stesso giorno la comunicazione motivata tramite Riduzione Presunto.",
+      "requirements": [
+        "Datori di lavoro soggetti all’autoliquidazione",
+        "Verificare basi di calcolo e eventuali riduzioni"
+      ],
+      "articles": [
+        {
+          "url": "/notizie/inail-autoliquidazione-2026-2027-istruzioni-scadenze-23-12-2026.html",
+          "title": "INAIL, istruzioni e scadenze per l’autoliquidazione 2026/27",
+          "image": "",
+          "description": ""
+        }
+      ],
+      "amount": "",
+      "dateType": "scadenza",
+      "category": "Imprese",
+      "date": "2027-02-16T23:59:59+01:00",
+      "allDay": true,
+      "status": "attiva",
+      "lastVerified": "2026-12-24T01:05:42+01:00"
+    },
+    {
+      "id": "inail-autoliquidazione-dichiarazione-retribuzioni-1-marzo-2027",
+      "slug": "inail-autoliquidazione-dichiarazione-retribuzioni-1-marzo-2027",
+      "title": "INAIL: dichiarazione delle retribuzioni 2026 entro il 1° marzo",
+      "shortTitle": "INAIL: dichiarazione salari",
+      "summary": "Le istruzioni per l’autoliquidazione fissano al 1° marzo il termine per trasmettere le retribuzioni effettivamente corrisposte nel 2026.",
+      "sourceUrl": "https://www.inail.it/portale/it/atti-e-documenti/note-provvedimenti-e-istruzioni-operative/istruzioni-operative/istruzione-operativa.2026.12.istr-op-autoliq-26-27.html",
+      "sourceName": "INAIL",
+      "audience": "Datori di lavoro",
+      "region": "Tutta Italia",
+      "how": "Per le posizioni assicurative territoriali utilizzare AL.P.I. online oppure Invio telematico Dichiarazione Salari. Per le posizioni del settore navigazione seguire il servizio specifico indicato dall’INAIL.",
+      "requirements": [
+        "Posizione assicurativa interessata",
+        "Dati retributivi effettivi del 2026"
+      ],
+      "articles": [
+        {
+          "url": "/notizie/inail-autoliquidazione-2026-2027-istruzioni-scadenze-23-12-2026.html",
+          "title": "INAIL, istruzioni e scadenze per l’autoliquidazione 2026/27",
+          "image": "",
+          "description": ""
+        }
+      ],
+      "amount": "",
+      "dateType": "scadenza",
+      "category": "Imprese",
+      "date": "2027-03-01T23:59:59+01:00",
+      "allDay": true,
+      "status": "attiva",
+      "lastVerified": "2026-12-24T01:05:42+01:00"
+    },
+    {
+      "id": "autolinee-toscane-vecchi-biglietti-31-gennaio-2027",
+      "slug": "autolinee-toscane-vecchi-biglietti-31-gennaio-2027",
+      "title": "Autolinee Toscane: ultimi giorni per utilizzare i titoli acquistati prima del 1° agosto",
+      "shortTitle": "Autolinee Toscane: vecchi biglietti",
+      "summary": "I titoli di viaggio acquistati prima del cambio tariffario del 1° agosto 2026 restano utilizzabili fino al 31 gennaio 2027.",
+      "sourceUrl": "https://www.at-bus.it/it/faq/biglietti",
+      "sourceName": "Autolinee Toscane",
+      "audience": "Viaggiatori con biglietti acquistati prima del cambio tariffario",
+      "region": "Toscana",
+      "how": "Utilizzare entro il 31 gennaio i biglietti e i carnet a tariffa precedente secondo le regole di validità del titolo. L’operatore esclude il cambio dei biglietti; dal 1° febbraio i titoli precedenti al cambio non sono più utilizzabili.",
+      "requirements": [
+        "Titolo acquistato prima del 1° agosto 2026",
+        "Rispettare le condizioni di validità e convalida previste dall’operatore"
+      ],
+      "articles": [],
+      "amount": "",
+      "dateType": "scadenza",
+      "category": "Altro",
+      "date": "2027-01-31T23:59:59+01:00",
+      "allDay": true,
+      "status": "attiva",
+      "lastVerified": "2026-12-24T01:05:42+01:00"
     }
   ]
 }
