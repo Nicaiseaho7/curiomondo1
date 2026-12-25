@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "meta": {
     "timezone": "Europe/Rome",
-    "lastVerified": "2026-12-23T01:01:19+01:00",
-    "verificationLabel": "Ultimo aggiornamento da fonti ufficiali: 23/12/2026 alle 01:01 (ora italiana)",
+    "lastVerified": "2026-12-25T01:05:45+01:00",
+    "verificationLabel": "Ultimo aggiornamento da fonti ufficiali: 25/12/2026 alle 01:05 (ora italiana)",
     "dataPolicy": "Sono pubblicati soltanto dati riscontrati in calendari o comunicazioni ufficiali. I campi non disponibili sono indicati come Non comunicato.",
     "officialSources": [
       {
@@ -2179,7 +2179,7 @@
       "territory": "Tutta Italia",
       "services": "Personale SBB Cargo Italia",
       "organizations": "OSR FILT-CGIL",
-      "status": "proclamato",
+      "status": "revocato",
       "guarantees": "Non comunicato",
       "national": true,
       "regions": [
@@ -2204,10 +2204,10 @@
         "valle-d-aosta",
         "veneto"
       ],
-      "verifiedAt": "2026-11-30T00:15:00+01:00",
+      "verifiedAt": "2026-12-25T01:05:45+01:00",
       "source": {
-        "label": "Calendario ufficiale MIT",
-        "url": "https://scioperi.mit.gov.it/mit2/public/scioperi"
+        "label": "Calendario ufficiale MIT · stato revocato",
+        "url": "https://scioperi.mit.gov.it/scioperi?stato=3&categoria=SBB"
       },
       "article": null
     },
@@ -3228,6 +3228,32 @@
       "source": {
         "label": "Calendario ufficiale MIT · stato In Programma",
         "url": "https://scioperi.mit.gov.it/scioperi?page=4"
+      },
+      "article": null
+    },
+    {
+      "id": "mit-2027-01-18-22-autorita-portuale-mar-tirreno-centrale",
+      "title": "Sciopero del personale dell’Autorità di sistema portuale del Mar Tirreno Centrale",
+      "startDate": "2027-01-18",
+      "endDate": "2027-01-22",
+      "startsAt": null,
+      "endsAt": null,
+      "scheduleText": "Intero turno di lavoro dal 18 al 22 gennaio; orari dei singoli turni non comunicati.",
+      "sector": "altri",
+      "sectorLabel": "Marittimo",
+      "territory": "Campania · Napoli e Salerno",
+      "services": "Personale dell’Autorità di Sistema Portuale del Mar Tirreno Centrale; eventuali variazioni operative non comunicate.",
+      "organizations": "OSR FILT-CGIL / FIT-CISL / UILT-UIL",
+      "status": "proclamato",
+      "guarantees": "Non comunicato",
+      "national": false,
+      "regions": [
+        "campania"
+      ],
+      "verifiedAt": "2026-12-25T01:05:45+01:00",
+      "source": {
+        "label": "Calendario ufficiale MIT",
+        "url": "https://scioperi.mit.gov.it/scioperi?page=3"
       },
       "article": null
     }

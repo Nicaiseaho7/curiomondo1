@@ -1,5 +1,5 @@
 {
-  "lastVerified": "2026-12-24T01:05:42+01:00",
+  "lastVerified": "2026-12-25T01:05:45+01:00",
   "items": [
     {
       "id": "ape-sociale-domanda-30-novembre-2026",
@@ -2047,6 +2047,38 @@
       "allDay": true,
       "status": "attiva",
       "lastVerified": "2026-12-24T01:05:42+01:00"
+    },
+    {
+      "id": "canone-tv-dichiarazione-non-detenzione-2027",
+      "slug": "canone-tv-dichiarazione-non-detenzione-2027",
+      "title": "Canone TV: dichiarazione di non detenzione per tutto il 2027",
+      "shortTitle": "Canone TV: dichiarazione non detenzione",
+      "summary": "Il Quadro A permette di dichiarare l’assenza di televisori per l’intero 2027. Il termine ordinario del 31 gennaio cade di domenica: in base alla regola generale dei giorni festivi, la data è lunedì 1° febbraio. È consigliabile trasmettere il modulo entro il 31 gennaio.",
+      "sourceUrl": "https://www.canone.rai.it/Ordinari/RisposteFAQ.aspx?ID=107",
+      "sourceName": "RAI · FAQ ufficiali sul canone TV",
+      "audience": "Intestatari di utenze elettriche domestiche residenziali senza TV",
+      "region": "Tutta Italia",
+      "how": "Compilare il Quadro A della dichiarazione sostitutiva e trasmetterlo tramite il servizio dell’Agenzia delle Entrate, un intermediario abilitato oppure, secondo le istruzioni ufficiali, mediante raccomandata senza busta. La data del 1° febbraio è calcolata secondo l’art. 7, comma 2, lettera l) del DL 70/2011; al momento della verifica non risulta ancora pubblicata una voce specifica nello scadenzario 2027 dell’Agenzia. Per prudenza, inviare prima del fine settimana. Il Quadro B, per chi paga su un’altra utenza della stessa famiglia anagrafica, segue regole diverse.",
+      "requirements": [
+        "Utenza elettrica domestica residenziale intestata al dichiarante",
+        "Nessun apparecchio televisivo detenuto da alcun componente della stessa famiglia anagrafica nelle abitazioni per cui il dichiarante è intestatario di utenza elettrica",
+        "Ripresentare ogni anno il Quadro A se permane il requisito"
+      ],
+      "articles": [
+        {
+          "url": "/approfondimenti/canone-rai-come-funziona-chi-paga-esenzioni.html",
+          "title": "Canone Rai: come funziona, chi paga e quali sono le esenzioni",
+          "image": "",
+          "description": ""
+        }
+      ],
+      "amount": "",
+      "dateType": "scadenza",
+      "category": "Fisco",
+      "date": "2027-02-01T23:59:59+01:00",
+      "allDay": true,
+      "status": "attiva",
+      "lastVerified": "2026-12-25T01:05:45+01:00"
     }
   ]
 }
