@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "meta": {
     "timezone": "Europe/Rome",
-    "lastVerified": "2026-12-25T01:05:45+01:00",
-    "verificationLabel": "Ultimo aggiornamento da fonti ufficiali: 25/12/2026 alle 01:05 (ora italiana)",
+    "lastVerified": "2026-12-26T01:05:39+01:00",
+    "verificationLabel": "Ultimo aggiornamento da fonti ufficiali: 26/12/2026 alle 01:05 (ora italiana)",
     "dataPolicy": "Sono pubblicati soltanto dati riscontrati in calendari o comunicazioni ufficiali. I campi non disponibili sono indicati come Non comunicato.",
     "officialSources": [
       {
@@ -3254,6 +3254,32 @@
       "source": {
         "label": "Calendario ufficiale MIT",
         "url": "https://scioperi.mit.gov.it/scioperi?page=3"
+      },
+      "article": null
+    },
+    {
+      "id": "cgil-2027-01-08-appalti-pulizie-sanita-liguria",
+      "title": "Sciopero degli addetti alle pulizie e alla sanificazione nelle strutture sanitarie",
+      "startDate": "2027-01-08",
+      "endDate": "2027-01-08",
+      "startsAt": null,
+      "endsAt": null,
+      "scheduleText": "Data proclamata: 8 gennaio. Durata e orari non comunicati.",
+      "sector": "altri",
+      "sectorLabel": "Sanità – appalti di pulizia",
+      "territory": "Liguria · Genova e strutture interessate",
+      "services": "Addetti ai servizi di pulizia e sanificazione di Coopservice e Gruppo Consoli (ex Pulitori ed Affini), negli appalti sanitari interessati dalla vertenza. Non riguarda indiscriminatamente il personale sanitario; strutture specifiche e variazioni operative non comunicate.",
+      "organizations": "Filcams CGIL / Fisascat CISL / UIL Trasporti",
+      "status": "proclamato",
+      "guarantees": "Non comunicato",
+      "national": false,
+      "regions": [
+        "liguria"
+      ],
+      "verifiedAt": "2026-12-26T01:05:39+01:00",
+      "source": {
+        "label": "CGIL Liguria – comunicato del 22 dicembre",
+        "url": "https://www.liguria.cgil.it/notizie/sanita-e-appalti-nessuna-intesa-in-prefettura-proclamato-lo-sciopero-per-l8-gennaio-i-sindacati-lanciano-lallarme-su-stipendi-poveri-e-rischio-infezioni-negli-ospedali.html"
       },
       "article": null
     }
