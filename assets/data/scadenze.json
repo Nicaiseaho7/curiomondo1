@@ -1,5 +1,5 @@
 {
-  "lastVerified": "2026-12-26T01:05:39+01:00",
+  "lastVerified": "2026-12-27T01:07:14+01:00",
   "items": [
     {
       "id": "ape-sociale-domanda-30-novembre-2026",
@@ -2111,6 +2111,96 @@
       "allDay": true,
       "status": "attiva",
       "lastVerified": "2026-12-26T01:05:39+01:00"
+    },
+    {
+      "id": "voto-fuori-sede-iscrizione-31-dicembre-2026",
+      "slug": "voto-fuori-sede-iscrizione-31-dicembre-2026",
+      "title": "Voto fuori sede per studio o lavoro: iscrizione entro il 31 dicembre",
+      "shortTitle": "Elettori fuori sede: iscrizione 2027",
+      "summary": "Chi è già domiciliato temporaneamente fuori regione per studio o lavoro, con permanenza prevista di almeno nove mesi, presenta la richiesta entro il 31 dicembre 2026 per le consultazioni del 2027. La disciplina riguarda politiche, europee e referendum costituzionali e abrogativi, non elezioni comunali o regionali.",
+      "sourceUrl": "https://dait.interno.gov.it/elezioni/circolari/circolare-dait-n65-del-15-ottobre-2026",
+      "sourceName": "Ministero dell’Interno · Circolare DAIT 65 del 15 ottobre 2026",
+      "audience": "Elettori fuori sede per studio o lavoro già in possesso dei requisiti",
+      "region": "Tutta Italia",
+      "how": "Presentare la domanda al Comune di temporaneo domicilio di persona o tramite i canali telematici indicati nell’avviso comunale, usando il modello ministeriale. Allegare documento valido e prova della condizione oppure autodichiarazione prevista dalla legge. L’iscrizione è annuale. Se i requisiti maturano dopo il 31 dicembre, il termine è 30 giorni dal loro raggiungimento, e in ogni caso non oltre il 45º giorno prima della consultazione. Per cura e assistenza valgono termini e requisiti distinti; consultare la circolare.",
+      "requirements": [
+        "Essere elettore iscritto nelle liste di un Comune di una regione diversa da quella del domicilio temporaneo",
+        "Permanenza prevista di almeno nove mesi per studio o lavoro",
+        "Documento di identità e documentazione o autodichiarazione secondo il modello ufficiale"
+      ],
+      "articles": [
+        {
+          "url": "/notizie/voto-fuori-sede-legge-180-domande-comuni.html",
+          "title": "Voto fuori sede, la nuova procedura è in vigore: chi deve muoversi entro il 31 dicembre",
+          "image": "/assets/images/editorial-auto/voto-fuori-sede-legge-180-domande-comuni-v1002-1200.webp",
+          "description": ""
+        }
+      ],
+      "amount": "",
+      "dateType": "scadenza",
+      "category": "Altro",
+      "date": "2026-12-31T23:59:59+01:00",
+      "allDay": true,
+      "status": "attiva",
+      "lastVerified": "2026-12-27T01:07:14+01:00"
+    },
+    {
+      "id": "inps-ipost-gravi-malattie-certificato-31-gennaio-2027",
+      "slug": "inps-ipost-gravi-malattie-certificato-31-gennaio-2027",
+      "title": "INPS ex IPOST, contributo per grave malattia: certificato entro il 31 gennaio",
+      "shortTitle": "Gravi malattie IPOST: certificato",
+      "summary": "Scadenza distinta dalla domanda online del 31 dicembre 2026. Chi richiede il contributo per grave malattia deve spedire il certificato medico originale entro il 31 gennaio 2027; il mancato invio equivale a rinuncia. La regola riguarda soltanto la graduatoria per grave malattia.",
+      "sourceUrl": "https://www.inps.it/content/dam/inps-site/it/scorporati/welfare-bandi/2026/11/Bando_177/Allegati/1173_bando-contributi-ai-soggetti-in-condizione-di-disabilita-con-necessita-di-sostegno-intensivo-e-contributi-grave-malattia-gestione-ex-ipost-anno-2026.pdf#page=9",
+      "sourceName": "INPS · Bando ex IPOST 2026, art. 7",
+      "audience": "Richiedenti del contributo per grave malattia ex IPOST",
+      "region": "Tutta Italia",
+      "how": "Dopo aver inoltrato la domanda, spedire l’originale con raccomandata A/R oppure assicurata convenzionale A/R all’indirizzo INPS indicato nell’articolo 7 del bando, riportando sulla busta la dicitura richiesta. Per più beneficiari, inserire gli originali in buste separate nella medesima spedizione. Il 31 gennaio cade di domenica: organizzare l’invio in anticipo, senza presumere una proroga. Il bando considera la data di spedizione.",
+      "requirements": [
+        "Domanda di partecipazione presentata entro il 31 dicembre 2026 alle 12:00",
+        "Certificato originale con data dal 31 dicembre 2025 in poi che attesti la condizione nel 2026",
+        "Spedizione con la modalità e l’indirizzo specificati dall’articolo 7"
+      ],
+      "articles": [
+        {
+          "url": "/notizie/inps-ipost-disabilita-gravi-malattie-scadenza-31-dicembre-25-12-2026.html",
+          "title": "Contributi IPOST per disabilità e malattie gravi, domande entro il 31 dicembre",
+          "image": "/assets/images/editorial-auto/2026/12/25/inps-ipost-disabilita-gravi-malattie-scadenza-31-dicembre-25-12-2026-v1939-1200.webp",
+          "description": ""
+        }
+      ],
+      "amount": "",
+      "dateType": "scadenza",
+      "category": "Salute",
+      "date": "2027-01-31T23:59:59+01:00",
+      "allDay": true,
+      "status": "attiva",
+      "lastVerified": "2026-12-27T01:07:14+01:00"
+    },
+    {
+      "id": "inps-borse-studio-its-academy-24-febbraio-2027",
+      "slug": "inps-borse-studio-its-academy-24-febbraio-2027",
+      "title": "INPS, borse ITS Academy 2026/27: domande entro il 24 febbraio",
+      "shortTitle": "Borse ITS Academy 2026/27",
+      "summary": "Il bando offre 120 borse da 4.000 euro a studenti maggiorenni fuori sede figli o orfani di iscritti alla Gestione unitaria delle prestazioni creditizie e sociali. La domanda è aperta dal 27 gennaio alle 12 e chiude il 24 febbraio 2027 alle 12.",
+      "sourceUrl": "https://www.inps.it/content/dam/inps-site/it/scorporati/welfare-bandi/2026/12/Bando_178/Allegati/1183_bando-borse-di-studio-its-a-a-2026-2027.pdf",
+      "sourceName": "INPS · Bando ITS Academy a.a. 2026/2027",
+      "audience": "Studenti ITS maggiorenni fuori sede figli o orfani di iscritti alla Gestione unitaria",
+      "region": "Tutta Italia",
+      "how": "Lo studente presenta autonomamente la domanda nel Portale prestazioni welfare, scegliendo la prestazione ITS dopo l’accesso con SPID, CIE o CNS. È possibile presentare DSU per ISEE 2027 prima della domanda; in assenza di DSU valida si applica il punteggio della fascia superiore. Controllare i dati e l’eventuale riesame entro il 3 marzo; per gli ammessi con riserva sono previsti altri adempimenti entro il 21 aprile.",
+      "requirements": [
+        "Iscrizione del titolare del diritto alla Gestione unitaria da almeno un anno, anche non continuativo, e mantenimento fino al termine del bando",
+        "ITS in Comune di diversa provincia ad almeno 100 km dalla residenza",
+        "Titolo di studio conseguito negli anni scolastici indicati dall’articolo 3, frequenza minima ove richiesta",
+        "Contratto di alloggio o documentazione equivalente prevista; assenza di contributi analoghi oltre metà della borsa"
+      ],
+      "articles": [],
+      "amount": "4.000 euro ciascuna, 120 borse",
+      "dateType": "scadenza",
+      "category": "Formazione",
+      "date": "2027-02-24T12:00:00+01:00",
+      "allDay": false,
+      "status": "attiva",
+      "lastVerified": "2026-12-27T01:07:14+01:00"
     }
   ]
 }
