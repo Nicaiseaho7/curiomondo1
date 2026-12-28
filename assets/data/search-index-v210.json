@@ -1,6 +1,306 @@
 {
-  "version": 1958,
+  "version": 1959,
   "items": [
+    {
+      "title": "Politica sui social, lo scontro prevale per sette leader su dieci",
+      "excerpt": "Reputation Manager ha analizzato tre mesi di comunicazione politica su Facebook, Instagram, TikTok e X.",
+      "url": "/notizie/reputation-manager-politici-social-antagonismo-sette-leader-28-12-2026.html",
+      "section": "Italia"
+    },
+    {
+      "title": "Giappone, si dimette il ministro dell’Istruzione Yoshihiro Seki",
+      "excerpt": "La premier Takaichi accetta il passo indietro dopo le contestazioni sulla raccolta di fondi per attività politiche.",
+      "url": "/notizie/giappone-seki-dimissioni-ministro-istruzione-28-12-2026.html",
+      "section": "Mondo"
+    },
+    {
+      "title": "Ex Ilva, Eni conferma il contratto mensile per la fornitura di gas",
+      "excerpt": "L’accordo in scadenza a fine gennaio tutela la continuità del treno nastri di Taranto; le condizioni potranno essere rinegoziate.",
+      "url": "/notizie/ex-ilva-eni-contratto-gas-gennaio-28-12-2026.html",
+      "section": "Economia"
+    },
+    {
+      "title": "NBA, Charlotte rimonta 22 punti e batte Miami 129-123",
+      "excerpt": "Brandon Miller segna 33 punti e guida gli Hornets al quarto successo di fila; non bastano 27 punti e 10 rimbalzi di Antetokounmpo.",
+      "url": "/notizie/nba-hornets-miami-129-123-rimonta-miller-28-12-2026.html",
+      "section": "Sport"
+    },
+    {
+      "title": "Rimini celebra Nanni Moretti con la retrospettiva Caro Nanni",
+      "excerpt": "Da oggi al febbraio 2027, la Cineteca ripercorre la carriera del regista; il 20 gennaio la consegna del Premio Fellini.",
+      "url": "/notizie/rimini-caro-nanni-retrospettiva-moretti-28-dicembre-28-12-2026.html",
+      "section": "Cultura / Film e Serie TV"
+    },
+    {
+      "title": "Capodanno, le indicazioni dell'OIPA per proteggere cani e gatti",
+      "excerpt": "L'organizzazione per la protezione degli animali invita a preparare ricoveri tranquilli e a prevenire il rischio di fuga.",
+      "url": "/notizie/capodanno-oipa-proteggere-animali-botti-feste-28-12-2026.html",
+      "section": "Italia"
+    },
+    {
+      "title": "Malesia, il re conferma la continuità del governo dopo la crisi della coalizione",
+      "excerpt": "Il palazzo reale indica che i ministri resteranno al loro posto fino allo scioglimento del Parlamento.",
+      "url": "/notizie/malesia-palazzo-reale-conferma-continuita-governo-28-12-2026.html",
+      "section": "Mondo"
+    },
+    {
+      "title": "Cina, concluse le due indagini sulle barriere commerciali degli Stati Uniti",
+      "excerpt": "Il ministero del Commercio ha annunciato che i risultati saranno pubblicati successivamente, senza comunicare nuovi provvedimenti.",
+      "url": "/notizie/cina-concluse-indagini-barriere-commerciali-usa-28-12-2026.html",
+      "section": "Economia"
+    },
+    {
+      "title": "NBA, Orlando supera Milwaukee 113-92 con 27 punti di Porter Jr.",
+      "excerpt": "Il terzo quarto risulta determinante: i Magic accelerano con un parziale di 34-19 e conservano il vantaggio fino alla sirena.",
+      "url": "/notizie/nba-orlando-milwaukee-113-92-porter-jr-28-12-2026.html",
+      "section": "Sport"
+    },
+    {
+      "title": "Bologna, Titizé porta il teatro di Finzi Pasca all’Arena del Sole",
+      "excerpt": "Quattro repliche dal 29 al 31 dicembre, tra maschere, danza e acrobazia in una Venezia immaginaria.",
+      "url": "/notizie/bologna-titize-finzi-pasca-arena-sole-29-31-dicembre-28-12-2026.html",
+      "section": "Cultura"
+    },
+    {
+      "title": "Morto Giampiero Giron, anestesista del primo trapianto di cuore italiano",
+      "excerpt": "La Fondazione Villa Salus di Mestre ha annunciato la scomparsa del professore emerito dell'Università di Padova.",
+      "url": "/notizie/giampiero-giron-anestesista-primo-trapianto-cuore-italia-28-12-2026.html",
+      "section": "Italia"
+    },
+    {
+      "title": "Slovacchia, Fico incontra Putin a Mosca: energia e Ucraina sul tavolo",
+      "excerpt": "Il premier slovacco ribadisce la volontà di mantenere il dialogo con la Russia; l’opposizione critica la visita.",
+      "url": "/notizie/slovacchia-fico-putin-incontro-energia-mosca-28-12-2026.html",
+      "section": "Mondo"
+    },
+    {
+      "title": "Thailandia, la produzione manifatturiera cresce del 7,66% a novembre",
+      "excerpt": "La domanda tecnologica e il recupero delle attività dopo le alluvioni sostengono l’indice diffuso dal ministero dell’Industria.",
+      "url": "/notizie/thailandia-produzione-manifatturiera-novembre-766-28-12-2026.html",
+      "section": "Economia"
+    },
+    {
+      "title": "Mondiali di hockey U20, Finlandia ancora vincente: 5-2 alla Germania",
+      "excerpt": "Tre assist di Matias Vanhanen, doppiette di Oscar Hemming e Anttoni Uronen: la selezione finlandese mantiene il primo posto nel girone A.",
+      "url": "/notizie/hockey-mondiali-u20-finlandia-germania-5-2-vanhanen-28-12-2026.html",
+      "section": "Sport"
+    },
+    {
+      "title": "Le fotografie storiche aiutano a ricostruire l’ecologia prima dei satelliti",
+      "excerpt": "Uno studio pubblicato su Wild mostra come recuperare decenni di informazioni ambientali per le praterie del Nebraska.",
+      "url": "/notizie/ecologia-nebraska-archivi-storici-praterie-uccelli-satelliti-28-12-2026.html",
+      "section": "Cultura"
+    },
+    {
+      "title": "Incendio nel cantiere di Porto Marghera, due addetti intossicati",
+      "excerpt": "Le operazioni di spegnimento hanno interessato un'imbarcazione in costruzione nello stabilimento di Fincantieri.",
+      "url": "/notizie/fincantieri-porto-marghera-incendio-nave-costruzione-28-12-2026.html",
+      "section": "Italia"
+    },
+    {
+      "title": "Sudafrica, nuova spedizione della nave Agulhas II verso l’Antartide",
+      "excerpt": "La partenza da Città del Capo è programmata per il 28 dicembre, con una sosta all’isola Marion.",
+      "url": "/notizie/sudafrica-antartide-agulhas-ii-spedizione-2027-28-12-2026.html",
+      "section": "Mondo"
+    },
+    {
+      "title": "Thailandia, via libera all’investimento di Delta Electronics da 13,6 miliardi di baht",
+      "excerpt": "Il progetto amplia la capacità produttiva di componenti per infrastrutture digitali e server; l’avvio è previsto nell’ottobre 2027.",
+      "url": "/notizie/thailandia-delta-electronics-investimento-136-miliardi-baht-28-12-2026.html",
+      "section": "Economia"
+    },
+    {
+      "title": "Mondiali di hockey U20, Bissig decide Svizzera-Norvegia al supplementare",
+      "excerpt": "La Svizzera conquista due punti grazie al 3-2 di Edmonton, con la rete decisiva a tredici secondi dalla conclusione del tempo aggiuntivo.",
+      "url": "/notizie/hockey-u20-svizzera-norvegia-3-2-bissig-28-12-2026.html",
+      "section": "Sport"
+    },
+    {
+      "title": "Dal delta del Fiume delle Perle una cronaca di undicimila anni di monsoni",
+      "excerpt": "La stratigrafia di Xiqiao rivela alternanze fra periodi umidi e fasi di minori precipitazioni nell’Olocene.",
+      "url": "/notizie/cina-delta-fiume-perle-sedimenti-monsone-11000-anni-28-12-2026.html",
+      "section": "Cultura"
+    },
+    {
+      "title": "Caso Ranucci, disposto il giudizio immediato per quattro imputati",
+      "excerpt": "Il gip di Roma ha accolto la richiesta della Procura. L'udienza è fissata per il 16 febbraio a Velletri.",
+      "url": "/notizie/ranucci-giudizio-immediato-quattro-imputati-28-12-2026.html",
+      "section": "Italia"
+    },
+    {
+      "title": "Filippine, sale a 58.500 pesos la copertura ambulatoriale per le persone con HIV",
+      "excerpt": "Il nuovo programma PhilHealth HOPE-Treat entrerà in vigore il 1° gennaio 2027.",
+      "url": "/notizie/filippine-philhealth-aumento-rimborso-hiv-gennaio-2027-28-12-2026.html",
+      "section": "Mondo"
+    },
+    {
+      "title": "Cadeler, contratto fino a 300 milioni di euro per fondazioni eoliche in Europa",
+      "excerpt": "Le operazioni marittime dovrebbero iniziare nel primo semestre 2028 e restano legate alla decisione definitiva d’investimento del progetto.",
+      "url": "/notizie/cadeler-contratto-fondazioni-eolico-offshore-europa-28-12-2026.html",
+      "section": "Economia"
+    },
+    {
+      "title": "Slittino naturale, tre successi azzurri nella Coppa del Mondo junior a Winterleiten",
+      "excerpt": "Nina Castiglioni precede Lotte Mulser nel singolo femminile; Michael Noah Tinzl vince quello maschile e gli azzurri chiudono al primo posto anche nel doppio.",
+      "url": "/notizie/slittino-naturale-junior-winterleiten-castiglioni-tinzl-28-12-2026.html",
+      "section": "Sport"
+    },
+    {
+      "title": "Nanoparticelle nell’acqua, sei materiali mostrano comportamenti diversi",
+      "excerpt": "Uno studio dell’Università di Pechino confronta dissoluzione e aggregazione in differenti condizioni chimiche.",
+      "url": "/notizie/pechino-nanoparticelle-metalli-acqua-aggregazione-dissoluzione-28-12-2026.html",
+      "section": "Cultura"
+    },
+    {
+      "title": "Milano, donna trovata morta in una struttura ricettiva: un fermo",
+      "excerpt": "I carabinieri stanno ricostruendo l'accaduto. Il provvedimento riguarda un uomo di 31 anni.",
+      "url": "/notizie/milano-donna-morta-struttura-ricettiva-fermo-28-12-2026.html",
+      "section": "Italia"
+    },
+    {
+      "title": "Filippine, Kanlaon resta al livello 3: registrati 142 terremoti vulcanici",
+      "excerpt": "L’istituto di vulcanologia ribadisce le indicazioni di evacuazione e monitora l’eventuale intensificazione dell’attività.",
+      "url": "/notizie/filippine-kanlaon-allerta-vulcano-142-terremoti-28-12-2026.html",
+      "section": "Mondo"
+    },
+    {
+      "title": "Finlandia, SRV firma un contratto da 29 milioni per una nuova scuola",
+      "excerpt": "Il progetto municipale di Turku prevede una struttura di circa 10.600 metri quadrati, con apertura nella primavera del 2029.",
+      "url": "/notizie/finlandia-srv-scuola-luolavuori-turku-29-milioni-28-12-2026.html",
+      "section": "Economia"
+    },
+    {
+      "title": "Volley A1, Milano supera Novara al tie-break con 34 punti di Egonu",
+      "excerpt": "Il confronto del 26 dicembre ad Assago, davanti a 7.603 spettatori, si conclude con il 15-8 decisivo della Numia.",
+      "url": "/notizie/volley-a1-novara-milano-tie-break-egonu-34-28-12-2026.html",
+      "section": "Sport"
+    },
+    {
+      "title": "Agriturismo, uno studio rumeno propone di usare meglio i posti letto esistenti",
+      "excerpt": "I dati 2001–2025 della contea di Gorj mostrano un calo dell’occupazione nonostante l’aumento dell’offerta.",
+      "url": "/notizie/romania-gorj-agriturismo-piattaforma-digitale-occupazione-28-12-2026.html",
+      "section": "Cultura"
+    },
+    {
+      "title": "Carceri, Antigone chiede interventi urgenti a Regina Coeli",
+      "excerpt": "L'associazione e la Uil Penitenziaria richiamano l'attenzione sulle condizioni di detenzione e sulla prevenzione del disagio.",
+      "url": "/notizie/antigone-regina-coeli-prevenzione-suicidi-sovraffollamento-28-12-2026.html",
+      "section": "Italia"
+    },
+    {
+      "title": "Tanzania, le alluvioni a Dar es Salaam coinvolgono circa 3.750 persone",
+      "excerpt": "La Croce Rossa segnala danni alle abitazioni e agli impianti dell'acqua in cinque distretti della regione.",
+      "url": "/notizie/tanzania-dar-es-salaam-alluvioni-3750-persone-ifrc-28-12-2026.html",
+      "section": "Mondo"
+    },
+    {
+      "title": "Ahlsell, confermato il 98,25% nell’offerta su Meier Tobler",
+      "excerpt": "La transazione tra il distributore svedese e il gruppo svizzero di impiantistica dovrebbe essere regolata il 7 gennaio 2027.",
+      "url": "/notizie/ahlsell-meier-tobler-esito-definitivo-9825-28-12-2026.html",
+      "section": "Economia"
+    },
+    {
+      "title": "Volley femminile, Macerata torna al successo contro Consolini al quinto set",
+      "excerpt": "Il 3-2 del 26 dicembre porta le marchigiane a dieci punti; 21 di Piomboni e un decisivo 15-13 nel tie-break.",
+      "url": "/notizie/volley-a1-macerata-consolini-piomboni-3-2-28-12-2026.html",
+      "section": "Sport"
+    },
+    {
+      "title": "Etiopia, uno studio simula gli effetti del clima sugli invasi dell’Omo",
+      "excerpt": "Ricercatori di Jimma e Rostock valutano possibili variazioni nella produzione idroelettrica di due bacini.",
+      "url": "/notizie/etiopia-omo-gibe-invasi-idroelettrici-scenari-climatici-28-12-2026.html",
+      "section": "Cultura"
+    },
+    {
+      "title": "Meteo di San Silvestro, piogge e neve sulle Alpi attese dal 30 dicembre",
+      "excerpt": "Le previsioni indicano un cambiamento a partire da mercoledì, con clima più freddo al Nord dopo il passaggio perturbato.",
+      "url": "/notizie/meteo-san-silvestro-2026-perturbazione-piogge-neve-alpi-28-12-2026.html",
+      "section": "Italia"
+    },
+    {
+      "title": "Bolivia, dichiarato lo stato di disastro nel dipartimento di La Paz",
+      "excerpt": "Il governo locale mobilita risorse per le comunità danneggiate dalle piogge e dalle esondazioni dei fiumi.",
+      "url": "/notizie/bolivia-la-paz-dichiarato-disastro-alluvioni-recupero-28-12-2026.html",
+      "section": "Mondo"
+    },
+    {
+      "title": "Brasile, Seagems riceve un incarico condizionato per lavori sottomarini",
+      "excerpt": "La commessa stimata in 30 milioni di dollari dovrebbe occupare la nave Jade per circa 88 giorni dall’agosto 2027.",
+      "url": "/notizie/brasile-seagems-paratus-jade-commessa-condizionata-28-12-2026.html",
+      "section": "Economia"
+    },
+    {
+      "title": "NHL, Nazar segna due volte nel finale: Chicago batte Philadelphia 3-1",
+      "excerpt": "I Blackhawks ritrovano Patrick Kane e Spencer Knight, interrompendo la serie di sei incontri a punti dei Flyers.",
+      "url": "/notizie/nhl-chicago-philadelphia-nazar-3-1-28-12-2026.html",
+      "section": "Sport"
+    },
+    {
+      "title": "Manutenzione stradale, un indice unisce costi, durata ed emissioni",
+      "excerpt": "La proposta SDCI valuta alternative tecniche attraverso tre criteri, con simulazioni basate su dati del Messico.",
+      "url": "/notizie/strade-manutenzione-indice-costi-durata-emissioni-sdci-28-12-2026.html",
+      "section": "Cultura"
+    },
+    {
+      "title": "Emilia-Romagna, 27 mila libri ai nuovi nati nel 2026",
+      "excerpt": "Presentato il nuovo Patto regionale per la lettura: il programma dei kit proseguirà per le famiglie nel 2027 e nel 2028.",
+      "url": "/notizie/emilia-romagna-kit-lettura-neonati-patto-regionale-28-12-2026.html",
+      "section": "Italia"
+    },
+    {
+      "title": "Yemen, oltre 13.400 contatti con pazienti grazie alle équipe di emergenza",
+      "excerpt": "Il bilancio OMS riguarda nove missioni sanitarie effettuate fra ottobre e novembre in tre governatorati.",
+      "url": "/notizie/yemen-oms-squadre-emergenza-sanitaria-13435-contatti-28-12-2026.html",
+      "section": "Mondo"
+    },
+    {
+      "title": "Centiel, eliminata dal portafoglio ordini una commessa da 35,5 milioni di franchi",
+      "excerpt": "L’azienda svizzera non ha ricevuto l’anticipo previsto dal contratto per un centro dati europeo; confermate le previsioni per il 2027.",
+      "url": "/notizie/centiel-commessa-data-center-ritiro-portafoglio-28-12-2026.html",
+      "section": "Economia"
+    },
+    {
+      "title": "NFL, Tampa Bay supera Atlanta 26-9 e vince entrambi gli scontri stagionali",
+      "excerpt": "I Buccaneers prevalgono al Mercedes-Benz Stadium: 360 yard offensive contro 199, nessun touchdown concesso ai Falcons.",
+      "url": "/notizie/nfl-tampa-bay-atlanta-26-9-mayfield-28-12-2026.html",
+      "section": "Sport"
+    },
+    {
+      "title": "Studenti-atleti, coordinare scuola e sport può ridurre i conflitti di ruolo",
+      "excerpt": "Lo studio cinese su 465 partecipanti rileva associazioni con comunicazione, sostegno e pianificazione a lungo termine.",
+      "url": "/notizie/cina-studenti-atleti-conflitto-sport-studio-universita-28-12-2026.html",
+      "section": "Cultura"
+    },
+    {
+      "title": "Foggiano, sequestrati articoli pirotecnici irregolari prima di Capodanno",
+      "excerpt": "La Guardia di finanza ha controllato tre esercizi commerciali. Quattro persone risultano denunciate.",
+      "url": "/notizie/foggia-controlli-articoli-pirotecnici-denunce-28-12-2026.html",
+      "section": "Italia"
+    },
+    {
+      "title": "Vietnam, direttiva per il Tết 2027: beni essenziali, trasporti e sicurezza",
+      "excerpt": "Il primo ministro assegna alle autorità compiti per garantire servizi e assistenza durante il Capodanno lunare.",
+      "url": "/notizie/vietnam-direttiva-capodanno-lunare-tet-2027-28-12-2026.html",
+      "section": "Mondo"
+    },
+    {
+      "title": "India, allo studio un programma nazionale per aiutare gli esportatori a usare gli accordi commerciali",
+      "excerpt": "Gli incontri sono previsti dal 5 gennaio al 5 febbraio 2027, con attenzione alle piccole imprese nei distretti manifatturieri.",
+      "url": "/notizie/india-programma-esportatori-accordi-commerciali-gennaio-28-12-2026.html",
+      "section": "Economia"
+    },
+    {
+      "title": "NHL, Anaheim supera Colorado 4-3 con un gol decisivo di Gauthier",
+      "excerpt": "Leo Carlsson contribuisce con tre punti, Nathan MacKinnon segna una doppietta per gli Avalanche ma non evita la sconfitta.",
+      "url": "/notizie/nhl-anaheim-colorado-4-3-carlsson-gauthier-28-12-2026.html",
+      "section": "Sport"
+    },
+    {
+      "title": "Un algoritmo stima come le sostanze si distribuiscono sulla superficie delle piante",
+      "excerpt": "La ricerca pubblicata su Toxics valuta la capacità dei modelli di prevedere l’interazione con aria e acqua.",
+      "url": "/notizie/ia-cuticola-piante-coefficienti-ripartizione-sostanze-tossiche-28-12-2026.html",
+      "section": "Cultura"
+    },
     {
       "title": "Arredissima, l’Antitrust apre un’istruttoria sulle promozioni e sui finanziamenti",
       "excerpt": "L’AGCM ipotizza che offerte indicate come limitate nel tempo venissero riproposte senza modifiche.",
