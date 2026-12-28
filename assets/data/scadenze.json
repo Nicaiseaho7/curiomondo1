@@ -1,5 +1,5 @@
 {
-  "lastVerified": "2026-12-27T01:07:14+01:00",
+  "lastVerified": "2026-12-28T01:00:40+01:00",
   "items": [
     {
       "id": "ape-sociale-domanda-30-novembre-2026",
@@ -2201,6 +2201,56 @@
       "allDay": false,
       "status": "attiva",
       "lastVerified": "2026-12-27T01:07:14+01:00"
+    },
+    {
+      "id": "iva-mensile-dicembre-18-gennaio-2027",
+      "slug": "iva-mensile-dicembre-18-gennaio-2027",
+      "title": "IVA mensile di dicembre 2026: liquidazione e versamento entro il 18 gennaio",
+      "shortTitle": "IVA mensile di dicembre",
+      "summary": "I contribuenti IVA mensili tenuti alla liquidazione ordinaria devono calcolare l’IVA riferita al mese precedente e versare l’eventuale imposta dovuta entro il 18 gennaio 2027, secondo lo scadenzario dell’Agenzia delle Entrate. Non si tratta dell’acconto IVA del 28 dicembre.",
+      "sourceUrl": "https://www1.agenziaentrate.gov.it/servizi/scadenzario/main.php?chi=10&come=507&cosa=26&entroil=18-01-2027&op=4",
+      "sourceName": "Agenzia delle Entrate – Scadenzario fiscale",
+      "audience": "Contribuenti IVA mensili",
+      "region": "Tutta Italia",
+      "how": "Effettuare la liquidazione e versare, se dovuta, l’imposta attraverso F24 telematico con codice tributo 6012. Utilizzare F24 Web/F24 online o i canali telematici dell’Agenzia, intermediario abilitato oppure, nei casi ammessi, i servizi di internet banking; per F24 a saldo zero si usano i canali dell’Agenzia. Per la contabilità affidata a terzi con opzione specifica verificare il distinto adempimento nello scadenzario.",
+      "requirements": [
+        "Contribuenti soggetti alla liquidazione IVA mensile ordinaria",
+        "Verificare il saldo a debito della liquidazione e gli eventuali acconti già versati",
+        "Codice tributo 6012 per il versamento IVA mensile di dicembre"
+      ],
+      "articles": [],
+      "amount": null,
+      "dateType": "scadenza",
+      "category": "Fisco",
+      "date": "2027-01-18T23:59:59+01:00",
+      "allDay": true,
+      "status": "attiva",
+      "lastVerified": "2026-12-28T01:00:40+01:00"
+    },
+    {
+      "id": "canone-rai-pensioni-esito-rateizzazione-15-gennaio-2027",
+      "slug": "canone-rai-pensioni-esito-rateizzazione-15-gennaio-2027",
+      "title": "Canone RAI in pensione: comunicazione esito rateizzazione entro il 15 gennaio",
+      "shortTitle": "Esito rateizzazione canone RAI",
+      "summary": "Entro il 15 gennaio 2027, gli enti pensionistici che corrispondono redditi di pensione non superiori a 18.000 euro annui comunicano al pensionato l’accoglimento o il mancato accoglimento della richiesta di pagamento rateale del canone RAI. È una scadenza per la comunicazione dell’ente, non per una nuova domanda del pensionato.",
+      "sourceUrl": "https://www1.agenziaentrate.gov.it/servizi/scadenzario/main.php?chi=4123&come=34&cosa=1194&entroil=15-01-2027&op=4&vista=0",
+      "sourceName": "Agenzia delle Entrate – Scadenzario fiscale",
+      "audience": "Enti pensionistici e pensionati che hanno già richiesto il pagamento rateale",
+      "region": "Tutta Italia",
+      "how": "Chi ha già presentato la richiesta controlla la comunicazione dell’ente che eroga la pensione. In caso di mancato accoglimento o mancata comunicazione, verificare la propria situazione con l’ente e le eventuali modalità alternative di pagamento. Non inviare una nuova richiesta sulla base di questa data.",
+      "requirements": [
+        "Domanda di pagamento rateale già presentata",
+        "Reddito di pensione non superiore a 18.000 euro annui",
+        "La comunicazione di esito spetta all’ente pensionistico"
+      ],
+      "articles": [],
+      "amount": null,
+      "dateType": "scadenza",
+      "category": "Pensioni",
+      "date": "2027-01-15T23:59:59+01:00",
+      "allDay": true,
+      "status": "attiva",
+      "lastVerified": "2026-12-28T01:00:40+01:00"
     }
   ]
 }
