@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Europe/Rome",
-  "lastVerified": "2026-12-29T13:45:00+01:00",
+  "lastVerified": "2026-12-29T13:51:15+01:00",
   "disclaimer": "Date, orari e disponibilità possono cambiare. Prima dell'acquisto verifica sempre la pagina ufficiale del promotore o della biglietteria autorizzata.",
   "events": [
     {
@@ -44205,12 +44205,12 @@
       "sourceUrl": "https://www.fisi.org/odermatt-si-prende-la-stelvio-sul-podio-anche-alexander-e-monney-casse-e-buon-settimo-sciata-solida/",
       "note": "Orario da programma FISI; modalità di accesso non comunicate.",
       "article": {
-        "url": "/notizie/sci-bormio-odermatt-prima-vittoria-discesa-casse-29-12-2026.html",
-        "title": "Bormio, Odermatt conquista la discesa sulla Stelvio: Casse settimo",
-        "description": "Prima vittoria nella libera valtellinese per lo svizzero, davanti ad Alexander e Monney. Martedì si disputa il superG.",
-        "image": "/assets/images/editorial-auto/2026/12/29/sci-bormio-odermatt-prima-vittoria-discesa-casse-29-12-2026-v1963-1200.webp"
+        "url": "/notizie/sci-bormio-superg-haaser-franzoni-ottavo-casse-decimo-29-12-2026.html",
+        "title": "SuperG di Bormio, Haaser vince sulla Stelvio: Franzoni ottavo",
+        "description": "L'austriaco precede Rogentin, con Odermatt e Haechler terzi a pari merito. Casse chiude decimo.",
+        "image": "/assets/images/editorial-auto/2026/12/29/sci-bormio-superg-haaser-franzoni-ottavo-casse-decimo-29-12-2026-v1966-1200.webp"
       },
-      "lastVerified": "2026-12-29T09:48:57+01:00"
+      "lastVerified": "2026-12-29T13:51:15+01:00"
     },
     {
       "kind": "evento",
@@ -44857,6 +44857,56 @@
         "image": "/assets/images/editorial-auto/2026/12/29/eurolega-virtus-bologna-olimpia-milano-30-dicembre-29-12-2026-v1965-1200.webp"
       },
       "lastVerified": "2026-12-29T13:45:00+01:00"
+    },
+    {
+      "kind": "evento",
+      "status": "annunciato",
+      "ticketStatus": "unknown",
+      "featured": false,
+      "ticketUrl": null,
+      "showTime": true,
+      "id": "napoli-mannight-2026-12-30",
+      "artist": "MANNight",
+      "city": "Napoli",
+      "province": "NA",
+      "region": "Campania",
+      "venue": "Museo Archeologico Nazionale",
+      "genre": "Museo",
+      "start": "2026-12-30T19:00:00+01:00",
+      "end": null,
+      "sourceUrl": "https://www.museoarcheologiconapoli.it/event/festivita-al-mann-aperture-eventi-attivita/",
+      "article": {
+        "url": "/notizie/napoli-mannight-museo-archeologico-30-dicembre-29-12-2026.html",
+        "title": "Napoli, MANNight il 30 dicembre: il museo archeologico apre di sera",
+        "description": "L'evento festivo prevede spettacoli dalle 20.30 e apertura fino alle 23.30.",
+        "image": "/assets/images/editorial-auto/2026/12/29/napoli-mannight-museo-archeologico-30-dicembre-29-12-2026-v1966-1200.webp"
+      },
+      "lastVerified": "2026-12-29T13:51:15+01:00"
+    },
+    {
+      "kind": "evento",
+      "status": "annunciato",
+      "ticketStatus": "unknown",
+      "featured": false,
+      "ticketUrl": null,
+      "showTime": true,
+      "id": "palermo-diapasong-2026-12-29",
+      "artist": "Diapasong",
+      "city": "Palermo",
+      "province": "PA",
+      "region": "Sicilia",
+      "venue": "Teatro Massimo, foyer",
+      "genre": "Musica",
+      "start": "2026-12-29T20:30:00+01:00",
+      "end": null,
+      "sourceUrl": "https://www.teatromassimo.it/event/gruppo-vocale-diapasong/",
+      "article": {
+        "url": "/notizie/palermo-teatro-massimo-diapasong-29-dicembre-29-12-2026.html",
+        "title": "Palermo, il gruppo vocale Diapasong al Teatro Massimo il 29 dicembre",
+        "description": "Il concerto nel foyer alle 20.30 fa parte degli appuntamenti musicali delle feste.",
+        "image": "/assets/images/editorial-auto/2026/12/29/palermo-teatro-massimo-diapasong-29-dicembre-29-12-2026-v1966-1200.webp"
+      },
+      "lastVerified": "2026-12-29T13:51:15+01:00"
     }
   ]
 }
