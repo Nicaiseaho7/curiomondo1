@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Europe/Rome",
-  "lastVerified": "2026-12-29T18:42:45+01:00",
+  "lastVerified": "2026-12-29T18:47:40+01:00",
   "disclaimer": "Date, orari e disponibilità possono cambiare. Prima dell'acquisto verifica sempre la pagina ufficiale del promotore o della biglietteria autorizzata.",
   "events": [
     {
@@ -36513,12 +36513,12 @@
       "ticketStatus": "unknown",
       "kind": "evento",
       "showTime": true,
-      "lastVerified": "2026-12-07T16:57:04+01:00",
+      "lastVerified": "2026-12-29T18:47:40+01:00",
       "article": {
-        "url": "/notizie/supercoppa-women-taranto-roma-juventus-biglietti-iacovone-07-12-2026.html",
-        "title": "Supercoppa Women a Taranto, biglietti in vendita da un euro",
-        "description": "La sfida si gioca il 10 gennaio alle 15 allo Iacovone. Prezzi da un euro e riduzioni per cinque categorie.",
-        "image": "/assets/images/editorial-auto/supercoppa-women-taranto-roma-juventus-biglietti-iacovone-07-12-2026-v1798-1200.webp"
+        "url": "/notizie/figc-supercoppa-women-taranto-frecciarossa-5500-biglietti-29-12-2026.html",
+        "title": "Supercoppa Women, oltre 5.500 biglietti venduti per Roma-Juventus a Taranto",
+        "description": "Frecciarossa diventa il title partner dell'incontro di gennaio secondo l'annuncio della FIGC.",
+        "image": "/assets/images/editorial-auto/2026/12/29/figc-supercoppa-women-taranto-frecciarossa-5500-biglietti-29-12-2026-v1968-1200.webp"
       },
       "ticketUrl": null
     },
@@ -45082,6 +45082,81 @@
         "image": "/assets/images/editorial-auto/2026/12/29/verona-archivio-stato-visite-mostra-documentaria-gennaio-29-12-2026-v1967-1200.webp"
       },
       "lastVerified": "2026-12-29T18:42:45+01:00"
+    },
+    {
+      "kind": "evento",
+      "status": "annunciato",
+      "ticketStatus": "unknown",
+      "featured": false,
+      "ticketUrl": null,
+      "showTime": true,
+      "id": "torino-musei-reali-capodanno-2027-01-01",
+      "artist": "Musei Reali – apertura di Capodanno",
+      "city": "Torino",
+      "province": "TO",
+      "region": "Piemonte",
+      "venue": "Musei Reali",
+      "genre": "Cultura",
+      "start": "2027-01-01T11:00:00+01:00",
+      "end": null,
+      "sourceUrl": "https://museireali.cultura.gov.it/",
+      "article": {
+        "url": "/notizie/torino-musei-reali-capodanno-apertura-straordinaria-tariffe-29-12-2026.html",
+        "title": "Torino, i Musei Reali apriranno anche il primo gennaio: aggiornate le tariffe",
+        "description": "L'istituto ha annunciato il 29 dicembre l'apertura straordinaria dalle 11 alle 19, modificando il precedente calendario festivo.",
+        "image": "/assets/images/editorial-auto/2026/12/29/torino-musei-reali-capodanno-apertura-straordinaria-tariffe-29-12-2026-v1968-1200.webp"
+      },
+      "lastVerified": "2026-12-29T18:47:40+01:00"
+    },
+    {
+      "kind": "evento",
+      "status": "annunciato",
+      "ticketStatus": "unknown",
+      "featured": false,
+      "ticketUrl": null,
+      "showTime": false,
+      "id": "torino-roadshow-trophy-lingotto-2027-01-05",
+      "artist": "Roadshow Trophy – Final Eight",
+      "city": "Torino",
+      "province": "TO",
+      "region": "Piemonte",
+      "venue": "Centro Commerciale Lingotto",
+      "genre": "Sport",
+      "start": "2027-01-05T00:00:00+01:00",
+      "end": null,
+      "sourceUrl": "https://www.legabasket.it/news/140560/final-eight-centro-commerciale-lingotto",
+      "article": {
+        "url": "/notizie/coppa-italia-basket-trofeo-lingotto-torino-gennaio-29-12-2026.html",
+        "title": "Basket, il trofeo della Final Eight arriva al Lingotto il 5 gennaio",
+        "description": "La Lega Basket porta la Coppa Italia in un centro commerciale di Torino prima delle finali di febbraio.",
+        "image": "/assets/images/editorial-auto/2026/12/29/coppa-italia-basket-trofeo-lingotto-torino-gennaio-29-12-2026-v1968-1200.webp"
+      },
+      "lastVerified": "2026-12-29T18:47:40+01:00"
+    },
+    {
+      "kind": "evento",
+      "status": "annunciato",
+      "ticketStatus": "unknown",
+      "featured": false,
+      "ticketUrl": null,
+      "showTime": false,
+      "id": "atletica-grosseto-assoluti-2027-07-31",
+      "artist": "Campionati Italiani Assoluti di atletica",
+      "city": "Grosseto",
+      "province": "GR",
+      "region": "Toscana",
+      "venue": "Stadio Carlo Zecchini",
+      "genre": "Sport",
+      "start": "2027-07-31T00:00:00+02:00",
+      "end": "2027-08-01T00:00:00+02:00",
+      "sourceUrl": "https://www.fidal.it/content/CAMPIONATI-ITALIANI-ASSOLUTI-2027-A-GROSSETO%21/188293",
+      "article": {
+        "url": "/notizie/atletica-grosseto-assoluti-31-luglio-1-agosto-2027-29-12-2026.html",
+        "title": "Atletica, Grosseto ospiterà i Campionati Italiani Assoluti del 2027",
+        "description": "Lo stadio Carlo Zecchini accoglierà l'appuntamento nazionale il 31 luglio e il 1° agosto, dopo il Challenge.",
+        "image": "/assets/images/editorial-auto/2026/12/29/atletica-grosseto-assoluti-31-luglio-1-agosto-2027-29-12-2026-v1968-1200.webp"
+      },
+      "lastVerified": "2026-12-29T18:47:40+01:00"
     }
   ]
 }
