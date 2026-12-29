@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "meta": {
     "timezone": "Europe/Rome",
-    "lastVerified": "2026-12-26T01:05:39+01:00",
-    "verificationLabel": "Ultimo aggiornamento da fonti ufficiali: 26/12/2026 alle 01:05 (ora italiana)",
+    "lastVerified": "2026-12-29T01:01:08+01:00",
+    "verificationLabel": "Ultimo aggiornamento da fonti ufficiali: 29/12/2026 alle 01:01 (ora italiana)",
     "dataPolicy": "Sono pubblicati soltanto dati riscontrati in calendari o comunicazioni ufficiali. I campi non disponibili sono indicati come Non comunicato.",
     "officialSources": [
       {
         "label": "Osservatorio sui conflitti sindacali del Ministero delle Infrastrutture e dei Trasporti",
-        "url": "https://scioperi.mit.gov.it/mit2/public/scioperi"
+        "url": "https://scioperi.mit.gov.it/scioperi"
       },
       {
         "label": "Calendario scioperi del Ministero delle Infrastrutture e dei Trasporti",
@@ -2840,18 +2840,18 @@
       "sector": "tpl",
       "sectorLabel": "Trasporto pubblico locale",
       "territory": "Firenze",
-      "services": "Personale GEST, servizio tramviario di Firenze.",
+      "services": "Linee tramviarie T1 e T2 di Firenze; possibili ritardi o cancellazioni fuori dalle fasce garantite, in base all’adesione allo sciopero.",
       "organizations": "OSP COBAS LAVORO PRIVATO",
       "status": "proclamato",
-      "guarantees": "Non comunicato",
+      "guarantees": "Servizio garantito dalle 06:30 alle 09:30 e dalle 17:00 alle 20:00.",
       "national": false,
       "regions": [
         "toscana"
       ],
-      "verifiedAt": "2026-12-23T01:01:19+01:00",
+      "verifiedAt": "2026-12-29T01:01:08+01:00",
       "source": {
-        "label": "Calendario ufficiale MIT · stato In Programma",
-        "url": "https://scioperi.mit.gov.it/scioperi"
+        "label": "GEST – avviso del 28 dicembre 2026",
+        "url": "https://www.gestramvia.it/tram-8-gennaio-sciopero-aziendale-di-24-ore-indetto-da-cobas/"
       },
       "article": null
     },
@@ -3239,7 +3239,7 @@
       "startsAt": null,
       "endsAt": null,
       "scheduleText": "Intero turno di lavoro dal 18 al 22 gennaio; orari dei singoli turni non comunicati.",
-      "sector": "altri",
+      "sector": "marittimo",
       "sectorLabel": "Marittimo",
       "territory": "Campania · Napoli e Salerno",
       "services": "Personale dell’Autorità di Sistema Portuale del Mar Tirreno Centrale; eventuali variazioni operative non comunicate.",
@@ -3250,7 +3250,7 @@
       "regions": [
         "campania"
       ],
-      "verifiedAt": "2026-12-25T01:05:45+01:00",
+      "verifiedAt": "2026-12-29T01:01:08+01:00",
       "source": {
         "label": "Calendario ufficiale MIT",
         "url": "https://scioperi.mit.gov.it/scioperi?page=3"
