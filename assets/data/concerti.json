@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Europe/Rome",
-  "lastVerified": "2026-12-29T09:54:51+01:00",
+  "lastVerified": "2026-12-29T13:45:00+01:00",
   "disclaimer": "Date, orari e disponibilità possono cambiare. Prima dell'acquisto verifica sempre la pagina ufficiale del promotore o della biglietteria autorizzata.",
   "events": [
     {
@@ -43447,8 +43447,13 @@
       "sourceUrl": "https://static-www.comune.napoli.it/wp-content/uploads/2026/12/CPN27-programma.pdf#page=2",
       "ticketUrl": "https://static-www.comune.napoli.it/wp-content/uploads/2026/12/CPN27-programma.pdf",
       "featured": false,
-      "article": null,
-      "lastVerified": "2026-12-28T01:00:40+01:00",
+      "article": {
+        "url": "/notizie/napoli-immaginari-mediterranei-capodanno-casa-musica-29-12-2026.html",
+        "title": "Napoli canta il mare, da Peppe Barra a Flo il concerto apre il programma di fine anno",
+        "description": "Immaginari Mediterranei è in programma alle 18.30 alla Casa della Musica del complesso Palapartenope.",
+        "image": "/assets/images/editorial-auto/2026/12/29/napoli-immaginari-mediterranei-capodanno-casa-musica-29-12-2026-v1965-1200.webp"
+      },
+      "lastVerified": "2026-12-29T13:45:00+01:00",
       "note": "La rassegna comunale è gratuita; sul palco anche altri interpreti delle sonorità mediterranee. Verificare modalità di accesso e disponibilità."
     },
     {
@@ -44752,6 +44757,106 @@
         "image": "/assets/images/editorial-auto/2026/12/29/mamma-ho-perso-aereo-roma-cineconcerto-29-dicembre-29-12-2026-v1964-1200.webp"
       },
       "lastVerified": "2026-12-29T09:54:51+01:00"
+    },
+    {
+      "kind": "evento",
+      "status": "annunciato",
+      "ticketStatus": "unknown",
+      "featured": false,
+      "ticketUrl": null,
+      "showTime": true,
+      "id": "sassari-metamorphosis-2026-12-29",
+      "artist": "Metamorphosis – collettiva di ceramica",
+      "city": "Sassari",
+      "province": "SS",
+      "region": "Sardegna",
+      "venue": "Padiglione Eugenio Tavolara",
+      "genre": "Mostra",
+      "start": "2026-12-29T18:00:00+01:00",
+      "end": null,
+      "sourceUrl": "https://www.comune.sassari.it/it/novita/notizia/Sassari-Destinazione-Natale-Tra-arte-musica-sapori-e-giochi-della-tradizione/",
+      "article": {
+        "url": "/notizie/sassari-metamorphosis-ceramica-padiglione-tavolara-29-12-2026.html",
+        "title": "Sassari, al Padiglione Tavolara apre la collettiva di ceramica Metamorphosis",
+        "description": "L’appuntamento delle 18 del 29 dicembre rientra nella rassegna cittadina dedicata al Natale.",
+        "image": "/assets/images/editorial-auto/2026/12/29/sassari-metamorphosis-ceramica-padiglione-tavolara-29-12-2026-v1965-1200.webp"
+      },
+      "lastVerified": "2026-12-29T13:45:00+01:00"
+    },
+    {
+      "kind": "evento",
+      "status": "annunciato",
+      "ticketStatus": "free",
+      "featured": false,
+      "ticketUrl": null,
+      "showTime": true,
+      "id": "bologna-ninive-visita-2026-12-29",
+      "artist": "Ninive – visita guidata",
+      "city": "Bologna",
+      "province": "BO",
+      "region": "Emilia-Romagna",
+      "venue": "Archiginnasio, Quadriloggiato superiore",
+      "genre": "Cultura",
+      "start": "2026-12-29T17:30:00+01:00",
+      "end": null,
+      "sourceUrl": "https://www.culturabologna.it/events/visita-guidata-mostra-ninive-la-citta-delle-biblioteche-nuove-scoperte-archeologiche-ed-epigrafiche-in-iraq-copia-aaeb1e",
+      "article": {
+        "url": "/notizie/bologna-ninive-tavolette-cuneiformi-visita-29-dicembre-29-12-2026.html",
+        "title": "Bologna, visita gratuita alle nuove scoperte sulla storia delle biblioteche di Ninive",
+        "description": "L’Archiginnasio ospita la visita delle 17.30 del 29 dicembre, con le ricerche archeologiche dell’Università di Bologna.",
+        "image": "/assets/images/editorial-auto/2026/12/29/bologna-ninive-tavolette-cuneiformi-visita-29-dicembre-29-12-2026-v1965-1200.webp"
+      },
+      "lastVerified": "2026-12-29T13:45:00+01:00"
+    },
+    {
+      "kind": "evento",
+      "status": "annunciato",
+      "ticketStatus": "free",
+      "featured": false,
+      "ticketUrl": null,
+      "showTime": true,
+      "id": "palermo-morricone-teatro-apparte-2026-12-29",
+      "artist": "Inseguendo quel suono – omaggio a Morricone",
+      "city": "Palermo",
+      "province": "PA",
+      "region": "Sicilia",
+      "venue": "Teatro Apparte, via Furitano 5",
+      "genre": "Musica",
+      "start": "2026-12-29T21:00:00+01:00",
+      "end": null,
+      "sourceUrl": "https://docs.comune.palermo.it/accade-a-palermo-dettaglio.php?id=2166",
+      "article": {
+        "url": "/notizie/palermo-morricone-inseguendo-quel-suono-teatro-apparte-29-12-2026.html",
+        "title": "Palermo, una serata su Ennio Morricone unisce il biografo De Rosa e la musica dal vivo",
+        "description": "Al Teatro Apparte, alle 21 del 29 dicembre, l’incontro gratuito con Fausto Beccalossi e Claudio Farinone.",
+        "image": "/assets/images/editorial-auto/2026/12/29/palermo-morricone-inseguendo-quel-suono-teatro-apparte-29-12-2026-v1965-1200.webp"
+      },
+      "lastVerified": "2026-12-29T13:45:00+01:00"
+    },
+    {
+      "kind": "evento",
+      "status": "annunciato",
+      "ticketStatus": "unknown",
+      "featured": false,
+      "ticketUrl": null,
+      "showTime": true,
+      "id": "virtus-bologna-olimpia-milano-eurolega-2026-12-30",
+      "artist": "EuroLeague – Virtus Bologna-Olimpia Milano",
+      "city": "Bologna",
+      "province": "BO",
+      "region": "Emilia-Romagna",
+      "venue": "",
+      "genre": "Basket",
+      "start": "2026-12-30T20:30:00+01:00",
+      "end": null,
+      "sourceUrl": "https://www.virtus.it/evento/virtus-bologna-vs-armani-olimpia-milan-2026-12-30-2030/",
+      "article": {
+        "url": "/notizie/eurolega-virtus-bologna-olimpia-milano-30-dicembre-29-12-2026.html",
+        "title": "Eurolega, Virtus Bologna e Olimpia Milano si affrontano il 30 dicembre",
+        "description": "Il derby italiano è in programma mercoledì sera alle 20.30. Bologna arriva da una serie positiva in Europa e in campionato.",
+        "image": "/assets/images/editorial-auto/2026/12/29/eurolega-virtus-bologna-olimpia-milano-30-dicembre-29-12-2026-v1965-1200.webp"
+      },
+      "lastVerified": "2026-12-29T13:45:00+01:00"
     }
   ]
 }
