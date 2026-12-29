@@ -1,6 +1,306 @@
 {
-  "version": 1966,
+  "version": 1967,
   "items": [
+    {
+      "title": "Manovra 2027, il Senato approva il bilancio con 107 sì e 60 no",
+      "excerpt": "Concluso l’esame parlamentare senza modifiche rispetto al testo della Camera. La fiducia sull’articolo 1 aveva ottenuto 112 voti favorevoli.",
+      "url": "/notizie/manovra-senato-voto-finale-107-60-2027-29-12-2026.html",
+      "section": "Italia"
+    },
+    {
+      "title": "Mongolia, insediato il nuovo leader buddista: Pechino interviene sulla successione",
+      "excerpt": "La cerimonia di Ulan Bator riconosce a un ragazzo di undici anni il ruolo di decimo Bogd Gegeen. La Cina ribadisce la propria posizione sul Dalai Lama.",
+      "url": "/notizie/mongolia-insediamento-bogd-gegeen-reazione-cina-29-12-2026.html",
+      "section": "Mondo"
+    },
+    {
+      "title": "Stati Uniti, i prezzi delle case arretrano dello 0,6% a ottobre",
+      "excerpt": "L'indice FHFA resta in aumento dell'1,5% sui dodici mesi; forti differenze tra le nove divisioni territoriali.",
+      "url": "/notizie/usa-fhfa-prezzi-case-ottobre-2026-calano-06-29-12-2026.html",
+      "section": "Economia"
+    },
+    {
+      "title": "Sci, Della Mea quinta nello slalom di Gosau: Shiffrin firma la vittoria numero 111",
+      "excerpt": "L'azzurra ottiene il suo miglior piazzamento in Coppa del Mondo. Doppietta statunitense con Moltzan seconda.",
+      "url": "/notizie/sci-gosau-slalom-shiffrin-della-mea-quinta-29-12-2026.html",
+      "section": "Sport"
+    },
+    {
+      "title": "Aquileia, le epigrafi romane diventano protagoniste di un laboratorio al museo",
+      "excerpt": "Tre appuntamenti fino al 31 dicembre, dedicati alla lettura delle iscrizioni e al futuro allestimento delle gallerie lapidarie.",
+      "url": "/notizie/aquileia-laboratorio-parole-di-pietra-epigrafi-29-12-2026.html",
+      "section": "Cultura"
+    },
+    {
+      "title": "Ucraina, il Governo approva la proroga degli aiuti per il 2027",
+      "excerpt": "Il decreto cornice ottiene il via libera del Consiglio dei ministri. La Lega distingue l’autorizzazione da eventuali nuove forniture.",
+      "url": "/notizie/cdm-proroga-autorizzazione-aiuti-ucraina-2027-29-12-2026.html",
+      "section": "Italia"
+    },
+    {
+      "title": "Giappone e Israele, Takaichi ed Eisenkot rilanciano il dialogo diplomatico",
+      "excerpt": "Primo colloquio telefonico dopo l'insediamento del governo israeliano: Tokyo insiste sulla stabilizzazione del Medio Oriente, compresa la situazione palestinese.",
+      "url": "/notizie/giappone-israele-colloquio-takaichi-eisenkot-29-12-2026.html",
+      "section": "Mondo"
+    },
+    {
+      "title": "Texas, industria in accelerazione a dicembre: indice della produzione a 20,2",
+      "excerpt": "La Dallas Fed rileva nuovi ordini in crescita, ma peggiorano i giudizi generali sulle condizioni economiche.",
+      "url": "/notizie/texas-dallas-fed-manifattura-dicembre-2026-indice-produzione-29-12-2026.html",
+      "section": "Economia"
+    },
+    {
+      "title": "Basket, Tazé Moore torna in Serie A: Verona annuncia il rinforzo",
+      "excerpt": "La guardia statunitense, già a Varese, arriva dopo una parentesi cinese con i Nanjing Monkey Kings.",
+      "url": "/notizie/basket-verona-ingaggio-taze-moore-29-12-2026.html",
+      "section": "Sport"
+    },
+    {
+      "title": "Torino, al MUFANT la seconda giornata del festival Fa’ Natale Fantasy",
+      "excerpt": "Il 30 dicembre incontri sulle fate, narrativa fantascientifica, pittura in diretta e una visita alle illustrazioni ispirate a Tolkien.",
+      "url": "/notizie/torino-mufant-natale-fantasy-festival-fate-tolkien-29-12-2026.html",
+      "section": "Cultura"
+    },
+    {
+      "title": "Senato, accolte le dimissioni di Versace e Garavaglia",
+      "excerpt": "Due avvicendamenti a Palazzo Madama: Monica Colombo sostituisce Giusy Versace, mentre Marzia Casolati subentra a Massimo Garavaglia.",
+      "url": "/notizie/senato-dimissioni-versace-garavaglia-colombo-casolati-29-12-2026.html",
+      "section": "Italia"
+    },
+    {
+      "title": "Ghana, riprendono gli esami di laboratorio al Korle Bu dopo lo sciopero",
+      "excerpt": "La mediazione della Commissione nazionale del lavoro ha permesso il ritorno in servizio dei lavoratori. Il prossimo confronto è previsto per gennaio.",
+      "url": "/notizie/ghana-korle-bu-ripresa-laboratori-dopo-sciopero-29-12-2026.html",
+      "section": "Mondo"
+    },
+    {
+      "title": "IREM raccoglie 10 milioni con un minibond garantito da SACE",
+      "excerpt": "CDP e Mediocredito Centrale sottoscrivono in parti uguali l'emissione quinquennale del gruppo industriale siracusano.",
+      "url": "/notizie/irem-minibond-10-milioni-cdp-mcc-sace-29-12-2026.html",
+      "section": "Economia"
+    },
+    {
+      "title": "Tennis giovanile, Toscana e Piemonte-Valle d'Aosta vincono a Tirrenia",
+      "excerpt": "La Final Four della Coppa d'Inverno si apre con il 4-2 dei campioni in carica e il doppio decisivo contro le Marche.",
+      "url": "/notizie/tennis-coppa-inverno-tirrenia-prima-giornata-toscana-piemonte-29-12-2026.html",
+      "section": "Sport"
+    },
+    {
+      "title": "Rimini, tre proiezioni di Una lunghissima ombra al Fellini Museum",
+      "excerpt": "Il 30 dicembre al Palazzo del Fulgor il lavoro audiovisivo di Andrea Laszlo De Simone, lungo 67 minuti.",
+      "url": "/notizie/rimini-cinemino-fellini-museum-una-lunghissima-ombra-29-12-2026.html",
+      "section": "Cultura / Film e Serie TV"
+    },
+    {
+      "title": "Alta formazione artistica e musicale, via libera definitivo alla riforma AFAM",
+      "excerpt": "Il nuovo regolamento prevede risorse ordinarie riunite in un fondo, valutazione e una quota premiale crescente.",
+      "url": "/notizie/afam-cdm-riforma-programmazione-valutazione-29-12-2026.html",
+      "section": "Italia"
+    },
+    {
+      "title": "Filippine, assistiti 2.500 lavoratori in Arabia Saudita per rientrare durante le feste",
+      "excerpt": "Il Dipartimento per i lavoratori migranti ha organizzato biglietti gratuiti per persone rimaste senza volo o in attesa di una nuova partenza.",
+      "url": "/notizie/filippine-lavoratori-arabia-saudita-biglietti-rientro-29-12-2026.html",
+      "section": "Mondo"
+    },
+    {
+      "title": "Assoreti, nelle reti di consulenza 4,3 miliardi di raccolta netta a novembre",
+      "excerpt": "Il cumulato 2026 arriva a 62,4 miliardi, superando il volume di tutto l'anno precedente.",
+      "url": "/notizie/assoreti-raccolta-novembre-2026-43-miliardi-29-12-2026.html",
+      "section": "Economia"
+    },
+    {
+      "title": "Cricket, Smith tiene aperto il Boxing Day Test: Australia avanti di 87 punti",
+      "excerpt": "A Melbourne il quarto giorno si conclude con l'Australia a 233/4 nel secondo innings, dopo i 374 punti neozelandesi.",
+      "url": "/notizie/cricket-melbourne-boxing-day-test-smith-quarto-giorno-29-12-2026.html",
+      "section": "Sport"
+    },
+    {
+      "title": "Verona, visite guidate alle mostre dell’Archivio di Stato anche il 5 gennaio",
+      "excerpt": "Dopo l'appuntamento del 29 dicembre il programma delle festività propone una nuova visita ai due percorsi documentari.",
+      "url": "/notizie/verona-archivio-stato-visite-mostra-documentaria-gennaio-29-12-2026.html",
+      "section": "Cultura"
+    },
+    {
+      "title": "Bonus strumenti musicali 2027: fino a 500 euro per gli studenti del primo anno",
+      "excerpt": "La misura prevista dai commi 681 e 682 del bilancio riguarda conservatori e sezioni musicali dei licei. Necessario il decreto attuativo.",
+      "url": "/notizie/bonus-strumenti-musicali-500-euro-studenti-2027-29-12-2026.html",
+      "section": "Italia"
+    },
+    {
+      "title": "Egitto, nuovi strumenti ONU per rendere più resilienti le reti idriche",
+      "excerpt": "A un incontro tecnico al Cairo presentati tre strumenti per valutare i rischi, prevenire interruzioni e organizzare il ripristino degli impianti.",
+      "url": "/notizie/egitto-undrr-resilienza-reti-idriche-29-12-2026.html",
+      "section": "Mondo"
+    },
+    {
+      "title": "SACE SRV rinnova il consiglio, Patrizia Liberati nominata presidente",
+      "excerpt": "L'assemblea nomina i nuovi organi per il periodo fino all'approvazione del bilancio 2027; confermato il direttore generale.",
+      "url": "/notizie/sace-srv-governance-liberati-presidente-2026-29-12-2026.html",
+      "section": "Economia"
+    },
+    {
+      "title": "NFL, Detroit piega i Giants 17-10: due touchdown di Jahmyr Gibbs",
+      "excerpt": "La vittoria del Monday Night porta i Lions a dodici successi stagionali e prepara lo scontro con Chicago.",
+      "url": "/notizie/nfl-detroit-giants-monday-night-gibbs-29-12-2026.html",
+      "section": "Sport"
+    },
+    {
+      "title": "Proteine prima di un intervento articolare, l’Università del Connecticut presenta il test PAST",
+      "excerpt": "La ricerca illustra un questionario rapido sui consumi alimentari: la validazione iniziale su 48 persone non basta ancora per l'uso generalizzato.",
+      "url": "/notizie/uconn-past-valutare-proteine-preoperatorio-anziani-29-12-2026.html",
+      "section": "Cultura"
+    },
+    {
+      "title": "INPS, nasce il Fondo Valore nuovi nati: 100 euro all’anno per il risparmio previdenziale",
+      "excerpt": "La legge di bilancio istituisce una posizione individuale per i bambini nati dal 1° gennaio 2027. Previsti anche versamenti familiari volontari.",
+      "url": "/notizie/inps-valore-nuovi-nati-risparmio-previdenza-2027-29-12-2026.html",
+      "section": "Italia"
+    },
+    {
+      "title": "Somalia, WFP e Unione europea predispongono 70 barche per gli aiuti durante le inondazioni",
+      "excerpt": "Mezzi, carburante e depositi mobili sono stati distribuiti preventivamente nelle aree a rischio per garantire la continuità dell'assistenza.",
+      "url": "/notizie/somalia-wfp-ue-settanta-barche-preparazione-alluvioni-29-12-2026.html",
+      "section": "Mondo"
+    },
+    {
+      "title": "PyroGenesis vende il sito industriale di Montréal e resta in affitto",
+      "excerpt": "L'operazione da 5,5 milioni assicura alla società altri dieci anni di utilizzo dell'immobile Turcot.",
+      "url": "/notizie/pyrogenesis-vendita-affitto-stabilimento-montreal-55-milioni-29-12-2026.html",
+      "section": "Economia"
+    },
+    {
+      "title": "NHL, gli Islanders superano Ottawa 2-1 con 30 parate di Varlamov",
+      "excerpt": "Finley e MacLean rimontano il vantaggio dei Senators nel secondo periodo. Ottawa perde quattro delle ultime cinque gare.",
+      "url": "/notizie/nhl-islanders-ottawa-2-1-varlamov-29-12-2026.html",
+      "section": "Sport"
+    },
+    {
+      "title": "Cile, uno studio sui mitili segnala il rischio di espansione della specie mediterranea",
+      "excerpt": "Ricercatori confrontano bilancio energetico di Mytilus chilensis, Mytilus galloprovincialis e ibridi a tre temperature dell'acqua.",
+      "url": "/notizie/cile-mitili-mediterranei-habitat-temperature-ibridi-29-12-2026.html",
+      "section": "Cultura"
+    },
+    {
+      "title": "Aeroporti, nuove istruzioni INPS per rendicontare l’addizionale sui diritti d’imbarco",
+      "excerpt": "Il messaggio 4353 mette a disposizione due modelli per i gestori. Non introduce nuove tasse o nuovi adempimenti per i passeggeri.",
+      "url": "/notizie/inps-addizionale-diritti-imbarco-conto-giudiziale-gestori-29-12-2026.html",
+      "section": "Italia"
+    },
+    {
+      "title": "Kenya, a Moyale aperti punti di assistenza nelle comunità che ospitano gli sfollati",
+      "excerpt": "L'aggiornamento dell'UNHCR segnala beni distribuiti e nuovi punti di accesso ai servizi, ma anche carenze di acqua e cure nutrizionali.",
+      "url": "/notizie/kenya-moyale-assistenza-punti-comunita-29-12-2026.html",
+      "section": "Mondo"
+    },
+    {
+      "title": "Semiconduttori, ChipMOS investe in JTRON per ampliare i servizi di manutenzione",
+      "excerpt": "Il progetto prevede 227,8 milioni di dollari taiwanesi e una partecipazione del 7,74% nel fornitore.",
+      "url": "/notizie/taiwan-chipmos-investimento-jtron-227-milioni-29-12-2026.html",
+      "section": "Economia"
+    },
+    {
+      "title": "Calcio, l'Athletic Bilbao richiama Eder García dal prestito al Córdoba",
+      "excerpt": "Il centrocampista rientra immediatamente nel gruppo della prima squadra dopo 18 presenze da titolare in Segunda División.",
+      "url": "/notizie/calcio-athletic-bilbao-richiamo-eder-garcia-cordoba-29-12-2026.html",
+      "section": "Sport"
+    },
+    {
+      "title": "Occlusione dell’arteria retinica, uno studio confronta quattro tipi di cavità nelle immagini OCT",
+      "excerpt": "Su 134 occhi esaminati a posteriori i ricercatori osservano un'associazione fra alcune alterazioni interne e perdita visiva severa.",
+      "url": "/notizie/retina-occlusione-arteria-cavita-tomografia-studio-29-12-2026.html",
+      "section": "Cultura"
+    },
+    {
+      "title": "Guardia di Finanza, il Cdm nomina Umberto Sirico comandante generale",
+      "excerpt": "Il generale di Corpo d’Armata succede ad Andrea De Gennaro. Dall’11 dicembre era comandante in seconda.",
+      "url": "/notizie/gdf-cdm-nomina-umberto-sirico-comandante-generale-29-12-2026.html",
+      "section": "Italia"
+    },
+    {
+      "title": "Haiti, l'ONU destina 7,5 milioni di dollari alle famiglie colpite dalla crisi di Carrefour",
+      "excerpt": "Il Fondo umanitario sostiene chi è rimasto nelle aree interessate dalla violenza e chi ha cercato rifugio nelle comunità del sud.",
+      "url": "/notizie/haiti-fondo-umanitario-75-milioni-carrefour-29-12-2026.html",
+      "section": "Mondo"
+    },
+    {
+      "title": "Wand AI acquisisce Quantillium, nuovi dati per l'analisi finanziaria automatizzata",
+      "excerpt": "Il gruppo annuncia l'integrazione di una base informativa relativa a oltre 50 mila società quotate.",
+      "url": "/notizie/wand-ai-acquisisce-quantillium-dati-finanziari-29-12-2026.html",
+      "section": "Economia"
+    },
+    {
+      "title": "Biathlon, dodici convocati azzurri per la tappa di Pokljuka del 2 e 3 gennaio",
+      "excerpt": "Lisa Vittozzi e Tommaso Giacomel guidano la squadra italiana nella prima gara di Coppa del Mondo del nuovo anno.",
+      "url": "/notizie/biathlon-pokljuka-convocazioni-azzurri-vittozzi-giacomel-29-12-2026.html",
+      "section": "Sport"
+    },
+    {
+      "title": "Barriere artificiali per immersioni, ricerca greca valuta benefici e rischi per gli ecosistemi",
+      "excerpt": "Una rassegna della letteratura individua un potenziale turistico, ma mancano prove solide di riduzione complessiva della pressione sui fondali naturali.",
+      "url": "/notizie/grecia-barriere-artificiali-turismo-subacqueo-revisione-29-12-2026.html",
+      "section": "Cultura"
+    },
+    {
+      "title": "Roma, dal 1° gennaio cambiano le domande per traslochi e passi carrabili",
+      "excerpt": "La gestione passa a Risorse per Roma e a una piattaforma per tutti i Municipi. Periodo transitorio per le PEC fino al 30 gennaio.",
+      "url": "/notizie/roma-passi-carrabili-occupazione-suolo-risorse-2027-29-12-2026.html",
+      "section": "Italia"
+    },
+    {
+      "title": "Uruguay, alluvioni nel nord e nel centro: aumentano gli sfollati a Durazno",
+      "excerpt": "Il rapporto della Croce Rossa segnala nuove evacuazioni, corsi d'acqua in crescita e interruzioni delle comunicazioni dopo le piogge natalizie.",
+      "url": "/notizie/uruguay-inondazioni-nord-durazno-aggiornamento-29-12-2026.html",
+      "section": "Mondo"
+    },
+    {
+      "title": "Pagamenti biometrici, Handwave programma 15 progetti pilota nei Baltici",
+      "excerpt": "La fintech lettone riferisce di aver avviato pagamenti reali sulla propria piattaforma e prepara le sperimentazioni con le banche.",
+      "url": "/notizie/handwave-pagamento-palmo-piloti-baltici-2027-29-12-2026.html",
+      "section": "Economia"
+    },
+    {
+      "title": "Basket femminile australiano, Tasmania interrompe la serie negativa battendo Sydney",
+      "excerpt": "Le Jewels vincono 73-69 con 15 canestri da tre punti: Basham ne firma 19 complessivi.",
+      "url": "/notizie/basket-femminile-tasmania-jewels-sydney-flames-73-69-29-12-2026.html",
+      "section": "Sport"
+    },
+    {
+      "title": "Miniere dismesse, un modello valuta sette percorsi di riconversione territoriale",
+      "excerpt": "Dalla geotermia al recupero ambientale: la ricerca cinese confronta opzioni diverse secondo le caratteristiche di tre siti rappresentativi.",
+      "url": "/notizie/miniere-abbandonate-modello-riuso-cina-resilienza-territori-29-12-2026.html",
+      "section": "Cultura"
+    },
+    {
+      "title": "Volontariato, aperte le domande per i contributi 2026 su ambulanze e beni sanitari",
+      "excerpt": "Il Ministero del Lavoro ha pubblicato le linee guida: piattaforma attiva dal 28 dicembre e scadenza il 1° febbraio.",
+      "url": "/notizie/contributi-2026-ambulanze-volontariato-domande-febbraio-2027-29-12-2026.html",
+      "section": "Italia"
+    },
+    {
+      "title": "Asia e Pacifico, l'ONU aggiorna a 47 milioni le persone bisognose di aiuto",
+      "excerpt": "Il quadro regionale di fine anno quantifica le esigenze dei programmi di risposta, con richieste di finanziamento per quasi 3,7 miliardi di dollari.",
+      "url": "/notizie/asia-pacifico-ocha-bilancio-umanitario-2026-29-12-2026.html",
+      "section": "Mondo"
+    },
+    {
+      "title": "Turismo, Dream Vacations e CruiseOne superano un miliardo di vendite",
+      "excerpt": "La rete di agenzie in franchising annuncia il traguardo combinato per crociere e soggiorni a terra.",
+      "url": "/notizie/dream-vacations-cruiseone-vendite-2026-miliardo-29-12-2026.html",
+      "section": "Economia"
+    },
+    {
+      "title": "Calcio, l'Al Wasl batte l'Al Nassr 2-1: Taremi decisivo in Champions League asiatica",
+      "excerpt": "Nel recupero disputato a Riyadh la squadra emiratina ottiene la quarta vittoria consecutiva e sale a 12 punti.",
+      "url": "/notizie/champions-league-elite-al-wasl-vittoria-al-nassr-taremi-29-12-2026.html",
+      "section": "Sport"
+    },
+    {
+      "title": "App per il fitness e abitudini di allenamento, studio su 624 studenti esamina il legame",
+      "excerpt": "Più uso delle applicazioni era associato a maggiore regolarità, fiducia e motivazione; il disegno osservazionale non prova una causa.",
+      "url": "/notizie/app-fitness-abitudini-studenti-studio-motivazione-autoefficacia-29-12-2026.html",
+      "section": "Cultura"
+    },
     {
       "title": "Cuba, Tajani riferisce al Senato: circa 1.500 italiani sull’isola",
       "excerpt": "L’informativa del ministro degli Esteri aggiorna il quadro consolare. Farnesina e rappresentanza diplomatica continuano a seguire la comunità italiana.",
