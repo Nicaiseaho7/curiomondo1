@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "meta": {
     "timezone": "Europe/Rome",
-    "lastVerified": "2026-12-29T01:01:08+01:00",
-    "verificationLabel": "Ultimo aggiornamento da fonti ufficiali: 29/12/2026 alle 01:01 (ora italiana)",
+    "lastVerified": "2026-12-30T00:03:44+01:00",
+    "verificationLabel": "Ultimo aggiornamento da fonti ufficiali: 30/12/2026 alle 00:03 (ora italiana)",
     "dataPolicy": "Sono pubblicati soltanto dati riscontrati in calendari o comunicazioni ufficiali. I campi non disponibili sono indicati come Non comunicato.",
     "officialSources": [
       {
@@ -2173,13 +2173,13 @@
       "endDate": "2027-02-13",
       "startsAt": "2027-02-12T18:00:00+01:00",
       "endsAt": "2027-02-13T17:59:00+01:00",
-      "scheduleText": "24 ore, dalle 18:00 del 12 febbraio alle 17:59 del 13 febbraio",
+      "scheduleText": "24 ore, dalle 18:00 del 12 febbraio alle 17:59 del 13 febbraio. Il MIT indica revocata la proclamazione del 27 novembre e in programma quella del 29 dicembre per lo stesso orario.",
       "sector": "treni",
       "sectorLabel": "Trasporto merci su rotaia",
       "territory": "Tutta Italia",
       "services": "Personale SBB Cargo Italia",
       "organizations": "OSR FILT-CGIL",
-      "status": "revocato",
+      "status": "proclamato",
       "guarantees": "Non comunicato",
       "national": true,
       "regions": [
@@ -2204,10 +2204,10 @@
         "valle-d-aosta",
         "veneto"
       ],
-      "verifiedAt": "2026-12-25T01:05:45+01:00",
+      "verifiedAt": "2026-12-30T00:03:44+01:00",
       "source": {
-        "label": "Calendario ufficiale MIT · stato revocato",
-        "url": "https://scioperi.mit.gov.it/scioperi?stato=3&categoria=SBB"
+        "label": "Calendario ufficiale MIT · nuova proclamazione in programma",
+        "url": "https://scioperi.mit.gov.it/scioperi?stato=all&categoria=SBB+CARGO&dataInizio=2027-01-01&dataFine=2027-03-01"
       },
       "article": null
     },
@@ -3134,22 +3134,22 @@
       "endDate": "2027-01-29",
       "startsAt": "2027-01-29T09:01:00+01:00",
       "endsAt": "2027-01-29T17:00:00+01:00",
-      "scheduleText": "8 ore, dalle 09:01 alle 17:00. Proclamazione: 07/12/2026.",
+      "scheduleText": "L’astensione del 29 gennaio (09:01–17:00) figura nella categoria Revocato del MIT, che comprende anche sospensione e differimento. È in programma una nuova proclamazione per il 12 febbraio.",
       "sector": "treni",
       "sectorLabel": "Ferroviario",
       "territory": "Sicilia",
       "services": "Equipaggi della direzione regionale Sicilia di Trenitalia.",
       "organizations": "OSR FILT-CGIL/FIT-CISL/UILT-UIL/UGL FERROVIERI/FAST-CONFSAL/ORSA FERROVIE",
-      "status": "proclamato",
+      "status": "revocato",
       "guarantees": "Non comunicato",
       "national": false,
       "regions": [
         "sicilia"
       ],
-      "verifiedAt": "2026-12-23T01:01:19+01:00",
+      "verifiedAt": "2026-12-30T00:03:44+01:00",
       "source": {
-        "label": "Calendario ufficiale MIT · stato In Programma",
-        "url": "https://scioperi.mit.gov.it/scioperi?page=3"
+        "label": "Calendario ufficiale MIT · categoria Revocato",
+        "url": "https://scioperi.mit.gov.it/scioperi?stato=all&categoria=TRENITALIA+DIREZIONE+REGIONALE+SICILIA&dataInizio=2027-01-01&dataFine=2027-03-01"
       },
       "article": null
     },
@@ -3280,6 +3280,109 @@
       "source": {
         "label": "CGIL Liguria – comunicato del 22 dicembre",
         "url": "https://www.liguria.cgil.it/notizie/sanita-e-appalti-nessuna-intesa-in-prefettura-proclamato-lo-sciopero-per-l8-gennaio-i-sindacati-lanciano-lallarme-su-stipendi-poveri-e-rischio-infezioni-negli-ospedali.html"
+      },
+      "article": null
+    },
+    {
+      "id": "usb-2026-12-31-commercio-gdo",
+      "title": "Sciopero nazionale USB del commercio e della grande distribuzione",
+      "startDate": "2026-12-31",
+      "endDate": "2026-12-31",
+      "startsAt": "2026-12-31T17:00:00+01:00",
+      "endsAt": null,
+      "scheduleText": "Dalle 17:00 alla fine del turno. Proclamazione del 22 dicembre; l’orario conclusivo dipende dal turno.",
+      "sector": "altri",
+      "sectorLabel": "Commercio e GDO",
+      "territory": "Tutta Italia",
+      "services": "Lavoratrici e lavoratori del commercio e della grande distribuzione, compresa la logistica interna. Possibili variazioni operative nei negozi in base alle adesioni, senza chiusure generalizzate confermate.",
+      "organizations": "USB – Coordinamento Commercio e GDO",
+      "status": "proclamato",
+      "guarantees": "Non comunicato",
+      "national": true,
+      "regions": [
+        "abruzzo",
+        "basilicata",
+        "calabria",
+        "campania",
+        "emilia-romagna",
+        "friuli-venezia-giulia",
+        "lazio",
+        "liguria",
+        "lombardia",
+        "marche",
+        "molise",
+        "piemonte",
+        "puglia",
+        "sardegna",
+        "sicilia",
+        "toscana",
+        "trentino-alto-adige",
+        "umbria",
+        "valle-d-aosta",
+        "veneto"
+      ],
+      "verifiedAt": "2026-12-30T00:03:44+01:00",
+      "source": {
+        "label": "USB – proclamazione del 22 dicembre 2026",
+        "url": "https://areastampa.usb.it/leggi-notizia/commercio-e-gdo-basta-sfruttamento-nei-festivi-sciopero-nazionale-il-24-e-31-dicembre-1208.html"
+      },
+      "article": {
+        "url": "/notizie/commercio-gdo-sciopero-usb-san-silvestro-2026-25-12-2026.html",
+        "title": "Commercio e supermercati, sciopero USB anche il 31 dicembre dalle 17",
+        "summary": "Dopo la vigilia di Natale, l’Unione Sindacale di Base ha proclamato una seconda astensione nazionale fino alla conclusione dei turni.",
+        "image": "/assets/images/editorial-auto/2026/12/25/commercio-gdo-sciopero-usb-san-silvestro-2026-25-12-2026-v1939-1200.webp",
+        "imageAlt": "Commercio e supermercati, sciopero USB anche il 31 dicembre dalle 17"
+      }
+    },
+    {
+      "id": "mit-2027-01-11-csp-civitavecchia",
+      "title": "Sciopero del personale CSP di Civitavecchia",
+      "startDate": "2027-01-11",
+      "endDate": "2027-01-11",
+      "startsAt": null,
+      "endsAt": null,
+      "scheduleText": "24 ore. Proclamazione del 29 dicembre 2026. Orari e fasce garantite non ancora comunicati nel calendario ministeriale.",
+      "sector": "tpl",
+      "sectorLabel": "Trasporto pubblico locale",
+      "territory": "Civitavecchia (RM), Lazio",
+      "services": "Personale della società CSP; eventuali variazioni delle corse da verificare con l’operatore.",
+      "organizations": "OSR USB LAVORO PRIVATO",
+      "status": "proclamato",
+      "guarantees": "Non comunicato",
+      "national": false,
+      "regions": [
+        "lazio"
+      ],
+      "verifiedAt": "2026-12-30T00:03:44+01:00",
+      "source": {
+        "label": "Calendario ufficiale MIT · stato In Programma",
+        "url": "https://scioperi.mit.gov.it/scioperi?stato=all&dataInizio=2027-01-01&dataFine=2027-04-30&per_page=100"
+      },
+      "article": null
+    },
+    {
+      "id": "mit-2027-02-12-trenitalia-equipaggi-sicilia",
+      "title": "Sciopero degli equipaggi Trenitalia in Sicilia",
+      "startDate": "2027-02-12",
+      "endDate": "2027-02-12",
+      "startsAt": "2027-02-12T09:01:00+01:00",
+      "endsAt": "2027-02-12T17:00:00+01:00",
+      "scheduleText": "8 ore, dalle 09:01 alle 17:00. Nuova proclamazione del 28 dicembre 2026.",
+      "sector": "treni",
+      "sectorLabel": "Ferroviario",
+      "territory": "Sicilia",
+      "services": "Equipaggi della direzione regionale Sicilia di Trenitalia; variazioni operative non ancora comunicate.",
+      "organizations": "OSR FILT-CGIL/FIT-CISL/UILT-UIL/UGL FERROVIERI/FAST-CONFSAL/ORSA FERROVIE",
+      "status": "proclamato",
+      "guarantees": "Non comunicato",
+      "national": false,
+      "regions": [
+        "sicilia"
+      ],
+      "verifiedAt": "2026-12-30T00:03:44+01:00",
+      "source": {
+        "label": "Calendario ufficiale MIT · stato In Programma",
+        "url": "https://scioperi.mit.gov.it/scioperi?stato=all&categoria=TRENITALIA+DIREZIONE+REGIONALE+SICILIA&dataInizio=2027-01-01&dataFine=2027-03-01"
       },
       "article": null
     }
