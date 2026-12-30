@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "meta": {
     "timezone": "Europe/Rome",
-    "lastVerified": "2026-12-30T00:03:44+01:00",
-    "verificationLabel": "Ultimo aggiornamento da fonti ufficiali: 30/12/2026 alle 00:03 (ora italiana)",
+    "lastVerified": "2026-12-31T00:09:20+01:00",
+    "verificationLabel": "Ultimo aggiornamento da fonti ufficiali: 31/12/2026 alle 00:09 (ora italiana)",
     "dataPolicy": "Sono pubblicati soltanto dati riscontrati in calendari o comunicazioni ufficiali. I campi non disponibili sono indicati come Non comunicato.",
     "officialSources": [
       {
@@ -2862,22 +2862,22 @@
       "endDate": "2027-01-08",
       "startsAt": null,
       "endsAt": null,
-      "scheduleText": "24 ore; orari di dettaglio non comunicati. Proclamazione: 17/12/2026.",
+      "scheduleText": "24 ore. Per il personale viaggiante e graduato: intera giornata salvo le fasce garantite. Avviso AMT del 30 dicembre 2026.",
       "sector": "tpl",
       "sectorLabel": "Trasporto pubblico locale",
       "territory": "Genova",
-      "services": "Personale AMT Genova; servizi effettivamente coinvolti da precisare.",
+      "services": "Servizio urbano di Genova, servizio provinciale e bus sostitutivo della ferrovia Genova–Casella; possibile astensione del personale di biglietterie e servizio clienti secondo le modalità indicate da AMT.",
       "organizations": "OST UGL AUTOFERRO + RSA",
       "status": "proclamato",
-      "guarantees": "Non comunicato",
+      "guarantees": "Urbano: 06:00–09:00 e 17:30–20:30; provinciale: 06:00–09:00 e 17:00–20:00; bus sostitutivo Genova–Casella: 06:30–09:30 e 17:30–20:30. AMT garantisce il trasporto urbano per le persone con disabilità, in provincia i servizi convenzionati per disabilità e anziani e i noleggi o servizi aggiuntivi prenotati prima della proclamazione.",
       "national": false,
       "regions": [
         "liguria"
       ],
-      "verifiedAt": "2026-12-23T01:01:19+01:00",
+      "verifiedAt": "2026-12-31T00:09:20+01:00",
       "source": {
-        "label": "Calendario ufficiale MIT · stato In Programma",
-        "url": "https://scioperi.mit.gov.it/scioperi"
+        "label": "AMT Genova – avviso del 30 dicembre 2026",
+        "url": "https://www.amt.genova.it/amt/sciopero-del-trasporto-pubblico-proclamato-da-ugl-autoferrotranvieri-per-venerdi-8-gennaio-2027/"
       },
       "article": null
     },
@@ -3341,19 +3341,19 @@
       "endDate": "2027-01-11",
       "startsAt": null,
       "endsAt": null,
-      "scheduleText": "24 ore. Proclamazione del 29 dicembre 2026. Orari e fasce garantite non ancora comunicati nel calendario ministeriale.",
+      "scheduleText": "24 ore. Due proclamazioni distinte del 29 dicembre 2026 per lo stesso giorno e lo stesso personale; il MIT le indica entrambe in programma. Orari e fasce garantite non ancora comunicati nel calendario ministeriale.",
       "sector": "tpl",
       "sectorLabel": "Trasporto pubblico locale",
       "territory": "Civitavecchia (RM), Lazio",
       "services": "Personale della società CSP; eventuali variazioni delle corse da verificare con l’operatore.",
-      "organizations": "OSR USB LAVORO PRIVATO",
+      "organizations": "OSR USB LAVORO PRIVATO; OST FILT-CGIL/FIT-CISL/UILT-UIL",
       "status": "proclamato",
       "guarantees": "Non comunicato",
       "national": false,
       "regions": [
         "lazio"
       ],
-      "verifiedAt": "2026-12-30T00:03:44+01:00",
+      "verifiedAt": "2026-12-31T00:09:20+01:00",
       "source": {
         "label": "Calendario ufficiale MIT · stato In Programma",
         "url": "https://scioperi.mit.gov.it/scioperi?stato=all&dataInizio=2027-01-01&dataFine=2027-04-30&per_page=100"
@@ -3388,6 +3388,14 @@
     }
   ],
   "articles": [
+    {
+      "url": "/notizie/commercio-gdo-sciopero-usb-san-silvestro-2026-25-12-2026.html",
+      "title": "Commercio e supermercati, sciopero USB anche il 31 dicembre dalle 17",
+      "summary": "Dopo la vigilia di Natale, l’Unione Sindacale di Base ha proclamato una seconda astensione nazionale fino alla conclusione dei turni.",
+      "image": "/assets/images/editorial-auto/2026/12/25/commercio-gdo-sciopero-usb-san-silvestro-2026-25-12-2026-v1939-1200.webp",
+      "imageAlt": "Commercio e supermercati, sciopero USB anche il 31 dicembre dalle 17",
+      "publishedAt": "2026-12-25T11:38:35+01:00"
+    },
     {
       "url": "/notizie/sciopero-treni-dicembre-rimborsi-cambi-trenitalia-italo-2-dicembre-2026.html",
       "title": "Sciopero dei treni del 3 e 4 dicembre: come chiedere il rimborso o cambiare corsa",
