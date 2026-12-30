@@ -1,6 +1,366 @@
 {
-  "version": 1971,
+  "version": 1972,
   "items": [
+    {
+      "title": "SAR Forma.Temp dopo un contratto di somministrazione: requisiti e domanda",
+      "excerpt": "Lavoratori in somministrazione: quali periodi contare, documenti, importi e termini per richiedere il sostegno al reddito.",
+      "url": "/approfondimenti/sar-formatemp-disoccupazione-somministrazione-domanda.html",
+      "section": "Approfondimenti"
+    },
+    {
+      "title": "Diritto di accesso GDPR: come chiedere una copia dei propri dati",
+      "excerpt": "Dall’istanza al titolare del trattamento ai termini di risposta: quali dati ottenere, come leggere la copia e quando rivolgersi al Garante.",
+      "url": "/approfondimenti/gdpr-diritto-accesso-dati-personali-copia-richiesta.html",
+      "section": "Approfondimenti"
+    },
+    {
+      "title": "Batteria del portatile: leggere capacità residua e cicli su Windows e Mac",
+      "excerpt": "Come distinguere l’usura della batteria dal consumo del computer, interpretare il report di Windows e controllare i dati integrati in macOS.",
+      "url": "/approfondimenti/batteria-portatile-windows-mac-report-capacita-cicli.html",
+      "section": "Approfondimenti"
+    },
+    {
+      "title": "Dentifricio al fluoro: perché protegge i denti dalla carie",
+      "excerpt": "Placca, zuccheri e smalto: che cosa fa il fluoro, come leggere i ppm sul tubetto e perché contano anche spazzolino e pulizia interdentale.",
+      "url": "/approfondimenti/dentifricio-fluoro-placca-carie-prevenzione.html",
+      "section": "Approfondimenti"
+    },
+    {
+      "title": "Come un fiume abbandona una curva: meandri e lanche",
+      "excerpt": "Un’ansa può trasformarsi in un lago a mezzaluna: erosione, sedimenti, piene e trasformazione della pianura alluvionale.",
+      "url": "/approfondimenti/meandri-fiume-lanca-formazione.html",
+      "section": "Approfondimenti"
+    },
+    {
+      "title": "Ravenna, come leggere gli otto monumenti paleocristiani UNESCO",
+      "excerpt": "Dalle stelle di Galla Placidia ai mosaici di San Vitale e Classe: itinerari, forme architettoniche e simboli per capire l’arte ravennate.",
+      "url": "/approfondimenti/ravenna-monumenti-paleocristiani-unesco.html",
+      "section": "Approfondimenti"
+    },
+    {
+      "title": "Contributi volontari INPS: autorizzazione, costi e scadenze",
+      "excerpt": "Come verificare requisiti e copertura previdenziale, chiedere autorizzazione e rispettare il calendario dei versamenti.",
+      "url": "/approfondimenti/contributi-volontari-inps-autorizzazione-versamenti.html",
+      "section": "Approfondimenti"
+    },
+    {
+      "title": "Pubblicità ingannevole: come presentare una segnalazione all’AGCM",
+      "excerpt": "Come riconoscere una possibile pratica commerciale scorretta, preparare le prove e distinguere la tutela collettiva dal rimborso personale.",
+      "url": "/approfondimenti/agcm-segnalare-pratiche-commerciali-scorrette.html",
+      "section": "Approfondimenti"
+    },
+    {
+      "title": "BitLocker e FileVault: cifrare il disco senza perdere la chiave",
+      "excerpt": "Che cosa protegge la cifratura del disco, come verificarne lo stato e dove custodire i dati di recupero prima di modificare il computer.",
+      "url": "/approfondimenti/bitlocker-filevault-cifrare-disco-chiave-recupero.html",
+      "section": "Approfondimenti"
+    },
+    {
+      "title": "Cuffie e udito: perché contano i decibel e il tempo di ascolto",
+      "excerpt": "L'esposizione al suono dipende dal livello, dalla durata e dalle altre sorgenti di rumore. Come orientarsi fra la dose settimanale OMS, gli avvisi del telefono e la protezione uditiva.",
+      "url": "/approfondimenti/cuffie-decibel-tempo-proteggere-udito.html",
+      "section": "Approfondimenti"
+    },
+    {
+      "title": "Stalattiti e stalagmiti: come l’acqua costruisce la roccia",
+      "excerpt": "Dalla pioggia al carbonato di calcio: la chimica dei depositi che crescono nelle grotte, la differenza tra le forme e la loro storia.",
+      "url": "/approfondimenti/stalattiti-stalagmiti-formazione-grotte.html",
+      "section": "Approfondimenti"
+    },
+    {
+      "title": "Ostia Antica, come riconoscere una città portuale romana",
+      "excerpt": "Strade, magazzini, botteghe, insulae, porto e teatro: guida alla lettura della vita quotidiana e dell’economia della città romana.",
+      "url": "/approfondimenti/ostia-antica-citta-porto-romano.html",
+      "section": "Approfondimenti"
+    },
+    {
+      "title": "Conto in rosso: fido, sconfinamento e commissione CIV",
+      "excerpt": "Come distinguere credito accordato, saldo negativo, interessi e costi dell’istruttoria veloce.",
+      "url": "/approfondimenti/fido-conto-corrente-sconfinamento-commissione-civ.html",
+      "section": "Approfondimenti"
+    },
+    {
+      "title": "Pacco smarrito dal corriere: reclamo, conciliazione e ricorso AGCOM",
+      "excerpt": "Come documentare un problema di spedizione e seguire i passaggi previsti per le controversie con gli operatori postali.",
+      "url": "/approfondimenti/controversie-postali-reclamo-conciliazione-agcom.html",
+      "section": "Approfondimenti"
+    },
+    {
+      "title": "Errore DNS: perché un sito non si apre e come capire dove si blocca il nome",
+      "excerpt": "Come distinguere un problema di risoluzione dei nomi da un guasto di rete o del sito, senza modificare impostazioni a caso.",
+      "url": "/approfondimenti/dns-errore-server-nome-sito-diagnosi.html",
+      "section": "Approfondimenti"
+    },
+    {
+      "title": "Crema solare: che cosa indicano SPF, UVA e UVB",
+      "excerpt": "Le sigle dei solari misurano aspetti diversi della protezione. Come leggere l'etichetta, distinguere le radiazioni e scegliere comportamenti adatti all'esposizione.",
+      "url": "/approfondimenti/crema-solare-spf-uva-uvb-etichetta.html",
+      "section": "Approfondimenti"
+    },
+    {
+      "title": "Perché una cometa ha due code e non puntano allo stesso modo",
+      "excerpt": "La radiazione solare e il vento solare separano polveri e gas ionizzati: interpretare le immagini delle comete e capire la coda apparente.",
+      "url": "/approfondimenti/comete-due-code-polveri-ioni-sole.html",
+      "section": "Approfondimenti"
+    },
+    {
+      "title": "Villa Adriana e Villa d’Este: due modi di vivere l’acqua a Tivoli",
+      "excerpt": "Dalle vasche romane ai giardini rinascimentali: come leggere i monumenti UNESCO di Tivoli attraverso le forme dell’acqua, la luce e il paesaggio.",
+      "url": "/approfondimenti/tivoli-villa-adriana-villa-d-este-differenze.html",
+      "section": "Approfondimenti"
+    },
+    {
+      "title": "Cassetto fiscale: come trovare documenti e delegare l’accesso",
+      "excerpt": "Una guida alla ricerca di dichiarazioni, quietanze, comunicazioni e deleghe nel servizio fiscale.",
+      "url": "/approfondimenti/cassetto-fiscale-consultazione-delega-documenti.html",
+      "section": "Approfondimenti"
+    },
+    {
+      "title": "Cittadini UE residenti in Italia: iscrizione alle liste elettorali aggiunte",
+      "excerpt": "Quali elezioni sono accessibili, dove presentare la domanda, come contare i termini e che cosa accade dopo il trasferimento in un altro Comune.",
+      "url": "/approfondimenti/voto-cittadini-ue-italia-liste-elettorali-aggiunte.html",
+      "section": "Approfondimenti"
+    },
+    {
+      "title": "Feed RSS: come seguire le tue fonti senza il flusso dei social",
+      "excerpt": "Una guida per costruire un lettore personale di notizie, organizzare i feed, capire cosa viene condiviso e conservare le iscrizioni.",
+      "url": "/approfondimenti/rss-lettore-feed-seguire-notizie-senza-algoritmi.html",
+      "section": "Approfondimenti"
+    },
+    {
+      "title": "Russare o avere apnee nel sonno: quali differenze",
+      "excerpt": "Rumore del russamento, pause respiratorie, sonnolenza e registrazioni notturne: quali elementi aiutano il medico a riconoscere disturbi respiratori del sonno.",
+      "url": "/approfondimenti/russare-apnee-notturne-esami-sonno.html",
+      "section": "Approfondimenti"
+    },
+    {
+      "title": "Mimosa pudica: perché le foglie si chiudono al tocco",
+      "excerpt": "La pianta sensitiva muove le foglioline senza muscoli: cellule motrici, segnali elettrici, calcio e pressione dell'acqua.",
+      "url": "/approfondimenti/mimosa-pudica-foglie-si-chiudono.html",
+      "section": "Approfondimenti"
+    },
+    {
+      "title": "Cerveteri e Tarquinia: perché le tombe etrusche sono così diverse",
+      "excerpt": "Le strade della Banditaccia e le pitture dei Monterozzi raccontano società, architettura e credenze etrusche: guida alla lettura dei due siti UNESCO.",
+      "url": "/approfondimenti/cerveteri-tarquinia-necropoli-etrusche.html",
+      "section": "Approfondimenti"
+    },
+    {
+      "title": "Situazione debitoria AdeR: leggere atti e importi residui",
+      "excerpt": "Come consultare cartelle e avvisi, distinguere stato e residuo e richiedere il prospetto per orientarsi nei pagamenti.",
+      "url": "/approfondimenti/situazione-debitoria-ader-cartelle-prospetto.html",
+      "section": "Approfondimenti"
+    },
+    {
+      "title": "Convivenza di fatto: come registrarla e cosa la distingue dal matrimonio",
+      "excerpt": "Requisiti, dichiarazione al Comune, diritti riconosciuti e differenza tra convivenza registrata e contratto di convivenza.",
+      "url": "/approfondimenti/convivenza-di-fatto-dichiarazione-anagrafica.html",
+      "section": "Approfondimenti"
+    },
+    {
+      "title": "Dati riservati in un PDF: oscurarli davvero, non soltanto coprirli",
+      "excerpt": "Come preparare una copia da condividere, eliminare il contenuto riservato e verificare che non sia recuperabile dal documento inviato.",
+      "url": "/approfondimenti/pdf-oscurare-dati-rimozione-definitiva-verifica.html",
+      "section": "Approfondimenti"
+    },
+    {
+      "title": "Ferritina, sideremia ed emoglobina: perché sono esami diversi",
+      "excerpt": "Le tre misure descrivono riserve di ferro, ferro circolante e capacità di trasporto dell'ossigeno da prospettive differenti. Come capire il referto senza trasformarlo in diagnosi.",
+      "url": "/approfondimenti/ferritina-sideremia-emoglobina-esami-ferro.html",
+      "section": "Approfondimenti"
+    },
+    {
+      "title": "Come fanno i gerridi a camminare sull’acqua?",
+      "excerpt": "Tensione superficiale, rivestimento idrorepellente delle zampe e vortici consentono a questi insetti di muoversi sulla superficie.",
+      "url": "/approfondimenti/gerridi-insetti-camminano-acqua.html",
+      "section": "Approfondimenti"
+    },
+    {
+      "title": "Via Appia, come leggere una strada romana oltre i basoli",
+      "excerpt": "La Regina Viarum come sistema di comunicazione: basolati, monumenti, insediamenti, itinerari e patrimonio mondiale da Roma a Brindisi.",
+      "url": "/approfondimenti/via-appia-regina-viarum-leggere-strada-romana.html",
+      "section": "Approfondimenti"
+    },
+    {
+      "title": "Rimborso fiscale: come comunicare o cambiare l’IBAN",
+      "excerpt": "Il percorso per indicare il conto di accredito, modificarlo in sicurezza e distinguere il credito fiscale dal rimborso già pagato.",
+      "url": "/approfondimenti/rimborso-fiscale-accredito-iban-conto-corrente.html",
+      "section": "Approfondimenti"
+    },
+    {
+      "title": "Cittadinanza per chi nasce in Italia da genitori stranieri: la dichiarazione a 18 anni",
+      "excerpt": "La procedura prevista dall’articolo 4 della legge 91/1992, i documenti sulla residenza e l’eccezione per la mancata comunicazione del Comune.",
+      "url": "/approfondimenti/cittadinanza-nati-italia-dichiarazione-diciotto-anni.html",
+      "section": "Approfondimenti"
+    },
+    {
+      "title": "MP4, MOV e WebM: quando il formato video non basta per farlo partire",
+      "excerpt": "La differenza fra contenitore, codec e parametri video, con un metodo per ottenere una copia riproducibile senza rovinare l’originale.",
+      "url": "/approfondimenti/video-mp4-mov-webm-codec-h264-hevc-compatibilita.html",
+      "section": "Approfondimenti"
+    },
+    {
+      "title": "Sale e sodio negli alimenti: come leggere quantità e porzioni",
+      "excerpt": "Il sodio non arriva solamente dalla saliera. Come leggere l'etichetta, convertire sale e sodio, stimare il contributo delle porzioni e confrontare prodotti simili.",
+      "url": "/approfondimenti/sale-sodio-alimenti-etichette-porzioni.html",
+      "section": "Approfondimenti"
+    },
+    {
+      "title": "Perché la pomice è una roccia che può galleggiare",
+      "excerpt": "La pomice può rimanere a galla grazie alle sue cavità e all’aria intrappolata. Densità, capillarità e vulcani spiegano questo fenomeno.",
+      "url": "/approfondimenti/pomice-roccia-vulcanica-galleggia.html",
+      "section": "Approfondimenti"
+    },
+    {
+      "title": "Teatro, anfiteatro e circo romani: imparare a distinguerli",
+      "excerpt": "Dalla cavea semicircolare all’arena ellittica e alla pista allungata, tre architetture dello spettacolo antico e come riconoscerle nei resti.",
+      "url": "/approfondimenti/teatro-anfiteatro-circo-romani-differenze.html",
+      "section": "Approfondimenti"
+    },
+    {
+      "title": "Contratto PrestO: come funziona per imprese e lavoratori",
+      "excerpt": "Compenso, costi, caratteristiche del rapporto, limiti economici e comunicazione preventiva per il contratto di prestazione occasionale.",
+      "url": "/approfondimenti/prestazione-occasionale-presto-imprese-inps.html",
+      "section": "Approfondimenti"
+    },
+    {
+      "title": "Matrimonio celebrato all’estero: come trascriverlo in Italia",
+      "excerpt": "Dall’atto straniero ai registri del Comune: scelta dell’ufficio, traduzione, legalizzazione e controllo dei dati.",
+      "url": "/approfondimenti/trascrizione-matrimonio-estero-comune-italiano.html",
+      "section": "Approfondimenti"
+    },
+    {
+      "title": "Computer lento: capire se manca RAM, spazio sul disco o potenza",
+      "excerpt": "Come leggere i consumi di memoria e l’attività di disco e processore su Windows e Mac prima di decidere quali interventi servono.",
+      "url": "/approfondimenti/ram-memoria-compressa-swap-diagnosi-computer-lento.html",
+      "section": "Approfondimenti"
+    },
+    {
+      "title": "Caffeina: come sommare caffè, tè ed energy drink",
+      "excerpt": "Le bevande hanno quantità e porzioni differenti. Come trasformare l'indicazione per 100 ml in milligrammi reali, confrontare le fonti e interpretare i riferimenti EFSA.",
+      "url": "/approfondimenti/caffeina-caffe-te-energy-drink-quantita.html",
+      "section": "Approfondimenti"
+    },
+    {
+      "title": "Perché il sale forma grandi poligoni nei deserti salati",
+      "excerpt": "I poligoni dei deserti salati sono legati all’evaporazione e ai moti convettivi della salamoia sotterranea. Ecco come nasce la geometria naturale.",
+      "url": "/approfondimenti/deserti-sale-poligoni-convezione.html",
+      "section": "Approfondimenti"
+    },
+    {
+      "title": "Cattedrale gotica: archi, volte, vetrate e contrafforti",
+      "excerpt": "Una guida per riconoscere le forme fondamentali dell'architettura gotica, dalle volte costolonate alle vetrate di Chartres e alle guglie milanesi.",
+      "url": "/approfondimenti/cattedrale-gotica-archi-volte-contraforti.html",
+      "section": "Approfondimenti"
+    },
+    {
+      "title": "Rendiconto MiFID: leggere costi effettivi degli investimenti",
+      "excerpt": "Costi di prodotti e servizi, percentuali, periodi e doppio conteggio: come interpretare la rendicontazione annuale ex post.",
+      "url": "/approfondimenti/rendiconto-costi-investimenti-mifid-ex-post.html",
+      "section": "Approfondimenti"
+    },
+    {
+      "title": "Codice fiscale per cittadini stranieri: richiesta e verifica dei dati",
+      "excerpt": "Chi attribuisce il codice fiscale, quando usare il modello AA4/8 e come distinguere il certificato dalla tessera sanitaria e dal titolo di soggiorno.",
+      "url": "/approfondimenti/codice-fiscale-stranieri-attribuzione-aa4-8.html",
+      "section": "Approfondimenti"
+    },
+    {
+      "title": "Tracker Bluetooth sconosciuto: cosa significa l’avviso su iPhone e Android",
+      "excerpt": "Come interpretare un avviso di rilevamento, controllare un dispositivo sconosciuto e proteggersi senza trasformare un segnale in un’accusa.",
+      "url": "/approfondimenti/tracker-bluetooth-sconosciuto-avviso-iphone-android.html",
+      "section": "Approfondimenti"
+    },
+    {
+      "title": "Screening del colon-retto: dal sangue occulto alla colonscopia",
+      "excerpt": "L'invito della ASL, il test immunochimico sulle feci, il risultato positivo o negativo e l'approfondimento con colonscopia: che cosa distingue i passaggi.",
+      "url": "/approfondimenti/screening-colon-retto-sangue-occulto-colonscopia.html",
+      "section": "Approfondimenti"
+    },
+    {
+      "title": "Nubi a forma di onde: l’instabilità di Kelvin-Helmholtz",
+      "excerpt": "Quando due strati d’aria scorrono a velocità diverse, possono formarsi vortici simili a onde frangenti. Come riconoscere queste nubi e capirne la fisica.",
+      "url": "/approfondimenti/nubi-kelvin-helmholtz-onde-frangenti.html",
+      "section": "Approfondimenti"
+    },
+    {
+      "title": "La cupola di Brunelleschi: perché due calotte e otto vele",
+      "excerpt": "Le soluzioni architettoniche, i materiali e il cantiere della cupola di Santa Maria del Fiore, simbolo del Rinascimento fiorentino.",
+      "url": "/approfondimenti/cupola-brunelleschi-doppia-calotta-cantiere.html",
+      "section": "Approfondimenti"
+    },
+    {
+      "title": "Comunicazione di irregolarità: come chiedere assistenza CIVIS",
+      "excerpt": "Controlli fiscali automatici e formali: leggere la comunicazione, documentare i pagamenti e utilizzare l’assistenza ufficiale.",
+      "url": "/approfondimenti/civis-comunicazione-irregolarita-controllo-fiscale.html",
+      "section": "Approfondimenti"
+    },
+    {
+      "title": "Soggiorno permanente dei cittadini UE: come ottenere l’attestazione",
+      "excerpt": "Il diritto dopo cinque anni di soggiorno legale continuativo, le assenze ammesse e la richiesta all’anagrafe del Comune.",
+      "url": "/approfondimenti/soggiorno-permanente-cittadini-ue-attestazione.html",
+      "section": "Approfondimenti"
+    },
+    {
+      "title": "UTF-8 e Unicode: perché le lettere accentate diventano simboli strani",
+      "excerpt": "Come riconoscere una codifica sbagliata, distinguere caratteri e font e recuperare il testo senza sovrascrivere l’originale.",
+      "url": "/approfondimenti/utf8-unicode-lettere-accentate-caratteri-sbagliati.html",
+      "section": "Approfondimenti"
+    },
+    {
+      "title": "Lenti a contatto: perché acqua e sonno possono danneggiare gli occhi",
+      "excerpt": "Le lenti sono dispositivi medici e richiedono abitudini di igiene specifiche. Perché non si usano acqua e saliva, come distinguere pulizia e disinfezione, quando sentire l'oculista.",
+      "url": "/approfondimenti/lenti-contatto-acqua-igiene-rischi.html",
+      "section": "Approfondimenti"
+    },
+    {
+      "title": "Come vedono i fiori le api: i disegni invisibili all’uomo",
+      "excerpt": "Le api percepiscono l’ultravioletto e distinguono motivi floreali invisibili ai nostri occhi. Come funzionano fotorecettori, colori e segnali per l’impollinazione.",
+      "url": "/approfondimenti/api-visione-ultravioletto-fiori.html",
+      "section": "Approfondimenti"
+    },
+    {
+      "title": "I Sassi di Matera, case nella roccia, vicinati e cisterne",
+      "excerpt": "Le abitazioni rupestri, la gestione dell’acqua, i vicinati e le trasformazioni sociali che hanno modellato il paesaggio storico di Matera.",
+      "url": "/approfondimenti/sassi-matera-abitazioni-vicinati-cisterne.html",
+      "section": "Approfondimenti"
+    },
+    {
+      "title": "KID degli investimenti: rischi, costi e scenari",
+      "excerpt": "Come interpretare il documento contenente le informazioni chiave dei PRIIP senza confondere scenari, garanzie e costi.",
+      "url": "/approfondimenti/kid-investimenti-priips-rischio-costi-scenari.html",
+      "section": "Approfondimenti"
+    },
+    {
+      "title": "Viaggiare con la ricevuta di rinnovo del permesso di soggiorno",
+      "excerpt": "Quali condizioni verificare prima di partire, perché evitare gli scali Schengen e quali documenti esibire al rientro in Italia.",
+      "url": "/approfondimenti/permesso-soggiorno-rinnovo-ricevuta-viaggio-rientro.html",
+      "section": "Approfondimenti"
+    },
+    {
+      "title": "OLED, Mini LED e LCD: come nasce la luce che vedi sullo schermo",
+      "excerpt": "Un confronto fra pixel autoemissivi e retroilluminazione, con i controlli da fare sul televisore o monitor in base alla stanza e all’utilizzo.",
+      "url": "/approfondimenti/oled-mini-led-lcd-differenze-pixel-retroilluminazione.html",
+      "section": "Approfondimenti"
+    },
+    {
+      "title": "Perché non bisogna lavare il pollo crudo sotto il rubinetto",
+      "excerpt": "La cottura del pollame è diversa dal risciacquo: come i succhi della carne diffondono microrganismi, come tenere separati gli alimenti e controllare la preparazione.",
+      "url": "/approfondimenti/pollo-crudo-non-lavare-contaminazione-crociata.html",
+      "section": "Approfondimenti"
+    },
+    {
+      "title": "Come viaggiano i semi: vento, acqua, animali e piante",
+      "excerpt": "Ali, peli, frutti carnosi e gusci galleggianti consentono ai semi di raggiungere nuovi luoghi. La dispersione e la germinazione sono processi distinti.",
+      "url": "/approfondimenti/semi-dispersione-vento-acqua-animali.html",
+      "section": "Approfondimenti"
+    },
+    {
+      "title": "Su Nuraxi a Barumini: come leggere il nuraghe e il villaggio",
+      "excerpt": "Dalla torre centrale alle capanne: costruzione a tholos, strutture del complesso, successione delle fasi e strumenti per leggere il sito archeologico sardo.",
+      "url": "/approfondimenti/su-nuraxi-barumini-leggere-nuraghe.html",
+      "section": "Approfondimenti"
+    },
     {
       "title": "INPS, approvato il preventivo 2027: oltre 451 miliardi per le prestazioni",
       "excerpt": "Il Consiglio di indirizzo e vigilanza prevede 342,6 miliardi di spesa pensionistica e un avanzo finanziario di oltre 10 miliardi.",
