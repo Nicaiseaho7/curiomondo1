@@ -1,5 +1,5 @@
 {
-  "lastVerified": "2026-12-31T00:08:00+01:00",
+  "lastVerified": "2027-01-01T00:03:10+01:00",
   "items": [
     {
       "id": "ape-sociale-domanda-30-novembre-2026",
@@ -120,12 +120,12 @@
       "slug": "bonus-patente-autotrasporto-31-dicembre-2026",
       "title": "Bonus Patente per l’autotrasporto",
       "shortTitle": "Bonus Patente per l’autotrasporto",
-      "summary": "Il MIT ha riaperto le domande il 17 dicembre. Il buono copre l’80% delle spese ammissibili, fino a 2.500 euro. Termine il 31 dicembre 2026, salvo esaurimento anticipato dei fondi.",
+      "summary": "Il termine per le domande indicato dal MIT era il 31 dicembre 2026, oppure una data anteriore in caso di esaurimento delle risorse. Il termine è trascorso; non risulta annunciata una nuova finestra.",
       "sourceUrl": "https://www.mit.gov.it/comunicazione/news/autotrasporto-dal-17-dicembre-torna-il-bonus-patente-fino-2500-euro",
       "sourceName": "Ministero delle Infrastrutture e dei Trasporti",
       "audience": "Giovani",
       "region": "Tutta Italia",
-      "how": "Apri l’avviso del MIT e segui il collegamento al portale Patenti Autotrasporto. Verifica lì la disponibilità dei fondi e scegli una scuola guida aderente. È previsto un solo buono per richiedente.",
+      "how": "Consulta l’avviso del MIT e il portale Patenti Autotrasporto per verificare eventuali nuove comunicazioni e lo stato delle richieste già inviate. Non è stata confermata una nuova apertura per questa annualità.",
       "requirements": [
         "Avere tra 18 e 35 anni secondo i criteri del programma",
         "Conseguire una patente C1, C1E, C, CE, D1, D1E, D, DE o la Carta di qualificazione del conducente (CQC), secondo i requisiti del MIT",
@@ -144,8 +144,8 @@
       "category": "Bonus",
       "date": "2026-12-31T23:59:59+01:00",
       "allDay": true,
-      "status": "attiva",
-      "lastVerified": "2026-12-18T01:01:31+01:00"
+      "status": "chiusa",
+      "lastVerified": "2027-01-01T00:03:10+01:00"
     },
     {
       "id": "brevetti-plus-domande-25-novembre-2026",
@@ -2625,6 +2625,230 @@
       "allDay": false,
       "status": "attiva",
       "lastVerified": "2026-12-31T00:08:00+01:00"
+    },
+    {
+      "id": "napoli-42-istruttori-funzionari-29-gennaio-2027",
+      "slug": "napoli-42-istruttori-funzionari-29-gennaio-2027",
+      "title": "Comune di Napoli, concorso per 42 posti: domande entro il 29 gennaio",
+      "shortTitle": "Napoli – 42 posti a tempo indeterminato",
+      "summary": "Il Comune di Napoli seleziona 20 istruttori amministrativo-contabili, 10 funzionari amministrativi e 12 funzionari economico-finanziari. La scadenza su inPA è il 29 gennaio 2027 alle 23:59.",
+      "sourceUrl": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=3ecdca3e324c42779f3624d8056842b6",
+      "sourceName": "Portale inPA · Comune di Napoli",
+      "audience": "Candidati in possesso dei requisiti del bando",
+      "region": "Campania",
+      "how": "Consulta il bando e le indicazioni operative del 30 dicembre, seleziona il collegamento al profilo professionale corrispondente e invia la domanda dal portale entro il termine.",
+      "requirements": [
+        "Requisiti generali di accesso",
+        "Titolo di studio richiesto per il profilo selezionato",
+        "Rispetto delle modalità indicate nel bando"
+      ],
+      "articles": [
+        {
+          "url": "/notizie/napoli-concorso-42-istruttori-funzionari-30-12-2026.html",
+          "title": "Comune di Napoli, concorso per 42 posti a tempo indeterminato",
+          "image": "/assets/images/editorial-auto/2026/12/30/napoli-concorso-42-istruttori-funzionari-30-12-2026-v1973-480.webp",
+          "description": ""
+        }
+      ],
+      "amount": null,
+      "dateType": "scadenza",
+      "category": "Concorsi",
+      "date": "2027-01-29T23:59:00+01:00",
+      "allDay": false,
+      "status": "attiva",
+      "lastVerified": "2027-01-01T00:03:10+01:00"
+    },
+    {
+      "id": "mur-trattati-roma-concorso-universita-afam-19-febbraio-2027",
+      "slug": "mur-trattati-roma-concorso-universita-afam-19-febbraio-2027",
+      "title": "Concorso sui 70 anni dei Trattati di Roma: candidature delle università entro il 19 febbraio",
+      "shortTitle": "Trattati di Roma – concorso università e AFAM",
+      "summary": "Il bando MUR 598/2026 invita gli studenti universitari e AFAM a raccontare l’Europa. Le istituzioni inviano i progetti alla piattaforma CINECA dal 12 gennaio alle 12:00 fino al 19 febbraio 2027 alle 15:00.",
+      "sourceUrl": "https://www.mur.gov.it/it/atti-e-normativa/avviso-n-598-del-29-12-2026",
+      "sourceName": "Ministero dell’Università e della Ricerca · Avviso 598",
+      "audience": "Studenti universitari e AFAM",
+      "region": "Tutta Italia",
+      "how": "Gli studenti presentano un elaborato alla propria istituzione, rispettandone le eventuali scadenze interne anticipate. L’istituzione effettua la selezione e invia le proposte attraverso il collegamento ufficiale al portale CINECA. Non sono previste candidature individuali dirette al Ministero.",
+      "requirements": [
+        "Iscrizione a una delle istituzioni universitarie o AFAM indicate nell’avviso",
+        "Elaborato originale in una delle quattro categorie del bando",
+        "Candidatura attraverso la propria istituzione"
+      ],
+      "articles": [
+        {
+          "url": "/notizie/mur-concorso-universitari-europa-31-12-2026.html",
+          "title": "Trattati di Roma, concorso per universitari con premio formativo a Bruxelles",
+          "image": "/assets/images/editorial-auto/2026/12/31/mur-concorso-universitari-europa-31-12-2026-v1977-480.webp",
+          "description": ""
+        }
+      ],
+      "amount": "Premi di categoria da 5.000 euro; borsa da 6.000 euro per il primo premio assoluto, secondo il bando",
+      "dateType": "scadenza",
+      "category": "Formazione",
+      "date": "2027-02-19T15:00:00+01:00",
+      "allDay": false,
+      "status": "attiva",
+      "lastVerified": "2027-01-01T00:03:10+01:00"
+    },
+    {
+      "id": "puglia-sra29-biobank-notifiche-30-gennaio-2027",
+      "slug": "puglia-sra29-biobank-notifiche-30-gennaio-2027",
+      "title": "Puglia, agricoltura biologica SRA29: notifiche delle superfici entro il 30 gennaio",
+      "shortTitle": "Puglia – notifiche biologico SRA29",
+      "summary": "La determinazione n. 80 del 22 dicembre 2026 fissa al 30 gennaio 2027 il termine per notificare le superfici eleggibili a conversione o mantenimento nell’intervento SRA29. Non è il termine per inviare la domanda di sostegno.",
+      "sourceUrl": "https://burp.regione.puglia.it/documents/20135/2873989/DET_80_22_12_2026.pdf/1e40cc71-0096-e811-096e-51c5d66b837d?t=1798551193384",
+      "sourceName": "Regione Puglia · BURP n. 104, allegato SRA29",
+      "audience": "Imprese agricole",
+      "region": "Puglia",
+      "how": "Verifica i criteri C03 e seguenti dell’avviso SRA29, aggiorna il fascicolo aziendale e rilascia la notifica nel portale regionale Biobank. In caso di difficoltà, l’avviso raccomanda di aprire il ticket di assistenza entro le 23:59 del 27 gennaio. I termini per le domande di sostegno saranno comunicati separatamente.",
+      "requirements": [
+        "Superfici agricole eleggibili secondo le azioni SRA29.1 e SRA29.2",
+        "Fascicolo aziendale e titoli di conduzione conformi",
+        "Notifica biologica valida secondo l’avviso"
+      ],
+      "articles": [
+        {
+          "url": "/notizie/puglia-bio-29-milioni-31-12-2026.html",
+          "title": "Puglia, 29 milioni per il biologico e i territori agricoli svantaggiati",
+          "image": "/assets/images/editorial-auto/2026/12/31/puglia-bio-29-milioni-31-12-2026-v1977-480.webp",
+          "description": ""
+        }
+      ],
+      "amount": "Dotazione SRA29 di 25 milioni di euro per la campagna 2027",
+      "dateType": "scadenza",
+      "category": "Agricoltura",
+      "date": "2027-01-30T23:59:59+01:00",
+      "allDay": true,
+      "status": "attiva",
+      "lastVerified": "2027-01-01T00:03:10+01:00"
+    },
+    {
+      "id": "torino-iscrizioni-infanzia-16-febbraio-2027",
+      "slug": "torino-iscrizioni-infanzia-16-febbraio-2027",
+      "title": "Torino, scuole dell’infanzia: iscrizioni ordinarie entro il 16 febbraio",
+      "shortTitle": "Torino – iscrizioni scuole dell’infanzia",
+      "summary": "Le domande per le scuole dell’infanzia comunali, statali e convenzionate di Torino si presentano dalle 8:00 del 12 gennaio alle 20:00 del 16 febbraio 2027. La tempestività dell’invio entro la finestra non determina la priorità.",
+      "sourceUrl": "https://www.comune.torino.it/servizi/iscrizione-alle-scuole-dellinfanzia",
+      "sourceName": "Città di Torino",
+      "audience": "Famiglie",
+      "region": "Piemonte",
+      "how": "Accedi al servizio comunale con SPID o CIE, indica fino a sei scuole in ordine di preferenza e trasmetti la domanda. Le richieste dopo il 16 febbraio entrano in coda alla graduatoria secondo il calendario comunale. Consulta le eccezioni specifiche per le scuole europee ed ebraica.",
+      "requirements": [
+        "Bambine e bambini nati nel 2022, 2023, 2024 o dal 1° gennaio al 30 aprile 2025 (fino al 31 marzo per le comunali)",
+        "Domanda del genitore, affidatario o tutore",
+        "Identità digitale e documentazione richiesta dal Comune"
+      ],
+      "articles": [
+        {
+          "url": "/notizie/torino-iscrizioni-infanzia-2027-31-12-2026.html",
+          "title": "Torino, iscrizioni alle scuole dell’infanzia dal 12 gennaio",
+          "image": "/assets/images/editorial-auto/2026/12/31/torino-iscrizioni-infanzia-2027-31-12-2026-v1977-480.webp",
+          "description": ""
+        }
+      ],
+      "amount": "Presentazione della domanda gratuita",
+      "dateType": "scadenza",
+      "category": "Famiglia",
+      "date": "2027-02-16T20:00:00+01:00",
+      "allDay": false,
+      "status": "attiva",
+      "lastVerified": "2027-01-01T00:03:10+01:00"
+    },
+    {
+      "id": "mimit-marchi-collettivi-protocollo-10-febbraio-2027",
+      "slug": "mimit-marchi-collettivi-protocollo-10-febbraio-2027",
+      "title": "Promozione all’estero dei marchi collettivi: protocollo entro il 10 febbraio",
+      "shortTitle": "Marchi collettivi – termine protocollo",
+      "summary": "Il bando MIMIT per l’annualità 2026 prevede la richiesta del numero di protocollo online dal 13 gennaio alle 9:00 fino al 10 febbraio 2027 alle 18:00. La domanda firmata e il progetto devono poi essere inoltrati via PEC entro il giorno seguente al protocollo.",
+      "sourceUrl": "https://www.mimit.gov.it/it/incentivi/promozione-marchi-collettivi-e-di-certificazione-2026",
+      "sourceName": "MIMIT · Decreto direttoriale 29 dicembre 2026",
+      "audience": "Associazioni produttive, consorzi e organismi associativi o cooperativi",
+      "region": "Tutta Italia",
+      "how": "Dal sito dedicato indicato dal Ministero richiedi il numero di protocollo, quindi invia gli allegati 1 e 2 firmati digitalmente e corredati del protocollo alla PEC indicata nell’articolo 7 del decreto, entro il giorno successivo all’assegnazione. L’agevolazione non è rivolta indistintamente a tutte le singole imprese.",
+      "requirements": [
+        "Soggetto tra quelli individuati all’articolo 3",
+        "Marchio collettivo o di certificazione registrato e riconducibile al richiedente",
+        "Sede in Italia e altri requisiti del decreto"
+      ],
+      "articles": [
+        {
+          "url": "/notizie/mimit-marchi-collettivi-certificazione-contributi-150mila-euro-30-12-2026.html",
+          "title": "Marchi collettivi, nuovo bando per promuoverli all’estero con contributi fino a 150mila euro",
+          "image": "/assets/images/editorial-auto/2026/12/30/mimit-marchi-collettivi-certificazione-contributi-150mila-euro-30-12-2026-v1973-480.webp",
+          "description": ""
+        }
+      ],
+      "amount": "70% delle spese ammissibili, fino a 150.000 euro per beneficiario",
+      "dateType": "scadenza",
+      "category": "Imprese",
+      "date": "2027-02-10T18:00:00+01:00",
+      "allDay": false,
+      "status": "attiva",
+      "lastVerified": "2027-01-01T00:03:10+01:00"
+    },
+    {
+      "id": "nord-ovest-tt-domande-25-febbraio-2027",
+      "slug": "nord-ovest-tt-domande-25-febbraio-2027",
+      "title": "Nord-Ovest TT: richieste per progetti di trasferimento tecnologico entro il 25 febbraio",
+      "shortTitle": "Nord-Ovest TT – trasferimento tecnologico",
+      "summary": "Il bando congiunto di Liguria, Lombardia e Piemonte apre alle 10:00 del 25 gennaio e prevede la chiusura alle 16:00 del 25 febbraio 2027, salvo esaurimento anticipato delle risorse.",
+      "sourceUrl": "https://bandi.regione.piemonte.it/contributi-finanziamenti/nord-ovest-tt-dalla-ricerca-al-mercato-programma-interregionale-trasferimento-tecnologico",
+      "sourceName": "Regione Piemonte · Bando Nord-Ovest TT",
+      "audience": "Imprese e organismi di ricerca",
+      "region": "Liguria, Lombardia e Piemonte",
+      "how": "Il capofila avvia la procedura telematica; ogni partner deve collegarsi al progetto, caricare la propria richiesta firmata e i documenti richiesti. Il capofila chiude l’invio complessivo dopo che tutti i partner hanno completato la propria parte.",
+      "requirements": [
+        "Partenariato interregionale da 5 a 8 soggetti",
+        "Grande impresa quale capofila, PMI in ciascuna regione e almeno un organismo di ricerca",
+        "Progetto coerente con gli ambiti energetici individuati dal bando"
+      ],
+      "articles": [
+        {
+          "url": "/notizie/nord-ovest-tt-bando-energia-31-12-2026.html",
+          "title": "Nord-Ovest TT, tre regioni finanziano il trasferimento tecnologico nell’energia",
+          "image": "/assets/images/editorial-auto/2026/12/31/nord-ovest-tt-bando-energia-31-12-2026-v1977-480.webp",
+          "description": ""
+        }
+      ],
+      "amount": "Dotazione complessiva 3 milioni di euro, contributo secondo il regime di aiuti applicabile",
+      "dateType": "scadenza",
+      "category": "Imprese",
+      "date": "2027-02-25T16:00:00+01:00",
+      "allDay": false,
+      "status": "attiva",
+      "lastVerified": "2027-01-01T00:03:10+01:00"
+    },
+    {
+      "id": "inps-screening-welfare-domanda-30-dicembre-2027",
+      "slug": "inps-screening-welfare-domanda-30-dicembre-2027",
+      "title": "INPS, screening oncologici e cardiovascolari: domande entro il 30 dicembre 2027",
+      "shortTitle": "Screening INPS 2026/27 – richieste",
+      "summary": "È stato pubblicato il bando welfare 2026/27 per iscritti in servizio o in pensione alla Gestione unitaria. Le richieste si presentano dalle 12:00 dell’11 gennaio fino alle 12:00 del 30 dicembre 2027.",
+      "sourceUrl": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.screening-patologie-oncologiche-e-cardiovascolari-2026-2027-il-bando.html",
+      "sourceName": "INPS",
+      "audience": "Iscritti alla Gestione unitaria delle prestazioni creditizie e sociali",
+      "region": "Tutta Italia",
+      "how": "Consulta il bando collegato nella pagina INPS e accedi al Portale prestazioni welfare dall’11 gennaio. Verifica il tipo di accertamento e le condizioni anagrafiche prima della richiesta. Le fasce di accesso del bando non indicano di per sé a chi sia clinicamente appropriato uno screening.",
+      "requirements": [
+        "Iscrizione alla Gestione unitaria in servizio o quiescenza",
+        "Nascita 1953–1987 per screening cardiovascolare, 1958–1992 per tumori genitali maschili, 1960–1992 femminili, 1953–1992 per tumori cutanei",
+        "Ulteriori requisiti e modalità specifiche del bando"
+      ],
+      "articles": [
+        {
+          "url": "/notizie/inps-screening-welfare-bando-2027-31-12-2026.html",
+          "title": "INPS, screening per gli iscritti alla Gestione credito: domande dall’11 gennaio",
+          "image": "/assets/images/editorial-auto/2026/12/31/inps-screening-welfare-bando-2027-31-12-2026-v1976-480.webp",
+          "description": ""
+        }
+      ],
+      "amount": null,
+      "dateType": "scadenza",
+      "category": "Salute",
+      "date": "2027-12-30T12:00:00+01:00",
+      "allDay": false,
+      "status": "attiva",
+      "lastVerified": "2027-01-01T00:03:10+01:00"
     }
   ]
 }
