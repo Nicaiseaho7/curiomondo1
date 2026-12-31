@@ -41,7 +41,17 @@
     const entries=new Map(), dates=new Map(), keys=new Map(), categoriesByEntry=new Map();
     const published=e=>{if(!dates.has(e))dates.set(e,A.firstPublished(e));return dates.get(e)};
     const ident=e=>{if(!keys.has(e))keys.set(e,key(A,e));return keys.get(e)};
-    const cat=e=>{if(!categoriesByEntry.has(e))categoriesByEntry.set(e,A.categoryFor(e)?.id||'');return categoriesByEntry.get(e)};
+    // The category matcher depends only on these three labels. Reuse its
+    // result for identical inputs instead of normalizing the entire archive repeatedly.
+    const categoriesByLabels=new Map();
+    const cat=e=>{
+      if(!categoriesByEntry.has(e)){
+        const labels=JSON.stringify([e.primaryCategory,e.category,e.section]);
+        if(!categoriesByLabels.has(labels))categoriesByLabels.set(labels,A.categoryFor(e)?.id||'');
+        categoriesByEntry.set(e,categoriesByLabels.get(labels));
+      }
+      return categoriesByEntry.get(e);
+    };
     for(const e of items){
       const date=published(e), k=ident(e);
       if(!k||!date||date>now||e.draft===true||e.published===false||!e.title||!e.url)continue;
@@ -50,8 +60,21 @@
     const ordered=[...entries.values()].sort((a,b)=>published(b)-published(a));
     const stamp=new Intl.DateTimeFormat('sv-SE',{year:'numeric',month:'2-digit',day:'2-digit',timeZone:'Europe/Rome'});
     const today=stamp.format(now);
-    const days=new Map();
-    const day=e=>{if(!days.has(e))days.set(e,stamp.format(published(e)));return days.get(e)};
+    const days=new Map(), hourDays=new Map();
+    const day=e=>{
+      if(!days.has(e)){
+        const date=published(e), hour=Math.floor(date.getTime()/3600000)*3600000;
+        if(!hourDays.has(hour)){
+          const first=stamp.format(new Date(hour)), last=stamp.format(new Date(hour+3599999));
+          hourDays.set(hour,first===last?first:null);
+        }
+        // Every whole-hour bucket in the Rome calendar has a single date
+        // unless its endpoints straddle midnight. Use exact formatting for
+        // any ambiguous bucket.
+        days.set(e,hourDays.get(hour)||stamp.format(date));
+      }
+      return days.get(e);
+    };
     const category=cat;
     // Prima l'ultima finestra di tre ore. Se non ci sono nuove uscite,
     // resta l'ultima edizione: la mezzanotte non riapre tutto l'archivio.
